@@ -45,6 +45,22 @@
 
 ---
 
+## WORKFLOW TOOLING
+
+Slash commands (in `.claude/commands/`):
+- `/start` — pull latest, skim recent commits and README, brief on where we left off
+- `/wrap` — summarize this session's decisions, update README, commit, push
+- `/check-drift` — audit canonical docs for inconsistencies, three-clue violations, threshold reachability, timeline conflicts (delegates to a thorough Explore agent)
+
+Skills (in `.claude/skills/`, auto-trigger on relevant tasks):
+- `character-writing` — entries, packets, threshold authoring
+- `clue-card-design` — deck cards (evidential, surface→deep, three-clue positioning)
+- `information-graph` — Mermaid diagrams and matrices for revelation paths, knowledge maps, threshold dependencies
+
+All synced via git so both devices share them.
+
+---
+
 ## THE FOUR PLOT THREADS
 
 ### Thread One — Institutional Conspiracy (Broad)
