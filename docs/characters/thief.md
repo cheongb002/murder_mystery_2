@@ -74,3 +74,4 @@ Deep card surfaces the Instigator commission and the original artifact's locatio
 
 - The Thief's threshold is structurally critical for Thread Two: the inscription cannot be examined until they reveal where the original is. UV evidence surfacing is the trigger — three independent paths to UV evidence are designed (see `information_web.md`).
 - Their previous-payment connection to embezzled funds is the unwitting-implication layer that surfaces in the board thread resolution.
+- **TODO — design a moderate cover:** The Thief's primary plot point (the theft) is a secret from the start, so they need a plausible public reason to be at the ball. Not elaborate — just enough cover to walk in without raising questions. Possibilities to develop: a peripheral guest invited via a connection (donor, plus-one, professional contact), a vendor or contractor with legitimate access, etc. Keep it light enough that the cover doesn't become its own load-bearing thread.

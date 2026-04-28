@@ -173,7 +173,7 @@ Partner, Protector, Fraudster, Chemist, Researcher, Steward, Instigator, Second 
 - [ ] The specific fragment the Heir carries (locked room / name / date — not yet decided)
 - [ ] Cipher design — business name encoded, owner identity discovered through play
 - [ ] Precise action point counts per player
-- [ ] Witness's timeline placement (storage room visit deferred)
+- [ ] Thief's cover story — moderate, plausible reason to be at the ball (their primary plot point is secret from the start)
 - [ ] Performer character designs (2 slots)
 - [ ] Safety tool specifics (see [`docs/casting.md`](docs/casting.md) for the safety framework)
 - [ ] Game run sheet / GM guide

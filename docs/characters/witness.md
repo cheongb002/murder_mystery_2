@@ -27,7 +27,7 @@ The office break-in and their role in it. They know they were doing something th
 ## Threshold
 
 Two-stage.
-1. When someone provides a detail about what they almost saw during the poisoning window — something that confirms they were in a different part of the building when the murder happened. This unlocks the memory gap and converts them from red herring to witness.
+1. When someone provides a detail about what they almost saw during the poisoning window — something that confirms they were in a different part of the building when the murder happened. This unlocks the memory gap and converts them from red herring to witness. **Pathways to the trigger:** reception arrival logs (placing them in the building at a specific time), office break-in evidence surfacing (forced lock corroborates their location), the Latecomer's time-of-death anchor (narrows the murder window), or any character tracing the Witness's whereabouts during the critical window.
 2. When the Instigator's scheme is close enough to exposure that staying quiet is no longer safer than controlled disclosure.
 
 ## The document they found
@@ -66,5 +66,4 @@ Deep card surfaces the office break-in and pocketed document; threshold-gated.
 ## Notes
 
 - Casting: Anton (dating Shivani who plays the Anchor — lower-stakes IRL relationship overlap, no special handling needed).
-- The Witness's storage room visit timing is deferred (open question — see open questions in `story_bible.md`).
 - The pocketed document is the bridge that nobody anticipated — its specific content (name / location / transaction connected to Crestline foundation) is yet to be designed.

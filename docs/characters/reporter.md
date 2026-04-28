@@ -27,7 +27,7 @@ The extent of what they know. They came tonight with an agenda — not to solve 
 
 ## Physical evidence
 
-Carries or has access to photographic or documentary evidence from the whistleblower — the most explosive piece she holds back until she's certain it will land with the right person at the right moment.
+Carries or has access to evidence from the whistleblower — captured before they disappeared — placing the Protector at the previous murder scene. Photographic or documentary, not a name; a visual or contextual identifier (the woman who was there). This is the most explosive piece she holds back until she's certain it will land with the right person at the right moment. When investigators bring it to the Chemist, the Chemist recognizes the Protector as the woman they worked with on the previous poisoning.
 
 ## Threshold
 
@@ -65,10 +65,10 @@ Surface card; possibly: visibly carrying a notebook, observed taking discreet no
 ### Card 2 — TBD
 ### Card 3 — TBD
 ### Card 4 — TBD
-Deep card surfaces the whistleblower's photographic evidence — the most explosive piece.
+Deep card surfaces the whistleblower's evidence placing the Protector at the previous murder scene — the most explosive piece. Threshold-gated.
 
 ## Notes
 
-- The Reporter's whistleblower materials should include a description or partial identifier matching the Protector. Not a name — a detail. (Thin spot remediation flagged in `information_web.md`.)
+- The Reporter's whistleblower materials place the Protector at the previous murder scene (photographic or documentary). Not a name — a visual or contextual identifier the Chemist will recognize. Resolves Thin Spot 5 in `information_web.md`.
 - The Reporter/Researcher fracture is canonical. Both packets describe it from their own vantage.
 - The Anchor's choice between Reporter and Researcher means the Reporter may end up disadvantaged information-wise. Their packet should include leads they can pursue independently if not chosen.

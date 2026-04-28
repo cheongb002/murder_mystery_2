@@ -25,8 +25,8 @@ The three-clue rule applies throughout: every key conclusion must have at least 
 
 Path 1 (Physical): UV light reveals residue on artifact surface + victim's fingers → establishes contact poison, points to anyone who touched artifact pre-event
 Path 2 (Expert): Chemist recognizes the method as identical to the previous murder compound → confirms Protector's capability and connection
-Path 3 (Circumstantial): Fraudster's knowledge of Protector's buried past → establishes that Protector has prior history with violent problem-solving
-**Redundancy: STRONG — three independent paths**
+Path 3 (Circumstantial): Fraudster's articulated suspicions about the Protector's buried past → raises the question of prior history, pointing investigators toward the Chemist for confirmation
+**Redundancy: ADEQUATE — Path 3 functions as a pointer to Path 2 rather than independent evidence. UV evidence surfacing (three independent paths in Part Six) triggers both Path 1 and Path 2, so the murder remains solvable; design choice is to accept Fraudster's contribution as suspicion-only rather than concrete knowledge of the Protector's past.**
 
 **Sub-conclusion B: The Protector's access to the artifact**
 
@@ -247,7 +247,7 @@ The critical window must be established clearly before character packets are wri
 Currently no character is specifically assigned to have seen the Protector near the artifact pre-event. This path exists in theory but has no carrier.
 **Remediation:** Assign to THE STEWARD or THE RESEARCHER. Add to their starting knowledge: "During the pre-event setup, you noticed [a person matching the Protector's description] near the centrepiece artifact. It seemed slightly odd — guests aren't usually in that area during setup — but you didn't think more of it until now."
 
-(Status update: provisionally placed in the Steward's deck — see [`characters/steward.md`](characters/steward.md). Confirm placement during deck audit.)
+(Status: tentatively placed as Steward Card 1 — see [`characters/steward.md`](characters/steward.md). Locked at the principle level; full evidential text pending deck audit.)
 
 **THIN SPOT 2: The Thief's trigger (Thread Two dependency)**
 The family secret's full resolution requires the inscription, which is on the stolen original artifact. The Thief holds the key to recovering the original but their threshold requires UV evidence to surface. If UV evidence is delayed, the family secret stalls.
@@ -263,7 +263,7 @@ The cipher reveals embezzlement distribution endpoints. The business name is in 
 
 **THIN SPOT 5: The Protector's previous murder connection to the Chemist**
 The Chemist knows a woman was involved in the previous poisoning but may not have a name. The connection between the Chemist's knowledge and the Protector's identity needs at least one bridging piece.
-**Remediation:** The Reporter's whistleblower materials should include a description or partial identifier that matches the Protector. Not a name — a detail. "The contact mentioned the woman who came for them was [specific physical or behavioral detail]." When investigators share this with the Chemist, the Chemist recognizes it.
+**Remediation:** The Reporter's whistleblower materials include evidence (photographic or documentary) placing the Protector at the previous murder scene — captured by the whistleblower before they disappeared. Not a name — a visual or contextual identifier. When investigators share this with the Chemist, the Chemist recognizes the Protector as the woman they worked with on the previous poisoning.
 
 ---
 
