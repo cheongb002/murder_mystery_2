@@ -27,12 +27,20 @@
 
 ```
 /docs/
-  story_bible.md          — Canonical world, plot, and all 16 character entries
-  information_web.md      — Character knowledge matrix, revelation paths, clue redundancy, timeline locations
+  story_bible.md          — World, plot, four threads, victim, murder, embezzlement scheme, memorial artifact
+  information_web.md      — Cross-character views: thread resolution paths, key interactions, timeline, locations, locked design decisions
+  casting.md              — Player assignments, post-casting briefings, safety tools, real-life relationship considerations
+  characters/             — One file per character: entry, knowledge, threshold, deck cards, key relationships
+    claimant.md           heir.md                  partner.md
+    protector.md          fraudster.md             chemist.md
+    researcher.md         steward.md               instigator.md
+    second-board-member.md protege.md              reporter.md
+    thief.md              witness.md               latecomer.md
+    anchor.md
 
 /working-notes/
-  game_notes.md           — Locked mechanics, casting notes, safety tools, puzzle principles
-  conversation_history.md — Full design decision log from the original conversation
+  game_notes.md           — Locked mechanics, design guardrails, puzzle design principles, production constraints
+  conversation_history.md — Chronological design decision log
 
 /reference/
   twistnturn_blogs.md                    — Jubensha design philosophy (Twist n Turn Studios)
@@ -41,7 +49,7 @@
   reference_copilot_museum_heist.md       — Earlier AI brainstorm (reference only)
 ```
 
-**Always read `story_bible.md` and `information_web.md` before making any design decisions.** These are the canonical documents. `game_notes.md` contains locked mechanics. `conversation_history.md` contains the full arc of decisions.
+**For character-specific work:** read the relevant file in `docs/characters/` first — it's the single source of truth for that character. For cross-cutting questions (plot, threads, threshold dependencies), read `docs/story_bible.md` and `docs/information_web.md`. For mechanics questions, read `working-notes/game_notes.md`.
 
 ---
 
@@ -143,36 +151,33 @@ Two simultaneous secret ballots:
 
 ## CURRENT WORK IN PROGRESS
 
-**Deck audit** — working through each character's clue deck card by card.
+**Deck audit** — working through each character's clue deck card by card. Per-character progress lives in each character file under the `## Deck` section in [`docs/characters/`](docs/characters/).
 
 **Completed:**
-- Claimant: 4 cards locked (family photograph, victim's warning, original correspondence, Ashford family history)
+- [Claimant](docs/characters/claimant.md): 4 cards locked at title/principle level (full evidential text TBD)
 
 **In progress:**
-- Heir: Card 1 locked (founding photograph connection — observable, surface card). Cards 2-4 TBD.
+- [Heir](docs/characters/heir.md): Card 1 locked (founding photograph observation, observable surface card). Cards 2-4 TBD.
 
-**Principle established for Heir:**
-Card 1 = they were observed spending time at the founding photograph, troubled by something in it. This opens roleplay naturally — "what's up with that photograph that's been troubling you?" — allowing the Heir to deliver exposition organically. The Heir's agenda is NOT exposed by Card 1.
-
-**Remaining characters for deck audit:**
-Partner, Protector, Fraudster, Chemist, Researcher, Steward, Instigator, Second Board Member, Protégé, Reporter, Thief, Witness, Latecomer, Anchor
+**Remaining for deck audit:**
+Partner, Protector, Fraudster, Chemist, Researcher, Steward, Instigator, Second Board Member, Protégé, Reporter, Thief, Witness, Latecomer, Anchor.
 
 ---
 
 ## WHAT STILL NEEDS TO BE DESIGNED
 
-- [ ] Deck audit — Cards 2-4 for all characters
+- [ ] Deck audit — Cards 2-4 for all characters (full evidential text for Claimant Cards 1-4 too)
 - [ ] All character names (victim, 16 solvers, ancestors — Edmund/William are placeholders)
 - [ ] Museum and foundation name
 - [ ] Physical form of memorial artifact
 - [ ] The specific fragment the Heir carries (locked room / name / date — not yet decided)
-- [ ] Cipher design — what it looks like, how distributed, what the business name reveals
+- [ ] Cipher design — business name encoded, owner identity discovered through play
 - [ ] Precise action point counts per player
 - [ ] Witness's timeline placement (storage room visit deferred)
 - [ ] Performer character designs (2 slots)
-- [ ] Safety tool specifics
+- [ ] Safety tool specifics (see [`docs/casting.md`](docs/casting.md) for the safety framework)
 - [ ] Game run sheet / GM guide
-- [ ] Individual character packets (the actual writing)
+- [ ] Individual player-facing packets (distinct from the GM-side character files)
 - [ ] Prop list and production plan
 - [ ] Invitation and player briefing materials
 
@@ -180,6 +185,8 @@ Partner, Protector, Fraudster, Chemist, Researcher, Steward, Instigator, Second 
 
 ## SAFETY NOTES
 
-- Rose (The Protector) and Simone (The Fraudster) are dating IRL. Rose's character killed for her real-life partner's character. Simone's arc involves discovering this mid-game. Talk with Rose privately after casting is sent.
-- Anton (The Witness) and Shivani (The Anchor) are dating IRL — lower stakes, no special handling needed.
+Full briefing in [`docs/casting.md`](docs/casting.md). Summary:
+
+- Rose (Protector) and Simone (Fraudster) dating IRL — Rose's character killed for Simone's. Private briefing with Rose required before packets are sent.
+- Anton (Witness) and Shivani (Anchor) dating IRL — lower stakes, no special handling needed.
 - Safety tools to implement: X-card or equivalent, open door rule, content warnings with packets, pre-game briefing, post-game debrief.

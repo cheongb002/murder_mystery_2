@@ -1,337 +1,22 @@
 # THE UNVEILING — INFORMATION WEB
-*GM reference document. Maps character knowledge, revelation paths, clue redundancy, and interaction design.*
+*GM reference document. Cross-character views: thread resolution paths, key interaction pairs, timelines, thin spots, and locked design decisions.*
+*Per-character knowledge matrices live in [`characters/`](characters/) — one file per character.*
 *Not for player distribution.*
 
 ---
 
 ## HOW TO READ THIS DOCUMENT
 
-**Starting knowledge** = what a character knows at the beginning of the game, from their packet alone.
-**Needs from others** = what they must learn through interaction to complete their arc or threshold.
-**Unlocks** = what revelations they can contribute to, and under what conditions.
-**Key interactions** = specific character pairs whose conversation produces meaningful information exchange.
+**Starting knowledge** = what a character knows at the beginning of the game, from their packet alone. (See individual files in [`characters/`](characters/).)
+**Needs from others** = what they must learn through interaction to complete their arc or threshold. (Same.)
+**Unlocks** = what revelations they can contribute to, and under what conditions. (Same.)
+**Key interactions** = specific character pairs whose conversation produces meaningful information exchange. (Part Two of this doc.)
 
 The three-clue rule applies throughout: every key conclusion must have at least three independent paths leading to it. Thin spots (fewer than three paths) are flagged for remediation.
 
 ---
 
-## PART ONE: CHARACTER KNOWLEDGE MATRIX
-
-### THE CLAIMANT
-**Starting knowledge:**
-- Family story: ancestor was chosen by the Crestline Grandfather, then erased
-- Specific piece in the collection matches a description passed down through the family
-- Photograph (or description) pointing toward the east corridor image
-- Victim contacted them recently with a vague promise — now dead before fulfilling it
-- The promise was funded by embezzled money (does NOT know this yet)
-
-**Needs from others:**
-- Confirmation that the east corridor photograph matches their family photograph → THE HEIR
-- The provenance documentation contents → THE RESEARCHER
-- The falsified death record → THE RESEARCHER or THE REPORTER
-- What the victim's promise actually was → fragments from multiple characters
-- The embezzlement connection to the promise → THE ANCHOR or board faction characters
-
-**Unlocks:**
-- The photograph connection (requires THE HEIR to look at east corridor image)
-- The family secret's two-sided stakes (once provenance + death record are combined)
-- The embezzlement's personal betrayal layer (once board thread surfaces)
-
----
-
-### THE HEIR
-**Starting knowledge:**
-- Official family history — the founding myth
-- The fragment: one specific small anomaly (locked room / name / date) that has never made sense
-- The east corridor photograph exists — has walked past it their whole life without examining it
-- Vague unease about the family legacy they can't articulate
-
-**Needs from others:**
-- What the fragment actually refers to → THE PARTNER (reluctant), THE REPORTER (whistleblower materials)
-- Confirmation that the photograph in the east corridor connects to a second image → THE CLAIMANT
-- The falsified death record → THE RESEARCHER or THE REPORTER
-- The full family history → THE PARTNER (their threshold moment)
-
-**Unlocks:**
-- The east corridor photograph connection (when they finally examine it with the Claimant)
-- The Crestline family's position as the game's second threshold revelation
-- The Partner's disclosure (by being in enough danger that the Partner's calculation changes)
-
----
-
-### THE PARTNER
-**Starting knowledge:**
-- The Crestline family history at a level no living family member has
-- The general shape of what was done — the faked death, the stolen inheritance
-- Knowledge that a previous whistleblower was silenced (may not know by whom exactly)
-- The Instigator commissioned the Thief (may or may not know this depending on their relationship to the family's operational history)
-
-**Needs from others:**
-- Whether the Heir is in enough danger to warrant disclosure → observational
-- Whether suppression is still viable tonight → reading the room
-
-**Unlocks:**
-- The family secret's historical layer (when their threshold is triggered)
-- The whistleblower's existence and silencing (important bridge to Thread Three)
-- The previous Crestline family member's role in the silencing
-
----
-
-### THE PROTECTOR
-**Starting knowledge:**
-- Everything about the murder: method, timing, access, alibi
-- The Fraudster's crisis and what it would have cost
-- The previous murder and the Chemist's participation
-- The family secret — she killed the whistleblower who was approaching it
-- The Crestline family's role in commissioning that previous murder
-- Her own buried past
-
-**Needs from others:**
-- Nothing operationally. Everything socially — she is reading the room, assessing threats, managing the Fraudster.
-
-**Unlocks:**
-- Nothing voluntarily. Everything under pressure.
-- The murder solution (only when confronted with UV evidence AND assembled circumstantial case)
-- The previous murder (only under extreme pressure — her threshold is the hardest in the game)
-- The Chemist's implication (surfaces when her method is identified)
-
----
-
-### THE FRAUDSTER
-**Starting knowledge:**
-- The full extent of their own fraud
-- Which artifacts are genuine, exaggerated, or fabricated
-- The victim's leverage over them and the names of compromised authenticators
-- Suspicion about the Protector's buried past — something is missing, too clean
-- No knowledge of the murder
-
-**Needs from others:**
-- What happened to the Protector before they met → THE CHEMIST (partial), circumstantial assembly
-- Confirmation that their breaking point was real and that something changed → observational
-
-**Unlocks:**
-- The institutional fraud (once their threshold is crossed)
-- The authentication network — who was paid, who was blackmailed
-- The Protector's suspicious past (as a question, not an answer — but a question that points investigators toward the Chemist)
-
----
-
-### THE CHEMIST
-**Starting knowledge:**
-- Their participation in the previous murder — method, substance, administration
-- The victim's leverage over them based on that participation
-- The institutional fraud's general shape — they're embedded in the museum
-- No knowledge of the current murder or that the same method was used
-
-**Needs from others:**
-- That the UV evidence exists and points to the same method → any investigator surfacing physical evidence
-- That they're about to be implicated → observational (when UV discussion begins)
-
-**Unlocks:**
-- The previous murder (when their threshold is triggered by self-preservation)
-- The Protector's connection to the previous murder (partial — they know a woman matching the Protector's description was involved, may not have a name)
-- The poison method — confirms what investigators are looking at is the same compound
-
----
-
-### THE RESEARCHER
-**Starting knowledge:**
-- Their suppressed research: provenance anomalies in the collection pointing toward the family documentation
-- The falsified death record — or very close to it, in draft research materials
-- Their grant funding was improperly sourced (does NOT know this yet)
-- The confrontation they planned with the victim — now moot
-
-**Needs from others:**
-- The family story context that makes their provenance research significant → THE CLAIMANT
-- Confirmation that their funding was compromised → board faction characters or Anchor
-- A reason to trust whoever they share their materials with → relationship building
-
-**Unlocks:**
-- The provenance documentation — the primary physical evidence for the family secret
-- The falsified death record — the second required element for the family secret proof
-- The funding trail — bridges family thread and board conspiracy
-- The institutional fraud's suppression mechanism (research was killed for two reasons)
-
----
-
-### THE STEWARD
-**Starting knowledge:**
-- The general shape of the embezzlement — enough to be implicated
-- The victim's arrangement with the museum: funding dependency, suppressed research, unusual collection conditions
-- Willful ignorance: suspected things were wrong but chose not to examine closely
-- Does NOT know about the office break-in
-
-**Needs from others:**
-- How much has already surfaced about the embezzlement → reading the room
-- Whether the Instigator's search is creating new exposure → observational
-- What the Instigator found in the office → THE INSTIGATOR
-
-**Unlocks:**
-- The institutional fraud's context — her willful ignorance acknowledged becomes testimony
-- The embezzlement's general shape (once her threshold is triggered)
-- The victim's funding arrangement specifics — she knew more than she admitted
-
----
-
-### THE INSTIGATOR
-**Starting knowledge:**
-- The full shape of the embezzlement and their own participation
-- The office break-in and what was found (partial records, not enough)
-- The Thief's commission and identity
-- The Witness was their accomplice
-- The Second Board Member's burial preference — and their disagreement with it
-- The distribution of funds — general knowledge that it was distributed, not specific destinations
-
-**Needs from others:**
-- Where the remaining distributed funds went → THE ANCHOR, THE CLAIMANT, THE RESEARCHER, THE THIEF (as unwitting holders)
-- Whether the Thief is about to surface the commission → managing the Thief
-- Whether the Witness is about to surface the break-in → managing the Witness
-
-**Unlocks:**
-- The Thief's commission (when the Thief's threshold forces it)
-- The office break-in (when the Witness's threshold forces it)
-- The embezzlement's full scope (when their own threshold is triggered)
-
----
-
-### THE SECOND BOARD MEMBER
-**Starting knowledge:**
-- The embezzlement and their participation
-- The relationship with the Protégé and the financial arrangement underneath it
-- The Instigator's plan — partially briefed on the office break-in and Thief commission
-- The burial preference: write off the money, destroy all records
-- Disagreement with the Instigator about strategy
-
-**Needs from others:**
-- How close the Protégé is to discovering the financial connection → observational
-- Whether the burial strategy is still viable → reading the room
-- What the Instigator found in the office → THE INSTIGATOR
-
-**Unlocks:**
-- The Protégé's implication (when their threshold forces disclosure)
-- The embezzlement's personal dimension — the relationship that was funded by stolen money
-- The internal board conspiracy fracture — burial vs. recovery as competing strategies
-
----
-
-### THE PROTÉGÉ
-**Starting knowledge:**
-- The victim as genuinely understood — mentor, patron, beloved
-- Warm relationship with the Second Board Member
-- Fragments of institutional arrangement encountered without understanding significance
-- No knowledge that either relationship was financially compromised
-
-**Needs from others:**
-- The victim's true nature → multiple characters, assembled gradually
-- The Second Board Member's role → late-game revelation, hardest truth
-- The embezzlement's connection to their career → board faction or financial records
-
-**Unlocks:**
-- The victim's inner circle's perspective — what he was like when the masks were down
-- Last known conversations with the victim (in the hour before death) — timeline contribution
-- The Second Board Member's exposure (when their own threshold is triggered by the revelation)
-
----
-
-### THE REPORTER
-**Starting knowledge:**
-- The whistleblower's materials — partial account of the family secret investigation
-- Documentary or photographic evidence from the whistleblower
-- The whistleblower contacted several characters before disappearing — knows who
-- Professional motivation: finish the story the whistleblower started
-
-**Needs from others:**
-- Corroboration of the whistleblower's findings → THE CLAIMANT, THE RESEARCHER
-- The whistleblower's fate — who silenced them → THE PARTNER (partial), THE CHEMIST (partial)
-- The family secret's current-day implications → THE CLAIMANT, THE HEIR
-
-**Unlocks:**
-- The whistleblower's existence and what they found (bridges family thread and killer's story)
-- The silencing — partial path to identifying the Protector's previous murder
-- The family secret documentation (corroborating the Researcher's provenance work)
-- Which characters the whistleblower contacted (multiple conversation starters)
-
----
-
-### THE THIEF
-**Starting knowledge:**
-- They stole the centrepiece artifact and replaced it with a replica
-- They were commissioned by the Instigator — know the identity
-- They have UV residue on their fingers (don't know this yet)
-- They received a previous payment that traces to embezzled funds (don't know this yet)
-- They don't know they were a decoy
-
-**Needs from others:**
-- That UV evidence exists and points to them → any investigator surfacing physical evidence
-- What the commission was actually for → THE INSTIGATOR (won't volunteer)
-- That they were a decoy for a larger operation → assembly of evidence
-
-**Unlocks:**
-- The Instigator's identity (when their threshold forces it — self-preservation over client confidentiality)
-- The diversion structure — confirms the office break-in was the real operation
-- The embezzlement's financial implication for them (when board thread surfaces)
-
----
-
-### THE WITNESS
-**Starting knowledge:**
-- They were the Instigator's accomplice in the office break-in
-- They found a partial document in the office — pocketed it, don't understand its significance
-- The document points toward the family thread (Ashford reference)
-- Memory gap covers the critical window
-- They know they were doing something wrong that night — which makes the murder gap terrifying
-
-**Needs from others:**
-- A specific detail about what they almost saw during the poisoning window → THE PROTECTOR (won't give it) or assembled timeline
-- Confirmation they didn't commit the murder → timeline reconstruction
-- Understanding of what the pocketed document means → THE CLAIMANT or THE RESEARCHER
-
-**Unlocks:**
-- The timeline anchor (partial — their last clear memory before the gap places them in the office, not near the artifact)
-- The office break-in (when their threshold is triggered)
-- The Instigator's identity (secondary to the Thief's revelation, but corroborating)
-- The family thread document — bridges board conspiracy and family secret
-
----
-
-### THE LATECOMER
-**Starting knowledge:**
-- The approximate time of death — found the victim already dead
-- Their own intended act and why they were there (Ashford sympathizer, intended to kill the victim)
-- No knowledge of who actually killed the victim
-- Ashford family story — partial knowledge, enough to have formed a strong position
-
-**Needs from others:**
-- Confirmation they're not about to be identified as present at the scene → reading the room
-- Understanding of what actually happened → assembled timeline
-- The family secret's full shape → THE CLAIMANT, THE REPORTER
-
-**Unlocks:**
-- The most precise timeline anchor in the game: approximate time of death (when threshold triggered)
-- Ashford family knowledge — corroborating layer for the family thread
-- The moral question at the game's center: what does it mean to intend something and be prevented by circumstance
-
----
-
-### THE ANCHOR
-**Starting knowledge:**
-- A legible document or component given by the victim — doesn't understand its significance
-- The physical asset received from the victim (provenance compromised — doesn't know yet)
-- Puzzle-oriented: follows logical trails wherever they lead, no protective agenda
-
-**Needs from others:**
-- Context that makes their document meaningful → multiple characters
-- The cipher key that unlocks what they're holding → distributed across THE REPORTER and THE RESEARCHER
-- Understanding that their physical asset is compromised → board thread surfacing
-
-**Unlocks:**
-- The cipher component (when combined with pieces held by Reporter and Researcher)
-- The embezzlement's distribution trail (their asset is one endpoint)
-- The board conspiracy's encoded records (once cipher is assembled)
-
----
-
-## PART TWO: THREAD RESOLUTION PATHS
+## PART ONE: THREAD RESOLUTION PATHS
 
 ### THREAD ONE — THE MURDER
 *Required conclusion: The Protector applied contact poison to the centrepiece artifact ~1 hour before the victim's death.*
@@ -464,7 +149,7 @@ Path 3: Unwitting recipients' implication surfacing — when the Claimant, Ancho
 
 ---
 
-## PART THREE: KEY INTERACTION PAIRS
+## PART TWO: KEY INTERACTION PAIRS
 
 These are conversations the game should be designed to make likely or inevitable. Not forced — but structurally probable given starting knowledge and goals.
 
@@ -502,7 +187,7 @@ These are conversations the game should be designed to make likely or inevitable
 
 ---
 
-## PART FOUR: TIMELINE — THREE SIMULTANEOUS OPERATIONS
+## PART THREE: TIMELINE — THREE SIMULTANEOUS OPERATIONS
 
 The critical window must be established clearly before character packets are written. All three operations happen in overlapping timeframes before or during the early ball.
 
@@ -534,7 +219,7 @@ The critical window must be established clearly before character packets are wri
 
 ---
 
-## PART FIVE: OPTIONAL CHARACTER IDENTIFICATION
+## PART FOUR: OPTIONAL CHARACTER IDENTIFICATION
 
 **Primary optional: THE ANCHOR**
 - Their cipher component can be moved into the clue deck as a physical handout
@@ -556,23 +241,25 @@ The critical window must be established clearly before character packets are wri
 
 ---
 
-## PART SIX: THIN SPOTS AND REMEDIATION
+## PART FIVE: THIN SPOTS AND REMEDIATION
 
 **THIN SPOT 1: The artifact eyewitness (Thread One, Sub-conclusion B)**
 Currently no character is specifically assigned to have seen the Protector near the artifact pre-event. This path exists in theory but has no carrier.
 **Remediation:** Assign to THE STEWARD or THE RESEARCHER. Add to their starting knowledge: "During the pre-event setup, you noticed [a person matching the Protector's description] near the centrepiece artifact. It seemed slightly odd — guests aren't usually in that area during setup — but you didn't think more of it until now."
 
+(Status update: provisionally placed in the Steward's deck — see [`characters/steward.md`](characters/steward.md). Confirm placement during deck audit.)
+
 **THIN SPOT 2: The Thief's trigger (Thread Two dependency)**
 The family secret's full resolution requires the inscription, which is on the stolen original artifact. The Thief holds the key to recovering the original but their threshold requires UV evidence to surface. If UV evidence is delayed, the family secret stalls.
-**Remediation:** Design a mid-game structured event — a UV light scan of the room or artifact at a specific act break — that ensures the UV evidence surfaces regardless of whether players find it organically. This creates a reliable trigger for the Thief's threshold.
+**Remediation:** UV evidence surfacing now uses the distributed-clue approach (see Part Six) — three independent paths, any one triggers the chain.
 
 **THIN SPOT 3: The office break-in physical evidence (Thread Four, Sub-conclusion C)**
 Path 3 (physical signs of entry in the office) exists but isn't currently assigned to anyone. Players who investigate the victim's office should find something.
-**Remediation:** Design a discoverable physical clue in the victim's office space — a displaced item, a forced lock, a missing folder where something should be. Available to any player who specifically investigates the office rather than the exhibition floor.
+**Remediation:** Designed — forced lock with scratch marks and bent latch (visible to any investigator examining the office door). See Part Seven, LOCATION 2.
 
 **THIN SPOT 4: The cipher assembly**
-The cipher is referenced but not yet designed. Currently three characters hold fragments (Anchor, Reporter, Researcher) but what the assembled cipher reveals hasn't been specified.
-**Remediation:** Decide what the cipher unlocks before writing packets. Recommendation: the cipher reveals the embezzlement distribution endpoints — specifically the names and amounts connected to each unwitting recipient. This makes the cipher directly relevant to the board conspiracy's resolution rather than being a standalone puzzle.
+The cipher reveals embezzlement distribution endpoints. The business name is in the cipher; ownership is discovered through play (separate social deduction step).
+**Remediation:** Confirmed — see Part Six. Cipher fragments distributed across Anchor, Reporter, Researcher.
 
 **THIN SPOT 5: The Protector's previous murder connection to the Chemist**
 The Chemist knows a woman was involved in the previous poisoning but may not have a name. The connection between the Chemist's knowledge and the Protector's identity needs at least one bridging piece.
@@ -580,9 +267,53 @@ The Chemist knows a woman was involved in the previous poisoning but may not hav
 
 ---
 
+## PART SIX: CONFIRMED DESIGN DECISIONS
+
+**UV evidence — distributed clue approach**
+No fixed UV scan event. Three independent investigation paths:
+- Path 1: Investigating the Thief reveals a strange white residue on their gloves
+- Path 2: Investigating the centrepiece artifact reveals a matching residue
+- Path 3: Investigating the back storage room reveals the poison was accessed recently and traces glow under UV light
+
+Any one of the three triggers the chain. Players who investigate any of these locations find the evidence through their own agency.
+
+**Eyewitness observation — clue card path**
+The eyewitness observation does not need to be in a character's starting knowledge. A clue card works: "During pre-event setup, the access log shows an entry at [time] near the centrepiece display that doesn't match any authorized personnel." Discoverable through investigation of the exhibition floor or museum records.
+
+**Cipher design — confirmed**
+The cipher reveals embezzlement distribution endpoints: specific transactions pointing to a particular business. The business name is in the cipher. Who owns that business is discovered through play — a separate social deduction step that requires interaction. The business owner is one of the unwitting recipients; the ownership connection is the revelation.
+
+**Player count — confirmed at 16**
+14 core solver characters + Anchor and Latecomer as optional/flexible. If both attend: 16 solvers. If one or both drop: their information moves to clue cards as documented in Part Four.
+
+**Vote structure — confirmed**
+Two simultaneous questions:
+1. WHO IS THE MURDERER? → The Protector
+2. WHAT WAS THE VICTIM HIDING? → The embezzlement AND the Crestline family origins (both required for full resolution)
+
+Players who crack one thread get partial credit. Players who crack both get the complete picture. Debrief reveals how the two secrets intersected in the victim's operation.
+
+**Act structure — confirmed**
+
+**ACT ONE — Introduction and first impressions (30 min)**
+What should surface: Basic character relationships, the victim's death announcement, initial suspicions. The Claimant begins working the room. The Protector establishes their cover. The board faction begins their search under cover.
+Key designed beat: UV light scan of the exhibition floor at the end of Act One — a museum official announces a security protocol scan. This surfaces UV evidence on the artifact and on the Thief reliably.
+
+**ACT TWO — Investigation phase (60-75 min)**
+What should surface: The institutional fraud (Fraudster beginning to crack), the family connection (photograph moment), the Thief's threshold (UV evidence has surfaced), the office break-in becoming discoverable.
+Key designed beat: Mid-act release of a second piece of public information — the victim's final calendar or correspondence, showing who he met with in the days before the ball. This surfaces the Claimant's poisoned promise, the Fraudster's crisis conversations, and the board faction's exposure to his changed behavior.
+
+**ACT THREE — Pressure and revelation (30-45 min)**
+What should surface: The Chemist's previous murder knowledge (self-preservation threshold triggered), the family secret's proof (inscription + death record combined), the Second Board Member's relationship with the Protégé surfacing.
+Key designed beat: The original artifact's location surfaces (Thief's threshold), allowing the inscription to be examined.
+
+**ACT FOUR — Final testimonies and vote (20 min)**
+What should surface: Everything remaining. The Protector's confrontation. The Partner's disclosure to the Heir. The full embezzlement picture.
+Vote structure: Two simultaneous questions — WHO IS THE MURDERER? and WHAT WAS THE VICTIM HIDING? — rewarding players who cracked both threads.
+
 ---
 
-## PART NINE: TIMELINE — LOCATION BY LOCATION
+## PART SEVEN: TIMELINE — LOCATION BY LOCATION
 
 *Specific events, evidence, and anchor points for each of the five game locations.*
 
@@ -704,42 +435,6 @@ Someone overheard the Latecomer asking about the victim — whether he was aroun
 - Observable interaction records distributed across multiple character decks
 
 ---
-The eyewitness observation does not need to be in a character's starting knowledge. A clue card works: "During pre-event setup, the access log shows an entry at [time] near the centrepiece display that doesn't match any authorized personnel." Discoverable through investigation of the exhibition floor or museum records. No specific character carrier required.
-
-**UV evidence — distributed clue approach (revised)**
-No fixed UV scan event. Three independent investigation paths instead:
-- Path 1: Investigating the Thief reveals a strange white residue on their gloves
-- Path 2: Investigating the centrepiece artifact reveals a matching residue
-- Path 3: Investigating the back storage room reveals the poison was accessed recently and traces glow under UV light
-Any one of the three triggers the chain. Players who investigate any of these locations find the evidence through their own agency.
-
-**Cipher design — confirmed**
-The cipher reveals embezzlement distribution endpoints: specific transactions pointing to a particular business. The business name is in the cipher. Who owns that business is discovered through play — a separate social deduction step that requires interaction. The business owner is one of the unwitting recipients; the ownership connection is the revelation.
-
-**Player count — confirmed at 16**
-14 core solver characters + Anchor and Latecomer as optional/flexible. If both attend: 16 solvers. If one or both drop: their information moves to clue cards as documented in Part Five.
-
-**Vote structure — confirmed**
-Two simultaneous questions:
-1. WHO IS THE MURDERER? → The Protector
-2. WHAT WAS THE VICTIM HIDING? → The embezzlement AND the Crestline family origins (both required for full resolution)
-Players who crack one thread get partial credit. Players who crack both get the complete picture. Debrief reveals how the two secrets intersected in the victim's operation.
-
-**ACT ONE — Introduction and first impressions (30 min)**
-What should surface: Basic character relationships, the victim's death announcement, initial suspicions. The Claimant begins working the room. The Protector establishes their cover. The board faction begins their search under cover.
-Key designed beat: UV light scan of the exhibition floor at the end of Act One — a museum official announces a security protocol scan. This surfaces UV evidence on the artifact and on the Thief reliably.
-
-**ACT TWO — Investigation phase (60-75 min)**
-What should surface: The institutional fraud (Fraudster beginning to crack), the family connection (photograph moment), the Thief's threshold (UV evidence has surfaced), the office break-in becoming discoverable.
-Key designed beat: Mid-act release of a second piece of public information — the victim's final calendar or correspondence, showing who he met with in the days before the ball. This surfaces the Claimant's poisoned promise, the Fraudster's crisis conversations, and the board faction's exposure to his changed behavior.
-
-**ACT THREE — Pressure and revelation (30-45 min)**
-What should surface: The Chemist's previous murder knowledge (self-preservation threshold triggered), the family secret's proof (inscription + death record combined), the Second Board Member's relationship with the Protégé surfacing.
-Key designed beat: The original artifact's location surfaces (Thief's threshold), allowing the inscription to be examined.
-
-**ACT FOUR — Final testimonies and vote (20 min)**
-What should surface: Everything remaining. The Protector's confrontation. The Partner's disclosure to the Heir. The full embezzlement picture.
-Vote structure: Two simultaneous questions — WHO IS THE MURDERER? and WHAT WAS THE VICTIM HIDING? — rewarding players who cracked both threads.
 
 ### LOCATION 4 — THE EAST CORRIDOR
 *Semi-public. Connects exhibition floor to administrative wing. The founding photograph lives here. The victim died in the small room at the far end.*
@@ -797,5 +492,3 @@ Three observations available to any investigator who specifically approaches and
 1. The Protector and Fraudster arriving during setup hours — the Protector briefly separated while the Fraudster spoke with a colleague
 2. The Latecomer's early arrival — purposeful, scanning the room, not the manner of a social guest
 3. The Second Board Member moving toward the restricted corridor during the early ball when most guests were on the exhibition floor
-
----

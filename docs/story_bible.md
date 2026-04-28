@@ -1,6 +1,8 @@
 # STORY BIBLE
 ## The Unveiling — A Murder Mystery
-*Canonical reference document. World, plot, and characters. Not for player distribution.*
+*Canonical reference document. World, plot, threads. Not for player distribution.*
+
+*Individual character entries (knowledge, threshold, deck, key relationships) live in [`characters/`](characters/) — one file per character.*
 
 ---
 
@@ -204,6 +206,8 @@ The Instigator and the Second Board Member are looking for the distribution trai
 
 ---
 
+## THE MEMORIAL ARTIFACT
+
 **What it is:** A commissioned memorial object bearing an inscription. Physical form TBD — to be sourced from thrift/vintage stores, must be plausible in a museum display case and capable of bearing an engraved or printed inscription.
 
 **What it contains:**
@@ -223,297 +227,11 @@ Cross-referenced with the falsified death record in the museum's archive, the do
 
 ---
 
-## THE SIXTEEN SOLVER CHARACTERS
-
-*Two of these sixteen are designated optional — droppable without breaking the deduction chain. Identified once full clue redundancy is confirmed.*
-
-Each character entry contains: their role in the plot, what they know, what they're hiding, their behavioral orientation, and their **threshold** — the specific condition under which their concealment calculation flips.
-
----
-
-### THE CLAIMANT
-*The Ashford representative. The active investigator.*
-
-**What they know:** Fragments of the family story passed down through their line. A vague inherited knowledge that their ancestor was chosen, mattered, and was then erased. The victim contacted them recently with a vague promise — generosity, information, something unspecified. The nature of that promise is unclear. They came tonight partly because of him.
-
-**What they're hiding:** The full extent of their investigation. They've been pursuing this for longer than tonight. They have leads — a description of a specific piece in the collection that matches something in their family's history, and a photograph they're seeking to confirm.
-
-**Behavioral orientation:** Offensive. Moves through the room with purpose. Trades information for information. Structurally incentivized to share because sharing is how they get what they need. The most visibly active investigator in the room.
-
-**The photograph:** They carry a photograph — or a description of one — that, when compared to a framed image in the museum's east corridor (the Crestline Grandfather at the institution's founding ceremony), reveals the connection between the two family lines. The moment two players realize they're describing the same image is unscripted and unforced.
-
-**Threshold:** When the provenance documentation and the inscription are cross-referenced. Before that, they have leads without proof. After, they have proof without full understanding of what happened to the victim. The murder becomes secondary — or rather, becomes the thing standing between them and what they actually came here for.
-
-**Key dynamic:** Natural temporary alliance with the Protégé — both active, both moving toward the same truth, for completely opposite reasons. Collision underneath: the full truth about the victim is not something the Protégé will enjoy hearing.
-
----
-
-### THE HEIR
-*The Crestline representative. Pride on the surface, fear underneath, and a question they've never been able to answer.*
-
-**What they know:** The family history as officially told — a founding myth built on the grandfather's generosity and the ancestor's vision. A fragment they carry without fully understanding: something small and deniable that has never quite made sense. A locked room in the family estate. A name spoken by a dying relative that didn't match any family record. A date that didn't align with the official account. It feels like a family quirk. It has always felt like more.
-
-**What they're hiding:** The fear beneath the pride. They present as proud and certain of their legacy. Underneath is an anticipatory dread they have never been able to name — the sense that the family is built on something that won't hold weight if examined too carefully.
-
-**Their active secondary goal:** Tonight, surrounded by people who might know things, is the first time they've ever been in proximity to an answer to the fragment. They're not investigating the murder. They're not trying to expose the family. They want to resolve this one specific thing that has been quietly bothering them their whole life. They're using tonight's chaos as cover to ask questions they've never felt able to ask before — carefully, obliquely, in ways that don't reveal what they're actually looking for.
-
-**The tension:** The defensive posture and the investigative goal are in conflict in a way the Heir doesn't yet understand. They think resolving the fragment is a private matter, separate from everything else happening tonight. They don't know that resolving it will unravel the family narrative entirely. The defensiveness doesn't disappear when the truth arrives — it becomes a choice rather than a default.
-
-**Behavioral orientation:** Primarily defensive, but with a specific forward-moving thread. Other players will observe them occasionally asking unexpected questions that don't seem connected to the murder investigation — because they aren't. That pattern is itself a clue to what they're actually after.
-
-**Relationship to the photograph:** There is a framed photograph in the east corridor of the museum — their grandfather at the founding ceremony. They have walked past it their whole life. They have never looked at it carefully. Tonight they will.
-
-**Relationship to the Partner:** The Partner knows more than the Heir. This asymmetry is the core tension between them — the family member pursuing a question and the retainer who already knows the answer, deciding whether protecting the family means telling the truth or continuing to bury it.
-
-**Threshold:** Two-stage. First: resolving the fragment — understanding what it actually means. This is the moment the private question becomes a family crisis. Second: deciding what to do with that understanding. The defensive posture becomes a choice. They can suppress it, the way every generation before them has. Or they can let it surface. That choice is theirs alone.
-
----
-
-### THE PROTECTOR
-*The killer. The most controlled person in the room.*
-
-**What they know:** Everything about the murder. The method, the timing, the access point, the alibi. The previous murder and the Chemist's role in it. The family secret and the victim's leverage over the Crestline family — she was paid to silence the whistleblower, which means she knows more about the Ashford/Crestline situation than almost anyone. The Fraudster's crisis and what it would have cost.
-
-**What they're hiding:** All of the above. Presented as wealthy, refined, and legitimate — the respectable surface that money purchased. The past before the money is buried so completely that even the Fraudster doesn't know.
-
-**Behavioral orientation:** Controlled. Has done this before. Won't be visibly nervous, won't make obvious mistakes. Possibly charming. The most dangerous person in the room is the one who seems least likely to be.
-
-**The masquerade:** The victim looked at the costume and never considered what was wearing it. He ran his standard play — leverage through love — and found the one person whose love made her more dangerous, not less.
-
-**Threshold:** Never voluntarily. The Protector cracks only when confronted with irrefutable physical evidence — UV residue connecting her to the artifact — AND someone who has assembled enough of the other threads to make denial untenable. Even then, she may deny until the final vote forces the issue. She is the hardest character to break and the most satisfying when broken.
-
-**The emotional weight:** Everything she built — the money, the respectability, the clean history — is a gift to the person she loves, who doesn't know they received it. She took away the Fraudster's agency, their chance to make their own reckoning, without their knowledge. If the Fraudster ever finds out the full truth of what was done for them, that moment is the game's most emotionally loaded beat.
-
----
-
-### THE FRAUDSTER
-*The archaeologist. Villain and victim simultaneously.*
-
-**What they know:** The full extent of their own fraud — which artifacts are genuine, which are exaggerated, which are outright fabrications. The victim's leverage over them. The names of the people who authenticated their work under pressure or payment. The general shape of the institutional conspiracy, though not all its details.
-
-**What they're hiding:** All of the above. Also: a growing suspicion about their partner's secret history. The Fraudster knows almost nothing about the Protector's life before they met. The gaps are too clean, the past too absent. They've been too preoccupied with their own crisis to pursue this suspicion — but tonight, with everything unraveling, the suspicion sharpens.
-
-**Behavioral orientation:** Defensive, but approaching a breaking point. They were going to confess before the Protector intervened. They don't know intervention happened — they only know that the pressure they felt a few weeks ago has mysteriously lifted. Something feels different. They can't name what.
-
-**Threshold:** Discovering what the Protector did on their behalf. This is the crack. Everything before it is the wall. Once they know, their orientation flips completely — they are no longer protecting themselves. They are reckoning with the fact that someone they love committed murder to protect them from their own conscience.
-
-**Key relationship:** The Chemist. They know each other through the institutional thread. The Chemist's knowledge of the fraud runs alongside the Fraudster's own — two people who know the same secret from different angles, with different levels of culpability.
-
----
-
-### THE CHEMIST
-*Museum staff. Guilty of one murder, potentially framed for another.*
-
-**What they know:** The previous poisoning — they supplied and administered it, knowingly, on behalf of the Protector acting for the Crestline family. The victim's leverage over them rested entirely on this. They know the method, the substance, the effect.
-
-**What they're hiding:** Their participation in the previous murder. Tonight, they don't know the victim is dead. They don't know the same method was used. They don't know they're about to become the most chemically implicated person in the room.
-
-**Behavioral orientation:** Self-protective, operating on incomplete information. Their priority is keeping the previous murder buried. They have no idea a second shoe is about to drop.
-
-**Threshold:** Realizing they're being implicated in a murder they didn't commit, through a method they recognize as their own work. Self-preservation flips their orientation — staying quiet is now more dangerous than controlled disclosure. They will trade their knowledge of the previous murder for protection from the current one. This makes them one of the most valuable information sources in the room once their threshold is triggered — but reaching that threshold requires someone surfacing the UV evidence.
-
----
-
-### THE STEWARD
-*The museum board member. Willful ignorance meeting its limit.*
-
-**What they know:** The general shape of the victim's arrangement with the museum — the funding dependency, the unusual conditions attached to the collection, the suppressed research papers. She knew something was wrong with how certain artifacts were being handled. She chose not to look closely enough to know exactly what.
-
-**What they're hiding:** The deal she made. Not a crime — a mutual understanding. She benefited from the victim's patronage in ways that required her continued cooperation. She told herself this was institutional pragmatism. Tonight that story is becoming harder to maintain.
-
-**Behavioral orientation:** Ambiguous — neither primarily offensive nor primarily defensive. She's protecting a reputation rather than a crime, which means she can investigate without it being suicidal. Her willful ignorance is eroding as the evening progresses.
-
-**Threshold:** When the provenance documentation surfaces and plausible deniability collapses. She can no longer claim she didn't know — because now she does know, and everyone in the room can see the moment she found out. Her arc is the game's institutional conscience: the person who kept the machine running by not asking questions, now forced to ask them.
-
-**Immersive function:** Embodies the gap between what the museum presents publicly and what it actually is. The masquerade theme in institutional form.
-
----
-
-### THE PROTÉGÉ
-*The victim's mentee. The clean investigator with a compromised foundation.*
-
-**What they know:** The victim as they understood him — a mentor, a patron, a person who saw something in them and chose to invest in it. Genuine affection and genuine grief. Fragments of the institutional arrangement they encountered without understanding their significance. A warm ongoing relationship with the Second Board Member, who has been a source of support and continuity in the victim's absence.
-
-**What they don't know:** That the victim's patronage was corrupt — funded in part through embezzled institutional money. That the Second Board Member's support was also funded through the same scheme. That the career they built and the gratitude they feel are sitting on a foundation that doesn't bear scrutiny. Almost nothing they believed about their own story was accurate.
-
-**What they're hiding:** Nothing relevant to the murder. Their secrets are personal and professional — insecurities, private ambitions, the particular vulnerability of someone who knows their success depended on another person's belief in them.
-
-**Behavioral orientation:** Offensive, emotion-driven. Investigating not for strategic advantage but because not knowing is worse. Their trust in the Second Board Member means they periodically find themselves steered away from threads they were following without understanding why — that steering is a clue other players can observe.
-
-**The thankfulness problem:** They received real benefits and felt real gratitude. The revelation that both the victim's patronage and the board member's support were funded by stolen money doesn't erase what they built — but it changes what it means. That moral complexity doesn't resolve cleanly. The question "was any of it real?" runs through both relationships simultaneously.
-
-**Threshold:** Two thresholds. First: the revelation that the victim's philanthropy was systematically weaponized — can they absorb this and continue investigating, or does it break them? Second, and harder: discovering the Second Board Member's role. The person they've been leaning on tonight is also compromised. The grief driving them forward becomes entangled with a fresh betrayal at exactly the moment they're closest to the truth.
-
-**Key dynamic with the Second Board Member:** They trust them. That trust is being used. Whether the board member's genuine care and the financial exploitation can coexist is the question their relationship poses — and it's the same question the Protégé is already asking about the victim.
-
----
-
-### THE REPORTER
-*The journalist. The information hub.*
-
-**What they know:** The most connective tissue of anyone in the room. The previous whistleblower contacted them before disappearing — left information, documents, a partial account of what they'd found. The Reporter has been sitting on this for months, unable to verify it, unwilling to publish without corroboration. Tonight, in this room, surrounded by the people the whistleblower was investigating, is the first chance to get that corroboration.
-
-**What they're hiding:** The extent of what they know. They came tonight with an agenda — not to solve the murder, but to finish the story the whistleblower started.
-
-**Behavioral orientation:** Offensive but methodical. Doesn't lie — holds back, deflects, redirects, but won't invent. This creates a specific dynamic: players who ask her direct questions get direct answers, but she asks more than she answers. She's the hub the other threads run through if players can figure out how to reach her.
-
-**Physical evidence:** Carries or has access to photographic or documentary evidence from the whistleblower — the most explosive piece she holds back until she's certain it will land with the right person at the right moment.
-
-**Threshold:** The moment she can verify what the whistleblower found and knows she has enough to publish. Before that, she's building. After, she's deciding what to do with what she has. Her threshold isn't a crack — it's a release.
-
----
-
-### THE THIEF
-*The red herring. Guilty of something, just not murder.*
-
-**What they know:** What the Instigator told them — enough to identify the centrepiece artifact as a specific target. They were not told why, or were told a partial reason. They replaced the artifact with a replica before the event. They have no knowledge of the poison or the murder.
-
-**What they're hiding:** The theft. And the Instigator — they know who commissioned the job and have a strong incentive not to share that information.
-
-**Behavioral orientation:** Defensive, but greed-driven rather than shame-driven. They'll act suspiciously under questioning because they are guilty of something — this makes them a natural red herring. UV residue on their fingers from handling the artifact looks damning and is not conclusive.
-
-**Threshold:** When the UV evidence surfaces and they realize they're implicated in a murder investigation rather than a theft investigation. At that point, self-preservation requires distinguishing between what they actually did and what they're being accused of. They will trade the Instigator's identity for distance from the murder charge.
-
-**The Instigator connection:** The Thief's inside knowledge came from the Instigator — a character who knew what the provenance documentation contained and wanted it removed before the anniversary drew fresh scrutiny. The Instigator's identity and motivation is the thread this character eventually pulls loose.
-
----
-
-### THE WITNESS
-*The drunkard. False self-suspicion. Unwitting accomplice.*
-
-**What they know:** A partial evening with a critical gap. They were the Instigator's accomplice in the office break-in — this is what fills the memory gap they can't account for. During the break-in, they found a partial document in the victim's files that they pocketed without fully understanding it. The document contains a reference pointing toward the family thread — a name, a location, or a transaction connected to the Crestline foundation that doesn't read as a standard financial record. They have been carrying it all evening without knowing what it means.
-
-**What they're hiding:** The office break-in and their role in it. They know they were doing something they shouldn't have been doing during the critical window. The alcohol on top of the stress of the break-in tipped them into the memory gap. They can't cleanly account for the window — which means they can't rule out that they did something worse.
-
-**Behavioral orientation:** Anxious self-investigation, now with an additional layer. They're not just trying to determine if they committed murder — they're managing the knowledge that they committed a different crime that night, which they can't reveal without implicating themselves and the Instigator.
-
-**Threshold:** Two thresholds. First: when someone provides a detail about what they almost saw during the poisoning window — something that confirms they were in a different part of the building when the murder happened. This unlocks the memory gap and converts them from red herring to witness. Second: when the Instigator's scheme is close enough to exposure that staying quiet is no longer safer than controlled disclosure.
-
-**The document they found:** Points toward the family thread but is not the only path to that information. The Researcher's provenance work and the Claimant's photograph are independent routes. The mystery doesn't collapse if the Witness never shares it — but if they do share it, it creates an unexpected bridge between the board conspiracy and the family secret that nobody anticipated.
-
-**Key dynamic with the Instigator:** They are bound together by the break-in. The Instigator needs the Witness quiet. The Witness needs the Instigator to confirm they didn't do anything worse. Each has something the other needs — a relationship with genuine tension running through it.
-
----
-
-### THE INSTIGATOR
-*The board conspirator. The architect of the diversion. The one who got there first — in a different way.*
-
-**What they know:** The full shape of the embezzlement scheme. Their own participation and the Steward's. The victim's accumulation of incriminating records. The layout of the victim's private office and what was found there — partial records, not enough. The Thief's identity and commission.
-
-**What they're hiding:** All of the above. Presenting as a concerned board member participating in the murder investigation. Their actual investigation is running underneath — reconstructing where the victim stored the remaining financial records, who might be holding fragments without knowing it.
-
-**Behavioral orientation:** Controlled and purposeful — a different flavor of control from the Protector. Where the Protector is managing the emotional temperature of the room, the Instigator is managing the informational temperature. They are looking for specific things in every conversation. Their questions are never innocent.
-
-**The parallel with the Protector:** Both identified the victim as a threat and took action on the same night. Neither knows the other acted. The Instigator arranged the diversion and the break-in. The Protector arranged the murder. When these two characters realize they were both moving against the same man on the same night, the confrontation — private or public — is one of the game's most charged moments. The Instigator did not kill anyone. The Protector did. The moral distinction between them is real but uncomfortable.
-
-**The Thief's position:** The Thief was a decoy. When the Thief's threshold is reached and they reveal they were hired as a diversion, the trail leads directly here. The Instigator's exposure depends on whether the Thief stays quiet — making the Instigator's management of the Thief one of their active concerns tonight.
-
-**Threshold:** When the Thief is about to reveal the commission, or when the office break-in is independently discovered. Either event collapses their cover story. At that point they face a choice: control the narrative by getting ahead of the revelation, or accelerate their search and hope to find what they're looking for before exposure arrives.
-
-**Distinguishing factors from the Steward:** The Instigator took active operational steps. They are not reluctant. They made a calculated decision and executed it. Their guilt is clear-eyed where the Steward's is willfully obscured.
-
----
-
-### THE STEWARD
-*The museum board member. Reluctant embezzlement participant. Willful ignorance meeting its limit.*
-
-**What they know:** The general shape of the embezzlement — enough to be implicated, not enough to understand its full scope. The victim recruited her into the arrangement gradually, which is consistent with how he operated generally. She also knows the general shape of the victim's arrangement with the museum — the funding dependency, the unusual conditions on the collection, the suppressed research. She suspected something was wrong with how certain artifacts were being managed and chose not to look closely.
-
-**What they're hiding:** Her participation in the embezzlement. Her deal with the victim more broadly. The fact that she knew more than she admitted to herself for a long time.
-
-**Behavioral orientation:** Ambiguous and increasingly unstable. She is not primarily an obstructor, but she is not free to investigate cleanly either. The embezzlement exposure and the murder investigation are two separate threats closing in simultaneously.
-
-**Distinguishing factors from the Instigator:** She was drawn in, not recruited as an equal. She made a deal without reading the fine print. Her guilt is real but her culpability is different in kind — she looked away rather than acting. Tonight she is discovering that willful ignorance has a legal dimension she hadn't considered.
-
-**Threshold:** Two thresholds. First: when the provenance documentation surfaces and her institutional deniability collapses — she can no longer claim she didn't know something was wrong with the collection. Second: when the embezzlement thread gets close enough to exposure that controlled disclosure becomes safer than continued concealment. The second threshold may produce an unexpected alliance with the Researcher, whose evidence implicates the board but potentially offers the Steward a path to cooperation rather than prosecution.
-
-**Relationship with the Instigator:** They share the embezzlement secret but not the operational knowledge of tonight's break-in. The Steward doesn't know about the office break-in or the Thief commission. When she finds out — and she will — her reaction to discovering her co-conspirator took unilateral action on the same night the victim died is its own dramatic beat.
-
----
-
-### THE LATECOMER
-*Intended to kill. Arrived too late. Morally stranded.*
-
-**What they know:** The approximate time of death — they arrived to commit their own planned act and found the victim already dead. This is the most precise timeline anchor in the game. They also know why they were there and what they intended, which they cannot share without exposing their intention.
-
-**What they're hiding:** Their presence at the scene. Their intention. The Ashford-aligned motivation behind their plan — they are a sympathizer who decided to take things into their own hands, believing the legal and investigative avenues were too slow or too compromised. They are innocent of the murder and guilty of the intention.
-
-**Behavioral orientation:** Defensive in a specific way — not protecting a crime they committed, but protecting the knowledge that they were about to commit one. Their timeline information is the most valuable piece they hold, and they will trade it only when the cost of concealment exceeds the cost of disclosure.
-
-**Threshold:** When the investigation gets close enough that their presence at the scene is about to be discovered anyway. They will trade the timeline anchor for the understanding that their intention — though present — was not the act. This is a character who needs to be reached, not a character who reaches out.
-
-**The moral weight:** They went there to do something. Someone else got there first. They are neither hero nor villain — they are the question of what it means to intend something and be prevented from doing it by luck or circumstance.
-
----
-
-### THE ANCHOR
-*The puzzle anchor. The logical trail.*
-
-**What they know:** A piece of the puzzle that is legible on its own but uninterpretable without context. Possibly given directly by the victim in the days before his death — he may have been using this character as an unwitting repository, storing something with someone he believed was safe precisely because they didn't understand its significance.
-
-**What they're hiding:** Nothing of consequence. No personal stake in who wins or loses the investigation. Follows the logical trail wherever it leads.
-
-**Behavioral orientation:** Neutral-investigative. The character most purely driven by puzzle-solving logic rather than self-interest. In a room full of people calculating angles, this character is the one asking "but what does this actually mean?"
-
-**Threshold:** When enough pieces arrive to make the puzzle solvable. This character's threshold isn't a crack — it's an assembly. They don't protect anything; they just need sufficient information to understand what they're holding. The right questions unlock the right answers.
-
-**Design note:** Give this character a specific component of the cipher or a document that requires another character's piece to become interpretable. The structural requirement of combining information is the information-sharing mechanic for this character.
-
----
-
-### THE PARTNER
-*The Crestline loyalist. What the family knows but the heir doesn't.*
-
-**What they know:** The Crestline family history at a level the current generation doesn't have access to. They have served the family long enough to know that what officially happened — the founding, the bequest, the legacy — and what actually happened are not entirely the same thing. They may know the previous murder was commissioned by a Crestline family member, though perhaps not its full details.
-
-**What they're hiding:** The extent of their knowledge. They have spent decades deciding that protecting the family means protecting the current generation from truths the previous generation buried. Tonight that calculation is becoming untenable.
-
-**Behavioral orientation:** Protective-defensive, but increasingly conflicted. Their loyalty is to the family — but which version of the family? The one built on the theft, or the one that would exist if the truth were acknowledged? This is the question their arc revolves around.
-
-**Threshold:** When the Heir is clearly in danger of losing everything and the Partner realizes that suppression is no longer a viable protection strategy. At some point, protecting the family means telling the truth rather than suppressing it. The threshold is the moment they decide that the Heir deserves to know what they're actually defending.
-
-**Key dynamic:** Carries historical knowledge the Heir doesn't have. This asymmetry between the family member and the family retainer navigating the same crisis at different information levels is dramatically rich — both are trying to protect the family; neither is certain they're doing the right thing.
-
----
-
-### THE SECOND BOARD MEMBER
-*The burial faction. Protecting a relationship at the cost of the truth.*
-
-**What they know:** The full shape of their own participation in the embezzlement. The general distribution of funds — not the specific destinations, but the mechanism. The Instigator's operational moves tonight, partially — they know about the office break-in and the Thief commission because the Instigator briefed them, though perhaps not completely. They know the Protégé received funds through their personal arrangement and has no idea.
-
-**What they're hiding:** Their embezzlement participation. Their relationship with the Protégé and the financial arrangement underneath it. Their fundamental disagreement with the Instigator about strategy tonight — they want everything buried and the money written off; the Instigator wants recovery. This disagreement is the board conspiracy's internal fracture.
-
-**What they believe:** That protecting the Protégé means keeping everything buried. That the Protégé's clean reputation is worth more than the recovered funds. That the Instigator is taking unnecessary risks by searching for the distribution trail, because every search creates new exposure.
-
-**Behavioral orientation:** Protective and increasingly tense. Watching the Protégé closely. Steering them away from certain conversations without explaining why. Using the genuine warmth of the relationship as cover for information management. Their care for the Protégé is real — that's what makes them complicated rather than simply villainous.
-
-**The internal conflict with the Instigator:** Two people in the same conspiracy who want incompatible outcomes tonight. The Instigator's search for the distribution trail is exactly the kind of attention the Second Board Member wants to avoid. Every lead the Instigator pursues creates potential exposure. They are technically allies and functionally in opposition.
-
-**Threshold:** When the Protégé gets close enough to the financial trail that continued silence stops protecting them and starts endangering them further. The choice becomes: be the one who tells the Protégé the truth, or be the one who gets caught. That choice — between controlled disclosure and discovered concealment — is the emotional core of this character's arc.
-
-**The relationship dynamic:** They may genuinely care about the Protégé. The financial arrangement doesn't preclude real feeling. That ambiguity — was any of it real? — mirrors the question the Protégé is already asking about the victim. Two corrupted relationships being examined simultaneously, one from the outside and one from the inside.
-
----
-
-**What they know:** They came closer than anyone to independently identifying the significance of the provenance documentation. Their research paper on the collection's origins was blocked from publication — they were told it was a funding issue, a board decision, an academic dispute. They suspected none of those were true. They have notes, drafts, research materials — documentation they brought tonight specifically to confront the victim with.
-
-**What they're hiding:** The confrontation they planned. Now that the victim is dead, their planned confrontation has no target — which means their research materials are now the most important documents in the room, and they don't yet know it.
-
-**What they don't know:** Their research grant was improperly sourced — funded through the embezzlement in a way that couldn't survive scrutiny. The real reason their paper was suppressed wasn't only the provenance threat to the family secret. It was also that scrutiny of the research funding would surface the embezzlement trail. The victim suppressed their work to protect himself from two directions simultaneously.
-
-**Behavioral orientation:** Was offensive (planned confrontation with the victim), now recalibrating. The murder has disrupted their agenda without eliminating their motivation. They still want answers — they just no longer know who to confront.
-
-**Threshold:** Two thresholds. First: when someone asks them the right question and they trust that person enough to answer honestly — the Claimant is the natural catalyst. Second: when the compromised funding surfaces. Their intellectual integrity is intact; their funding provenance is not. When they discover this, they face a new calculation about how and when to surface their research materials, which are now critical for two separate reasons — the family secret and the embezzlement trail.
-
-**Bridge function:** Their research connects the institutional thread to the family thread. They are the only character who has come close to connecting both independently. Their suppressed work also inadvertently bridges the board conspiracy — the funding trail that killed their paper connects to the embezzlement scheme. This makes them the most informationally dangerous character in the room for the board faction, the Crestline family, and potentially the Protector simultaneously.
-
----
-
 ## PLAYER COUNT STRUCTURE
 
 **16 core solver characters** — designed completely, game works with all 16 present.
 
-**2 optional solver characters** — The Anchor is the primary candidate; their information can be redistributed into the clue deck. Second optional character to be identified once clue redundancy is confirmed.
+**2 optional solver characters** — The Anchor is the primary candidate; their information can be redistributed into the clue deck. The Latecomer is the secondary candidate (their time-of-death anchor moves to a clue card found near the body if absent).
 
 **2 performer characters** — filled by players beyond the 16 solver count. Designed after the solver web is complete.
 
@@ -521,26 +239,28 @@ Each character entry contains: their role in the plot, what they know, what they
 
 ---
 
-## CHARACTER WORKING NAMES — FULL LIST
+## CHARACTER ROSTER
 
-| Working Name | Role | Primary Thread(s) |
+Each character has a dedicated file in [`characters/`](characters/) — their entry, knowledge, threshold, deck, and key relationships in one place.
+
+| Character | Role | Primary Thread(s) |
 |---|---|---|
-| THE CLAIMANT | Ashford representative | Family |
-| THE HEIR | Crestline representative | Family |
-| THE PARTNER | Crestline loyalist | Family |
-| THE PROTECTOR | The killer | Killer's story / Family / Institutional |
-| THE FRAUDSTER | The archaeologist | Institutional / Killer's story |
-| THE CHEMIST | Museum staff | Institutional / Killer's story |
-| THE RESEARCHER | Museum researcher | Institutional / Family (bridge) |
-| THE STEWARD | Museum board member | Board conspiracy / Institutional |
-| THE INSTIGATOR | Board conspirator | Board conspiracy |
-| THE PROTÉGÉ | Victim's mentee | Victim's inner circle |
-| THE REPORTER | Journalist | Connective tissue / Family |
-| THE THIEF | The decoy | Board conspiracy (unwitting) |
-| THE WITNESS | The drunkard / accomplice | Board conspiracy / Timeline |
-| THE LATECOMER | Intended to kill | Family (Ashford sympathizer) / Timeline |
-| THE ANCHOR | Puzzle anchor | Cipher / Board conspiracy fragment |
-| THE SECOND BOARD MEMBER | Additional board voice | Board conspiracy |
+| [The Claimant](characters/claimant.md) | Ashford representative | Family |
+| [The Heir](characters/heir.md) | Crestline representative | Family |
+| [The Partner](characters/partner.md) | Crestline loyalist | Family |
+| [The Protector](characters/protector.md) | The killer | Killer's story / Family / Institutional |
+| [The Fraudster](characters/fraudster.md) | The archaeologist | Institutional / Killer's story |
+| [The Chemist](characters/chemist.md) | Museum staff | Institutional / Killer's story |
+| [The Researcher](characters/researcher.md) | Museum researcher | Institutional / Family (bridge) |
+| [The Steward](characters/steward.md) | Museum board member | Board conspiracy / Institutional |
+| [The Instigator](characters/instigator.md) | Board conspirator | Board conspiracy |
+| [The Second Board Member](characters/second-board-member.md) | Additional board voice | Board conspiracy |
+| [The Protégé](characters/protege.md) | Victim's mentee | Victim's inner circle |
+| [The Reporter](characters/reporter.md) | Journalist | Connective tissue / Family |
+| [The Thief](characters/thief.md) | The decoy | Board conspiracy (unwitting) |
+| [The Witness](characters/witness.md) | The drunkard / accomplice | Board conspiracy / Timeline |
+| [The Latecomer](characters/latecomer.md) | Intended to kill | Family (Ashford sympathizer) / Timeline |
+| [The Anchor](characters/anchor.md) | Puzzle anchor | Cipher / Board conspiracy fragment |
 
 ---
 
@@ -557,19 +277,16 @@ Each character entry contains: their role in the plot, what they know, what they
 ---
 
 ## OPEN QUESTIONS
-*(To be resolved before character packets are written)*
+*(Cross-cutting plot/world questions. Character-specific TBDs live in the character files.)*
 
 - [ ] Character names — victim, all sixteen solver characters, family ancestors (Edmund/William placeholders)
 - [ ] Museum and foundation name
 - [ ] Physical form of the memorial artifact
-- [ ] The Second Board Member — full character design
 - [ ] Specific content of family thread fragments (Witness document, Anchor component)
 - [ ] What the Instigator found in the office and what they missed
-- [ ] Precise murder timeline — times for poisoning, ball start, death, office break-in
+- [ ] Precise murder timeline — times for poisoning, ball start, death, office break-in (mostly resolved in `information_web.md` Part Nine, confirm)
 - [ ] Location of the body at game start and who knows
-- [ ] The cipher — what it encodes, what solving it reveals, how it is distributed
-- [ ] Investigation mechanics — action points or equivalent
-- [ ] Social conflict resolution mechanic — hot seat mechanic from reference brainstorms is a candidate
-- [ ] Smoking Gun mechanic — one physical evidence item per player they control (from reference brainstorms — worth considering)
-- [ ] Which two solver characters are designated as optional/droppable
+- [ ] The cipher — what business name it encodes, owner identity
+- [ ] Investigation mechanics — precise action point counts per player
+- [ ] Smoking Gun mechanic — one physical evidence item per player they control (worth considering — see reference brainstorms)
 - [ ] Performer character designs (after solver web is complete)
