@@ -58,12 +58,20 @@ Embodies the gap between what the museum presents publicly and what it actually 
 - The victim's funding arrangement specifics — she knew more than she admitted
 - The artifact eyewitness path (she saw the Protector during setup — see thin spot remediation)
 
+## Free Hook (Phase 1 public knowledge)
+
+*Listed on the master Roleplay Prompts table given to all players at the start of play.*
+
+> **THE STEWARD** is one of the museum's senior board members and carries herself accordingly — she has been visibly working the room, greeting guests by name, performing institutional welcome. She is the ranking museum representative present and several characters defer to her. She moves easily between staff, donors, and guests.
+
+Opens conversation as a natural meet-the-host moment — *"Thank you for hosting,"* *"What's the museum's plans next year?"* — without exposing her embezzlement participation, willful ignorance, or eyewitness observation. She can perform institutional pride convincingly; that performance is part of her cover.
+
 ## Deck (locked)
 
 ### Card 1 — The eyewitness observation
 **Type:** Elicited (surface)
 
-**Investigator prompt:** *"Ask THE STEWARD about the pre-event setup, the museum's arrangements, or anything she observed before the floor opened. She must answer truthfully."*
+**Investigator prompt** (physical card text): *"Ask THE STEWARD about the pre-event setup, the museum's arrangements, or anything she observed before the floor opened. She must answer truthfully."*
 
 **Steward-side trigger (in packet):**
 *"If asked about the pre-event setup or what you observed before the ball opened — you must reveal:*

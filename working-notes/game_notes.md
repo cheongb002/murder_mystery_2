@@ -6,10 +6,30 @@
 
 ## INVESTIGATION SYSTEM
 
-### Action Points
-Each player receives a fixed number of action points at the start of the game. Spending a point allows investigation of a location or character. Points are finite — players cannot investigate everything, which creates meaningful choices about where to focus.
+### Two-phase economy
 
-Specific point values TBD (will be set during playtesting). Rough guidance: enough points to investigate approximately half the available targets, forcing prioritization.
+The investigation runs in two phases:
+
+**Phase 1 — Mingling (first 30 minutes).** No action points. Every character has one **Free Hook** entry — a publicly-visible roleplay invitation (a costume detail, posture, observable behavior) printed on a master roleplay-prompt table that all players receive at the start of play. Any player can approach any character and ask about their hook freely. The hook is the conversational entry point; the actual scene that follows is roleplay, not card-draw. Use this phase for introductions, ice-breaking, scanning the room.
+
+**Phase 2 — Investigation (after 30 minutes).** Action points begin. Each player receives **1 AP every 30 minutes**. APs are spent to investigate a character's deck (Cards 1–4) or a location. The Free Hook is not in the deck — it sits outside as a public-knowledge slot.
+
+The phase transition is signalled by a designed beat — typically the announcement of the murder investigation or the UV light scan from `information_web.md` Part Six. The transition is the moment energy shifts from mingling to deduction.
+
+### The Free Hook
+
+Each character's packet contains exactly one Free Hook — a one-line, publicly-observable detail the character is comfortable being seen with. It does NOT count against the deck. It is meant to:
+
+- Be visible to anyone in the room without investigation
+- Invite a natural conversational opening (*"What's that you're carrying?"*, *"You've been at that photograph for a while — anything interesting?"*)
+- NOT expose the character's agenda or any restricted information
+
+The hook is delivered to all players via a master Roleplay Prompts table at the start of play, listing each character (working name + actual name) alongside their hook. This means players can decide who to approach during Phase 1 based on what catches their eye.
+
+### Action Points
+During Phase 2, each player receives 1 AP every 30 minutes. Spending a point allows investigation of a character's deck or a location. APs are finite within each window — players cannot investigate everything, which creates meaningful choices.
+
+Specific point counts and game length TBD (will be set during playtesting). Rough guidance: 30-min Phase 1 + 3 × 30-min investigation windows = 4 AP per player across investigation phases, which is enough to investigate ~25% of targets meaningfully — prioritization is essential.
 
 ### Role-Based Access
 Not all locations are accessible to all characters. Access is determined by character background and role:
@@ -63,10 +83,13 @@ This preserves character psychology (the investigatee behaves consistently with 
 (See [`.claude/skills/clue-card-design/SKILL.md`](../.claude/skills/clue-card-design/SKILL.md) for full guidance.)
 
 - Cards must be evidential (concrete observable things), not psychological (feelings, vague memories)
-- Card 1 must not expose the character's agenda — it should open roleplay naturally
+- Each character has a Free Hook (publicly-known roleplay invitation, see *Two-phase economy* above) PLUS up to 4 deck cards. The Free Hook is not Card 1 — Card 1 is the first AP-investigated card and may carry real information.
 - Deep cards are gated by the character's threshold
 - Performer-leaning characters (fragment-keepers like the Heir) should mix self-centered fragments with at least one card that moves another character's story forward
-- **GM-doc vs physical card:** the per-character files in `docs/characters/` are GM-side and may include context the investigator wouldn't have (thread names, threshold trigger conditions, design rationale). The actual physical card given to the investigator must use only language the investigator could plausibly know to use. Investigator prompts should ask about generic topics (e.g., "her work, her sources") not pre-loaded specifics (e.g., "the whistleblower she knew") unless prior cards have surfaced that specific. When designing each card, mark the investigator-prompt portion as "physical card text" so production can pull it cleanly.
+- **GM-doc vs physical card:** the per-character files in `docs/characters/` are GM-side and may include context the investigator wouldn't have (thread names, threshold trigger conditions, design rationale). The actual physical card given to the investigator must use only language the investigator could plausibly know to use. When designing each card, mark the investigator-prompt portion as "physical card text" so production can pull it cleanly.
+- **Threshold parity rule:** a card's threshold must not depend on information at its own depth or deeper from another character's deck. A Card 4 threshold may include surfacing of any other character's Card 3 or shallower, but never another Card 4. This prevents threshold deadlock (two Card 4s waiting on each other) and ensures threshold triggers are always reachable through the natural depth-by-depth investigation flow.
+- **New-information rule:** every card must reveal information to the investigator that they could not have known from prior cards already in play. A card whose content is purely a confirmation of something the investigator already knows fails this rule and should be redesigned.
+- **No-assumed-knowledge rule:** the physical-card investigator prompt must use only language the investigator can plausibly produce given the cards they've already drawn (theirs and others' that have been publicly revealed). Because investigators draw cards in order (1 → 2 → 3 → 4), each card's prompt may build on its own preceding cards and any publicly-revealed information from other characters — but must not assume specific knowledge from cards the investigator hasn't seen. Generic topical questions ("about her work, her sources") are always safe; specific named entities ("the whistleblower she knew") are only safe if those entities have been surfaced previously.
 
 ---
 

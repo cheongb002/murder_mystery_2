@@ -61,24 +61,25 @@ Two-stage.
 - The Crestline family's position as the game's second threshold revelation
 - The Partner's disclosure (by being in enough danger that the Partner's calculation changes)
 
+## Free Hook (Phase 1 public knowledge)
+
+*Listed on the master Roleplay Prompts table given to all players at the start of play.*
+
+> **THE HEIR** has been observed spending unusual time at the founding photograph in the east corridor, troubled by something in it.
+
+Opens conversation naturally — *"What's up with that photograph that's been troubling you?"* — allowing the Heir to deliver exposition organically without exposing their full agenda.
+
 ## Deck (locked)
 
-### Card 1 — Founding photograph observation
+### Card 1 — The grandmother's locket
 **Type:** Observable (surface)
-
-The Heir has been observed spending unusual time at the founding photograph in the east corridor, troubled by something in it.
-
-**Roleplay hook:** opens conversation naturally — *"what's up with that photograph that's been troubling you?"* — allowing the Heir to deliver exposition organically. Does NOT expose their agenda.
-
-### Card 2 — The grandmother's locket
-**Type:** Observable (surface-mid)
 
 The Heir has been observed carrying or wearing a small locket. It clearly belonged to someone older — doesn't quite match the formal attire — and they touch it absently, glance at it more than is casual. It was their grandmother's.
 
-### Card 3 — The grandmother's deathbed name and the inscription
+### Card 2 — The grandmother's deathbed name and the inscription
 **Type:** Elicited (mid-deep)
 
-**Investigator prompt:** *"Ask THE HEIR about their grandmother, the locket they carry, or names that have been bothering them. They must answer truthfully."*
+**Investigator prompt** (physical card text): *"Ask THE HEIR about their grandmother, the locket they carry, or names that have been bothering them. They must answer truthfully."*
 
 **Heir-side trigger (in packet):**
 *"If asked about your grandmother, the locket, or names you've been turning over privately — you must reveal:*
@@ -94,10 +95,10 @@ The Heir has been observed carrying or wearing a small locket. It clearly belong
 
 The Heir presents the fragment without interpreting it. Other characters connect "William" to the Ashford ancestor through the photograph moment with the Claimant, the Reporter's materials, or the Researcher's provenance. The Heir does not exposit the Ashford connection — they offer evidence the room then assembles.
 
-### Card 4 — Vague recognition of THE PROTECTOR
+### Card 3 — Vague recognition of THE PROTECTOR
 **Type:** Elicited (deep, selfless — advances another character's story)
 
-**Investigator prompt:** *"Ask THE HEIR if they recognize anyone in the room from prior Crestline family gatherings or social circles. They must answer truthfully."*
+**Investigator prompt** (physical card text): *"Ask THE HEIR if they recognize anyone in the room from prior Crestline family gatherings or social circles. They must answer truthfully."*
 
 **Heir-side trigger (in packet):**
 *"If asked whether you recognize anyone here from Crestline circles or past family events — you must reveal:*
@@ -112,9 +113,13 @@ The Heir presents the fragment without interpreting it. Other characters connect
 
 This is the selfless card — surfaces a fragment that helps expose THE PROTECTOR and connect Thread Three to the Crestline family. The Heir doesn't know what they're contributing; they're just noting a fragment of recognition. Other characters connect it to the previous murder.
 
+### Card 4 — TBD
+
+After the Free Hook migration (founding photograph observation moved out of the deck), the Heir's deck has 3 cards. A fourth deep card is open for design — should advance another character or thread, threshold-gated if appropriate.
+
 ## Notes
 
 - The specific fragment is locked: a name spoken by the Heir's dying grandmother. The name is "William" (Ashford ancestor's first name).
 - Locket inscription year is TBD — placeholder until the Ashford-ancestor timeline is locked.
 - All `THE PROTECTOR`-style placeholder titles in this deck will need replacing with character names once those are locked (tracked in README).
-- Card 4's recognition is bidirectional knowledge — see [`protector.md`](protector.md) for the corresponding entry on her side.
+- Card 3's recognition is bidirectional knowledge — see [`protector.md`](protector.md) for the corresponding entry on her side.

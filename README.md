@@ -153,14 +153,18 @@ Two simultaneous secret ballots:
 
 **Deck audit** — working through each character's clue deck card by card. Per-character progress lives in each character file under the `## Deck` section in [`docs/characters/`](docs/characters/).
 
-**Completed:**
-- [Claimant](docs/characters/claimant.md): 4 cards locked at title/principle level (full evidential text TBD)
+**Free Hook + paid deck structure (locked).** Each character has a Free Hook (Phase 1 public knowledge — published on the master Roleplay Prompts table) plus up to 4 paid deck cards. See [`working-notes/game_notes.md`](working-notes/game_notes.md) for the two-phase economy.
 
-**In progress:**
-- [Heir](docs/characters/heir.md): all 4 cards locked (photograph, locket, grandmother + inscription, vague recognition of THE PROTECTOR). Year on locket inscription pending Ashford-ancestor timeline.
-- [Reporter](docs/characters/reporter.md): all 4 cards locked (notebook, whistleblower connection, broad contents of materials, threshold-gated release of evidence placing THE PROTECTOR at previous murder).
-- [Steward](docs/characters/steward.md): all 4 cards locked (eyewitness observation of THE PROTECTOR pre-event, institutional knowledge of funding/suppressed research, willful-ignorance admission [threshold 1], embezzlement participation [threshold 2]).
-- [Chemist](docs/characters/chemist.md): all 4 cards locked (UV penlight, inventory discrepancy, domain expertise on the compound, previous-murder participation [threshold-gated, pivotal Thread One reveal]).
+**Completed (Free Hook + 4 paid cards):**
+- [Claimant](docs/characters/claimant.md): Hook = visible photograph; Cards 1-4 cover photograph contents/match, victim's oblique warning, prior correspondence, full Ashford story (threshold-gated).
+
+**In progress (Free Hook + 3 paid cards locked, Card 4 TBD):**
+- [Heir](docs/characters/heir.md): Hook = founding photograph behavior. Cards 1-3: locket, grandmother + inscription, vague recognition of THE PROTECTOR.
+- [Reporter](docs/characters/reporter.md): Hook = notebook. Cards 1-3: whistleblower connection, broad contents, threshold-gated release of evidence placing THE PROTECTOR at previous murder.
+- [Chemist](docs/characters/chemist.md): Hook = UV penlight (lendable). Cards 1-3: inventory discrepancy, domain expertise, previous-murder participation (threshold-gated, pivotal Thread One reveal).
+
+**Completed (Free Hook + 4 paid cards):**
+- [Steward](docs/characters/steward.md): Hook = senior host performing institutional welcome. Cards 1-4: eyewitness observation of THE PROTECTOR pre-event, institutional knowledge of funding/suppressed research, willful-ignorance admission (threshold 1), embezzlement-participation + new info on victim's leverage-building (threshold 2).
 
 **Remaining for deck audit:**
 Partner, Protector, Fraudster, Researcher, Instigator, Second Board Member, Protégé, Thief, Witness, Latecomer, Anchor.

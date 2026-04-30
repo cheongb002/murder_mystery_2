@@ -47,16 +47,17 @@ Realizing they're being implicated in a murder they didn't commit, through a met
 - The Protector's connection to the previous murder (partial — they know a woman matching the Protector's description was involved, may not have a name)
 - The poison method — confirms what investigators are looking at is the same compound
 
+## Free Hook (Phase 1 public knowledge)
+
+*Listed on the master Roleplay Prompts table given to all players at the start of play.*
+
+> **THE CHEMIST** has a small UV penlight on their person — part of their professional kit as museum staff with conservation/forensic-chemistry duties. Visible if you're paying attention; can be borrowed or requested for inspection of suspect surfaces. They will lend it without resistance — it's a normal professional tool.
+
+The penlight is a practical resource for the room. Anyone can ask to borrow it during Phase 1; investigators can use it to surface UV evidence on the centrepiece, the Thief's gloves, or the storage room without spending an AP on the Chemist's deck.
+
 ## Deck (locked)
 
-### Card 1 — UV penlight on the Chemist's person
-**Type:** Observable (surface)
-
-THE CHEMIST has a small UV penlight on their person — part of their professional kit as museum staff with conservation/forensic-chemistry duties. Visible if you're paying attention; can be borrowed or requested for inspection of suspect surfaces. They will lend it without resistance — it's a normal professional tool.
-
-**Selfless:** the penlight is a practical resource for the room. Investigators can use it to surface UV evidence on the centrepiece, the Thief's gloves, the storage room — accelerating the chain that leads to THE PROTECTOR.
-
-### Card 2 — Inventory discrepancy
+### Card 1 — Inventory discrepancy
 **Type:** Elicited (surface-mid)
 
 **Investigator prompt** (physical card text): *"Ask THE CHEMIST about their workspace, the chemical storage they manage, or anything unusual they've noticed at work recently. They must answer truthfully."*
@@ -73,7 +74,7 @@ THE CHEMIST has a small UV penlight on their person — part of their profession
 
 **Three-clue positioning:** corroborates the storage-room evidence (Location 1, Visit 1). Other paths: missing vial as physical evidence in the storage room itself (discoverable by staff-access investigators), UV traces near chemical storage.
 
-### Card 3 — Domain expertise: identifying the compound
+### Card 2 — Domain expertise: identifying the compound
 **Type:** Elicited (mid-deep)
 
 **Investigator prompt** (physical card text): *"Ask THE CHEMIST to apply their forensic chemistry expertise to whatever they can identify about the poison or the UV residue. They must answer truthfully."*
@@ -92,10 +93,12 @@ THE CHEMIST has a small UV penlight on their person — part of their profession
 
 This is also THE CHEMIST's domain-knowledge proactive offer per design principles: when UV residue comes up in any conversation, they can offer this expertise without waiting for an AP investigation.
 
-### Card 4 — Previous murder participation
+### Card 3 — Previous murder participation
 **Type:** Elicited (deep, threshold-gated)
 
-**Trigger condition:** THE CHEMIST's threshold has fired — self-preservation flips. Triggers: UV evidence surfaces AND Card 3 has identified the method AND investigators are starting to zero in on the Chemist as a person of access. OR: explicit framing pressure (someone publicly suggests they did it). OR: THE REPORTER releases her whistleblower evidence and the Chemist sees it. The point is the cost of silence has begun to exceed the cost of disclosure.
+**Trigger condition:** THE CHEMIST's threshold has fired — self-preservation flips. Triggers: UV evidence surfaces AND their own Card 2 has identified the method AND investigators are starting to zero in on the Chemist as a person of access. OR: explicit framing pressure (someone publicly suggests they did it). OR: THE REPORTER releases her whistleblower evidence and the Chemist sees it (Reporter's Card 3 — same depth as this card; see threshold-parity note below). The point is the cost of silence has begun to exceed the cost of disclosure.
+
+**Threshold parity check:** the Reporter's Card 3 release is at the same depth as this card. Strictly under the parity rule, a Card 3 threshold should depend only on Card 2 or shallower. However, the Reporter's Card 3 is itself unlocked by Card-2-shallow triggers (her threshold uses Heir Card 2, Chemist Card 2, Claimant Cards 1-2). So if the Reporter's Card 3 has fired, it implies the upstream Card-2-shallow conditions are already in play in the room — meaning the Chemist could equivalently fire on those upstream conditions. The Reporter's release is best understood as a *sufficient signal* that the upstream conditions are met, not as a strict prerequisite. Acceptable within parity rules.
 
 **Investigator prompt** (physical card text): *"Press THE CHEMIST on whether they have any history with this method or this compound — past cases, prior incidents, anyone they've worked with on something similar. They must answer truthfully if their threshold has fired."*
 
@@ -112,12 +115,16 @@ This is also THE CHEMIST's domain-knowledge proactive offer per design principle
 
 *Frame as a controlled, calculated disclosure under pressure. Self-preservation, not catharsis. You're trading information for protection."*
 
-**Three-clue positioning:** completes Thread One Sub-conclusion A (the poison method connecting to prior history) AND Sub-conclusion C (motive — pattern of protective logic). Pairs with THE REPORTER's Card 4 (whistleblower evidence) and THE HEIR's Card 4 (vague recognition) to fully expose THE PROTECTOR.
+**Three-clue positioning:** completes Thread One Sub-conclusion A (the poison method connecting to prior history) AND Sub-conclusion C (motive — pattern of protective logic). Pairs with THE REPORTER's Card 3 (whistleblower evidence) and THE HEIR's Card 3 (vague recognition) to fully expose THE PROTECTOR.
+
+### Card 4 — TBD
+
+After the Free Hook migration (UV penlight moved out of the deck), the Chemist's deck has 3 cards. A fourth deep card is open for design — could surface technical details of the previous murder (specific compound, technique, traceable purchase records), behavioral observations of THE PROTECTOR earlier tonight, or other corroborating institutional knowledge.
 
 ## Notes
 
-- Card 4 is the structural pivot of Thread One. Multiple paths must converge to fire the threshold — this is by design, not a single fragility.
-- The Chemist's domain expertise (Card 3) should be offered proactively in roleplay whenever UV/forensic topics surface, per the design principles. Card 3 formalizes what they'd volunteer; their proactive offers don't require AP investigation.
+- Card 3 is the structural pivot of Thread One. Multiple paths must converge to fire the threshold — this is by design, not a single fragility.
+- The Chemist's domain expertise (Card 2) should be offered proactively in roleplay whenever UV/forensic topics surface, per the design principles. Card 2 formalizes what they'd volunteer; their proactive offers don't require AP investigation.
 - The compound's specific name and class is TBD — should be designed alongside the centrepiece artifact's physical form (production decision).
 - Pre-threshold deflection on Card 4 follows the pattern locked in `working-notes/game_notes.md` (threshold-gated cards section).
 - Pairs with THE REPORTER's evidence: when the Chemist confirms the woman's identity matches the Reporter's whistleblower evidence, the Protector is exposed publicly. This is the climactic Thread Three reveal.
