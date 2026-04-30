@@ -290,7 +290,7 @@ Each character has a dedicated file in [`characters/`](characters/) — their en
 - [ ] Character names — victim, all sixteen solver characters, family ancestors (Edmund/William placeholders)
 - [ ] Museum and foundation name
 - [ ] Physical form of the memorial artifact
-- [ ] Specific content of family thread fragments (Witness document, Anchor component)
+- [x] ~~Specific content of family thread fragments (Witness document, Anchor component)~~ — both locked: Witness document is a handwritten Ashford lineage chart in the victim's hand; Anchor component is a transaction log dominated by Aldridge & Co. as conduit destination
 - [ ] What the Instigator found in the office and what they missed
 - [ ] Precise murder timeline — times for poisoning, ball start, death, office break-in (mostly resolved in `information_web.md` Part Nine, confirm)
 - [ ] Location of the body at game start and who knows

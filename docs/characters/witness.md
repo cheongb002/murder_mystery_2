@@ -85,12 +85,23 @@ Opens conversation as the comic relief / drunk uncle figure — *"You holding up
 **Threshold-gated within the card:** the Witness will resist sharing the document until something has shifted — typically Card 1 (memory gap) being publicly known, OR another character has named them as a possible witness to something they don't remember, OR direct Hot Seat pressure.
 
 **What surfaces (GM-side):**
-- THE WITNESS produces a folded document from an inner pocket. They do not know how it got there or what it says
-- The document is a partial financial record, but with a reference that points toward the family thread — a name, a location, or a transaction connected to the Crestline foundation that doesn't read as a standard financial entry
-- THE WITNESS has no context for it. They can describe finding it without remembering when or where
-- Cross-referenced with the Witness's memory gap (Card 1) and the office break-in evidence (Location 2), this surfaces the bridge between Thread Four (board conspiracy) and Thread Two (family secret)
 
-**Three-clue positioning:** the unexpected bridge from board conspiracy to family thread. Independent of THE CLAIMANT's photograph and THE RESEARCHER's provenance work — three independent paths to the family-thread evidence. Per `information_web.md`, the mystery does not collapse if this card is never surfaced; if it is, it creates a satisfying connection between the two threads.
+THE WITNESS produces a folded sheet of yellowed paper from an inner pocket. They do not know how it got there or what it says.
+
+The document is a handwritten lineage chart in Edward Whitfield's hand — terse, oblique, the same style as his notebook. It was filed among his financial papers (which is why the Witness pocketed it during the office break-in — at a glance it looks like a list of names and dates, financial-adjacent), but its content is genealogical, not transactional.
+
+**The chart shows the Ashford line:**
+- Top entry: *"W.A. — d. 1908, Westhaven."*
+- Below: a sparse tree of descendants. Names, dates, locations. One-letter status codes in the margins ("a" / "d" / "?").
+- **THE CLAIMANT's full name** appears in the chart, with a margin annotation in the victim's hand: *"active — anniversary outreach planned."*
+- **The previous whistleblower's name** appears separately, with the annotation: *"silenced, complete."*
+- Bottom of the page: *"EW review"* — Edward Whitfield's internal shorthand for "my files."
+
+The chart reads as genealogical research at a glance. To anyone who knows the Ashford story (THE CLAIMANT, THE RESEARCHER, THE REPORTER, THE LATECOMER), it's a chilling document: the victim has been actively tracking the Ashford lineage, treating leverage management as an ongoing project. The Claimant's "active — anniversary outreach planned" annotation is the victim's preparation for the poisoned promise; the whistleblower's "silenced, complete" annotation is the previous murder logged as a finished task.
+
+THE WITNESS has no context for it. They can describe finding it without remembering when or where. They can hand it over.
+
+**Three-clue positioning:** the unexpected bridge from board conspiracy to family thread. Independent of THE CLAIMANT's photograph and THE RESEARCHER's provenance work — multiple independent paths to the family-thread evidence; the mystery does not collapse if this card is never surfaced. If it is surfaced, it creates a satisfying connection between three threads (Board, Family, Killer's Story — via the whistleblower annotation) and lands hard for both THE CLAIMANT (their name on the chart) and the room (the previous-murder annotation reframed as project management).
 
 ### Card 3 — The break-in confession (threshold-gated)
 **Type:** Elicited (deep, threshold-gated)
@@ -118,4 +129,5 @@ Opens conversation as the comic relief / drunk uncle figure — *"You holding up
 ## Notes
 
 - Casting: Anton (dating Shivani who plays the Anchor — lower-stakes IRL relationship overlap, no special handling needed).
-- The pocketed document is the bridge that nobody anticipated — its specific content (name / location / transaction connected to Crestline foundation) is yet to be designed.
+- The pocketed document is the bridge that nobody anticipated. Content locked: a handwritten Ashford lineage chart in the victim's hand, with THE CLAIMANT named "active — anniversary outreach planned" and the previous whistleblower named "silenced, complete." See Card 2 for full details.
+- Anton's role as a former locksmith / fine-art-handling background (forced the lock in the break-in) is consistent with his being a relatable comic/dramatic character who moonlit in a non-obvious skill.

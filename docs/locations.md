@@ -64,7 +64,7 @@ A draft letter on the desk, never sent, dated the morning of the ball. Clinical 
 
 ### Card 5 — The Witness's pocketed document (if recovered)
 **Access:** Staff/board, plus THE WITNESS surfacing the document
-A loose document the Witness took during the break-in without understanding its significance. Points toward the family thread — a name, a location, or a transaction connected to the Crestline foundation that doesn't read as a standard financial record. Not surfaceable from the office investigation directly; the document left with the Witness.
+A loose document the Witness took during the break-in without understanding its significance. The document is a handwritten lineage chart of the Ashford line in the victim's hand — terse, oblique, filed among financial papers but genealogical in content. Names William Ashford (d. 1908), traces descendants including THE CLAIMANT (annotated "active — anniversary outreach planned"), and includes the previous whistleblower (annotated "silenced, complete"). Not surfaceable from the office investigation directly; the document left with the Witness during the break-in. See [`witness.md`](characters/witness.md) Card 2 for the full content.
 
 **Cross-references:** the forced lock corroborates THE WITNESS's role in the break-in (their Card 2/3 surfacing). Card 2 (sequential gap) corroborates THE INSTIGATOR's confession (their Card 2). Location 5 access logs explain who lost office access recently.
 
