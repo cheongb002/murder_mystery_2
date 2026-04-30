@@ -47,17 +47,77 @@ Realizing they're being implicated in a murder they didn't commit, through a met
 - The Protector's connection to the previous murder (partial — they know a woman matching the Protector's description was involved, may not have a name)
 - The poison method — confirms what investigators are looking at is the same compound
 
-## Deck (TBD)
+## Deck (locked)
 
-### Card 1 — TBD
-Surface card; should not expose the previous murder. Possibly: visible discomfort during UV-related conversations.
+### Card 1 — UV penlight on the Chemist's person
+**Type:** Observable (surface)
 
-### Card 2 — TBD
-### Card 3 — TBD
-### Card 4 — TBD
-Deep card surfaces the previous murder; threshold-gated by UV evidence.
+THE CHEMIST has a small UV penlight on their person — part of their professional kit as museum staff with conservation/forensic-chemistry duties. Visible if you're paying attention; can be borrowed or requested for inspection of suspect surfaces. They will lend it without resistance — it's a normal professional tool.
+
+**Selfless:** the penlight is a practical resource for the room. Investigators can use it to surface UV evidence on the centrepiece, the Thief's gloves, the storage room — accelerating the chain that leads to THE PROTECTOR.
+
+### Card 2 — Inventory discrepancy
+**Type:** Elicited (surface-mid)
+
+**Investigator prompt** (physical card text): *"Ask THE CHEMIST about their workspace, the chemical storage they manage, or anything unusual they've noticed at work recently. They must answer truthfully."*
+
+**Chemist-side trigger (in packet):**
+*"If asked about your workspace, the chemical storage, or workplace anomalies — you must reveal:*
+- *A vial of [compound — TBD specifics] is missing from your storage*
+- *You noticed the discrepancy recently — within the last few days*
+- *You don't know who took it or precisely when it went missing*
+- *You haven't reported it formally yet — you wanted to investigate first*
+- *The compound is one you're familiar with professionally; it has medical/forensic uses; not over-the-counter; would require specialized access*
+
+*Frame as professional concern surfacing as a workplace anomaly — not yet connected to the murder."*
+
+**Three-clue positioning:** corroborates the storage-room evidence (Location 1, Visit 1). Other paths: missing vial as physical evidence in the storage room itself (discoverable by staff-access investigators), UV traces near chemical storage.
+
+### Card 3 — Domain expertise: identifying the compound
+**Type:** Elicited (mid-deep)
+
+**Investigator prompt** (physical card text): *"Ask THE CHEMIST to apply their forensic chemistry expertise to whatever they can identify about the poison or the UV residue. They must answer truthfully."*
+
+**Chemist-side trigger (in packet):**
+*"If asked to apply your expertise to the poison or UV residue — you must reveal:*
+- *You can identify the compound from its UV fluorescence pattern*
+- *It's a contact poison from a specific class — uncommon, restricted access*
+- *The application method (coating an object surface) is consistent with the residue patterns visible on the centrepiece*
+- *Anyone touching a coated surface would have residue transferred — onset approximately one hour for full effect*
+- *You stop short of saying who could have accessed it — describe only the technical profile*
+
+*Frame as professional forensic analysis. You know more than you're surfacing; this card is what you'll volunteer as a domain expert without exposing yourself."*
+
+**Three-clue positioning:** Path 2 (Expert) of three for "the poison method" (Thread One Sub-conclusion A in `information_web.md`). Selfless — advances the room's understanding without revealing the Chemist's history.
+
+This is also THE CHEMIST's domain-knowledge proactive offer per design principles: when UV residue comes up in any conversation, they can offer this expertise without waiting for an AP investigation.
+
+### Card 4 — Previous murder participation
+**Type:** Elicited (deep, threshold-gated)
+
+**Trigger condition:** THE CHEMIST's threshold has fired — self-preservation flips. Triggers: UV evidence surfaces AND Card 3 has identified the method AND investigators are starting to zero in on the Chemist as a person of access. OR: explicit framing pressure (someone publicly suggests they did it). OR: THE REPORTER releases her whistleblower evidence and the Chemist sees it. The point is the cost of silence has begun to exceed the cost of disclosure.
+
+**Investigator prompt** (physical card text): *"Press THE CHEMIST on whether they have any history with this method or this compound — past cases, prior incidents, anyone they've worked with on something similar. They must answer truthfully if their threshold has fired."*
+
+**Chemist-side trigger (in packet):**
+*"Pre-threshold (UV evidence not surfaced, no framing pressure): you deflect. 'I've worked with similar compounds in conservation contexts — that's not the same as having any connection to this murder.' AP is spent; the card is held until threshold.*
+
+*Once your threshold has fired (self-preservation requires controlled disclosure) and you're pressed on prior incidents — you must reveal:*
+- *You participated in a previous poisoning some years ago — supplied and administered*
+- *You did NOT do it alone — a woman came for the work; she handled the actual administration; you provided the compound and the technical setup*
+- *That woman worked for a senior Crestline family member at the time — they commissioned the killing of an Ashford-aligned whistleblower*
+- *The victim had leverage over you because of this — that's why you've stayed silent*
+- *You did NOT participate in tonight's murder. The same method being used makes you a frame; you need protection more than silence now*
+- *You can describe the woman from the previous poisoning — physical/behavioral details. If THE REPORTER's whistleblower evidence has surfaced (or surfaces after this), you confirm the match: it's THE PROTECTOR*
+
+*Frame as a controlled, calculated disclosure under pressure. Self-preservation, not catharsis. You're trading information for protection."*
+
+**Three-clue positioning:** completes Thread One Sub-conclusion A (the poison method connecting to prior history) AND Sub-conclusion C (motive — pattern of protective logic). Pairs with THE REPORTER's Card 4 (whistleblower evidence) and THE HEIR's Card 4 (vague recognition) to fully expose THE PROTECTOR.
 
 ## Notes
 
-- The Reporter's whistleblower materials should include a description or partial identifier matching the Protector. Not a name — a detail. When investigators share this with the Chemist, the Chemist recognizes it. (Thin spot remediation flagged in `information_web.md`.)
-- The Chemist's domain expertise is one of three paths to the poison-method conclusion (alongside the Researcher's provenance of suppressed papers and the Fraudster's authentication knowledge of the replica).
+- Card 4 is the structural pivot of Thread One. Multiple paths must converge to fire the threshold — this is by design, not a single fragility.
+- The Chemist's domain expertise (Card 3) should be offered proactively in roleplay whenever UV/forensic topics surface, per the design principles. Card 3 formalizes what they'd volunteer; their proactive offers don't require AP investigation.
+- The compound's specific name and class is TBD — should be designed alongside the centrepiece artifact's physical form (production decision).
+- Pre-threshold deflection on Card 4 follows the pattern locked in `working-notes/game_notes.md` (threshold-gated cards section).
+- Pairs with THE REPORTER's evidence: when the Chemist confirms the woman's identity matches the Reporter's whistleblower evidence, the Protector is exposed publicly. This is the climactic Thread Three reveal.
