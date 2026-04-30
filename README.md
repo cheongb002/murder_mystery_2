@@ -28,7 +28,8 @@
 ```
 /docs/
   story_bible.md          — World, plot, four threads, victim, murder, embezzlement scheme, memorial artifact
-  information_web.md      — Cross-character views: thread resolution paths, key interactions, timeline, locations, locked design decisions
+  information_web.md      — Cross-character views: thread resolution paths, key interactions, timeline narrative, locked design decisions
+  locations.md            — Formal location decks: 5 locations × 3-6 Observable clue cards each, with access tiers and cross-pointers
   casting.md              — Player assignments, post-casting briefings, safety tools, real-life relationship considerations
   characters/             — One file per character: entry, knowledge, threshold, deck cards, key relationships
     claimant.md           heir.md                  partner.md
@@ -49,7 +50,7 @@
   reference_copilot_museum_heist.md       — Earlier AI brainstorm (reference only)
 ```
 
-**For character-specific work:** read the relevant file in `docs/characters/` first — it's the single source of truth for that character. For cross-cutting questions (plot, threads, threshold dependencies), read `docs/story_bible.md` and `docs/information_web.md`. For mechanics questions, read `working-notes/game_notes.md`.
+**For character-specific work:** read the relevant file in `docs/characters/` first — it's the single source of truth for that character. For location-based investigation, read `docs/locations.md`. For cross-cutting questions (plot, threads, threshold dependencies), read `docs/story_bible.md` and `docs/information_web.md`. For mechanics questions, read `working-notes/game_notes.md`.
 
 ---
 
@@ -153,21 +154,31 @@ Two simultaneous secret ballots:
 
 **Deck audit** — working through each character's clue deck card by card. Per-character progress lives in each character file under the `## Deck` section in [`docs/characters/`](docs/characters/).
 
-**Free Hook + paid deck structure (locked).** Each character has a Free Hook (Phase 1 public knowledge — published on the master Roleplay Prompts table) plus up to 4 paid deck cards. See [`working-notes/game_notes.md`](working-notes/game_notes.md) for the two-phase economy.
+**Free Hook + paid deck structure (locked).** Each character has a Free Hook (Phase 1 public knowledge — published on the master Roleplay Prompts table) plus 2-4 paid deck cards. Each location has its own deck of 3-6 Observable cards. See [`working-notes/game_notes.md`](working-notes/game_notes.md) for the two-phase economy and [`docs/locations.md`](docs/locations.md) for location decks.
+
+**Card type balance (with locations counted):** roughly 57% Observable / 40% Elicited / 3% mixed across all character + location decks. Character decks lean Elicited (memories, expertise, confessions); location decks are entirely Observable (paper trails, physical evidence). Paper-trail content lives at locations where possible; characters carry the things only they can give.
 
 **Completed (Free Hook + 4 paid cards):**
 - [Claimant](docs/characters/claimant.md): Hook = visible photograph; Cards 1-4 cover photograph contents/match, victim's oblique warning, prior correspondence, full Ashford story (threshold-gated).
+- [Steward](docs/characters/steward.md): Hook = senior host performing institutional welcome. Cards 1-4: eyewitness observation of THE PROTECTOR pre-event, institutional knowledge of funding/suppressed research, willful-ignorance admission (threshold 1), embezzlement-participation + leverage-building (threshold 2).
 
-**In progress (Free Hook + 3 paid cards locked, Card 4 TBD):**
+**Completed (Free Hook + 3 paid cards):**
 - [Heir](docs/characters/heir.md): Hook = founding photograph behavior. Cards 1-3: locket, grandmother + inscription, vague recognition of THE PROTECTOR.
 - [Reporter](docs/characters/reporter.md): Hook = notebook. Cards 1-3: whistleblower connection, broad contents, threshold-gated release of evidence placing THE PROTECTOR at previous murder.
-- [Chemist](docs/characters/chemist.md): Hook = UV penlight (lendable). Cards 1-3: inventory discrepancy, domain expertise, previous-murder participation (threshold-gated, pivotal Thread One reveal).
+- [Chemist](docs/characters/chemist.md): Hook = museum staff lanyard + UV penlight visible. Cards 1-3: quiet investigation of workplace anomaly, domain expertise, previous-murder participation (threshold-gated, pivotal Thread One reveal).
+- [Researcher](docs/characters/researcher.md): Hook = research folio + body discovery. Cards 1-3: finding the body, suppressed paper + provenance, compromised funding (threshold-gated).
+- [Fraudster](docs/characters/fraudster.md): Hook = celebrated guest visibly preoccupied. Cards 1-3: replica identification, suspicion of THE PROTECTOR's past, fraud + network confession (threshold-gated).
+- [Partner](docs/characters/partner.md): Hook = shadowing the Heir, formal old-guard demeanor. Cards 1-3: old service to Crestlines, knowledge of theft commission tonight, family history disclosure (threshold-gated).
 
-**Completed (Free Hook + 4 paid cards):**
-- [Steward](docs/characters/steward.md): Hook = senior host performing institutional welcome. Cards 1-4: eyewitness observation of THE PROTECTOR pre-event, institutional knowledge of funding/suppressed research, willful-ignorance admission (threshold 1), embezzlement-participation + new info on victim's leverage-building (threshold 2).
+**Completed (Free Hook + 2 paid cards):**
+- [Instigator](docs/characters/instigator.md): Hook = concerned board member with oddly specific questions. Cards 1-2: distributed observation of paper-trail-style questioning, break-in/commission confession (threshold-gated). Paper trail moved to Location 5.
+- [Second Board Member](docs/characters/second-board-member.md): Hook = visibly close to Protégé, fatherly/maternal concern. Cards 1-2: distributed observation of steering Protégé, arrangement + burial confession (threshold-gated). Paper trail moved to Location 5.
+
+**Locations (Free hook = floor plan map; all cards Observable):**
+- [`docs/locations.md`](docs/locations.md): 5 locations × 3-6 cards each. Locations 1-5 fully drafted with access tiers and cross-pointers.
 
 **Remaining for deck audit:**
-Partner, Protector, Fraudster, Researcher, Instigator, Second Board Member, Protégé, Thief, Witness, Latecomer, Anchor.
+Protector, Protégé, Thief, Witness, Latecomer, Anchor.
 
 ---
 

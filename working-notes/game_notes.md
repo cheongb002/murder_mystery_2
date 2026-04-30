@@ -48,7 +48,13 @@ Each access tier has clues the other tiers cannot reach directly. The full pictu
 
 ## CLUE DECK SYSTEM
 
-Each character has a dedicated clue deck, ordered surface → deep. (See per-character files in [`docs/characters/`](../docs/characters/) for individual decks.)
+Each character has a dedicated clue deck, ordered surface → deep. (See per-character files in [`docs/characters/`](../docs/characters/) for individual decks.) Each of the five game locations also has its own deck — see [`docs/locations.md`](../docs/locations.md). Locations are entirely Observable; characters mix Observable and Elicited cards.
+
+**Two investigation surfaces:**
+- **Character decks** carry personal accounts, memories, expertise, body-language observations, confessions. Mix of Observable (external observation, distributed witness accounts) and Elicited (memories, confessions, the character's voice).
+- **Location decks** carry physical evidence, paper trails, environmental observations. All Observable. Some location cards have access tier requirements (any / staff / board / persuasion).
+
+When designing a card, ask: is this content *about who the character is* (character deck) or *about what is in the world* (location deck)? Paper trails specifically about a character (their access history, their grants) belong at locations; the character's *response to* or *behavior around* that paper trail belongs in the character's deck. Cross-pointers between character decks and location cards are documented in each character file.
 
 **Drawing rules:**
 - Investigating a character draws the first card not yet publicly revealed or previously drawn by that player

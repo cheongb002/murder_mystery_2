@@ -61,17 +61,56 @@ When the Thief is about to reveal the commission, or when the office break-in is
 - The office break-in (when the Witness's threshold forces it)
 - The embezzlement's full scope (when their own threshold is triggered)
 
-## Deck (TBD)
+## Free Hook (Phase 1 public knowledge)
 
-### Card 1 — TBD
-Surface card; possibly: their access revocation history visible in administrative records (observable through reception/board access).
+> **THE INSTIGATOR** is a board member of the museum and has been visibly performing concerned-board-member-in-a-crisis throughout the evening — circulating to many characters, asking gentle questions about the victim's recent behavior. Their concern reads as appropriate. Their questions, on closer attention, are oddly specific.
 
-### Card 2 — TBD
-### Card 3 — TBD
-### Card 4 — TBD
-Deep card surfaces the office break-in or commission of Thief; threshold-gated.
+Opens conversation as a fellow concerned investigator — *"I'm trying to understand what happened tonight,"* *"Did the victim seem himself to you recently?"* — without exposing the embezzlement, the office break-in, or the Thief commission. The "oddly specific" texture is observable to attentive players but not yet legible.
+
+## Deck (locked)
+
+### Card 1 — Asking the wrong questions
+**Type:** Observable (distributed across other characters' observations)
+
+**Investigator prompt** (physical card text): *"Ask other characters what THE INSTIGATOR has been talking to them about tonight. Compile what you hear."*
+
+**What surfaces (GM-side):**
+- Multiple characters can confirm THE INSTIGATOR has asked them very specific questions: *"Did the victim mention anyone he was meeting in the days before? Did he hand you anything to keep? Have you seen any of his private files recently? Did he ask you about a particular business or transaction?"*
+- The questions are not those of someone investigating a murder. They are those of someone investigating a paper trail
+- The pattern is observable to investigators who triangulate across multiple characters' interactions with the Instigator
+- THE INSTIGATOR does not know players are comparing notes on what they've been asked
+
+**Three-clue positioning:** observable corroboration of Thread Four Sub-conclusion D (board members' search behavior). Triangulates with THE SECOND BOARD MEMBER's similar pattern (different priority — burial rather than recovery).
+
+**Cross-pointer:** THE INSTIGATOR's recently revoked office access is documented at [`Location 5`](../locations.md#location-5--the-entrance-and-reception-area), Card 4 — investigators can find that paper trail directly through Reception records investigation rather than the Instigator's deck.
+
+### Card 2 — The break-in and the commission (threshold-gated)
+**Type:** Elicited (deep, threshold-gated)
+
+**Trigger condition:** THE INSTIGATOR's threshold has fired — exposure is imminent. Triggers: THE THIEF's reveal of the commission (Thief surfacing the Instigator as commissioner); OR THE WITNESS's reveal of the office break-in (Witness Card 2-shallow surfacing); OR Location 5 Card 4 (access revocation) combined with Location 2 Card 1 (forced lock) confronted to the Instigator directly.
+
+**Threshold parity check:** Thief and Witness surfacing-content is at Card 2 or shallower; Location 5 Card 4 + Location 2 Card 1 are location cards (all Observable, no parity rule applied to locations). Compliant.
+
+**Investigator prompt** (physical card text): *"Confront THE INSTIGATOR with the evidence you have assembled — the access history, the forced lock, the diversion. Ask what they were looking for. They must answer truthfully if their threshold has fired."*
+
+**Instigator-side trigger (in packet):**
+*"Pre-threshold (no exposure yet): you deflect with operational composure — 'I'm not sure what you're suggesting. My access history is a matter of standard administrative process.' AP is spent; card is held until threshold.*
+
+*Once your threshold has fired and you're confronted with assembled evidence — you must reveal:*
+- *You commissioned the theft of the centrepiece. The Thief was a decoy*
+- *The actual operation was an office break-in. You and THE WITNESS entered the victim's private office during the diversion*
+- *You took a sequential section of his financial records — partial, not enough to neutralize the threat. The records were encoded; you couldn't read them without keys you didn't have*
+- *You were looking for the embezzlement records the victim was holding over you and the other board participants. He had been accumulating evidence to expose you*
+- *You can describe what you found and what you did NOT find. You can name THE STEWARD as a co-participant (though not the same kind — she was reluctant)*
+- *You can describe your disagreement with THE SECOND BOARD MEMBER about strategy: you wanted recovery, they wanted burial*
+- *You did NOT kill the victim. You arranged a diversion and a search; murder was not on your itinerary tonight. You were trying to neutralize a threat through information, not violence*
+
+*Frame as a controlled, calculated disclosure. The cover is gone; cooperation is now your best play."*
+
+**Three-clue positioning:** completes Thread Four Sub-conclusions B (Thief commission), C (office break-in), and partially A (embezzlement existed — Steward provides Path 2; cipher provides Path 3). The Instigator's confession is the primary path for B and C; their threshold is gated by the same evidence those sub-conclusions require to surface.
 
 ## Notes
 
 - Casting open. Player needs comfort with sustained controlled deception — the Instigator must run a full second investigation under cover of the murder one.
-- Thin spot remediation (`information_web.md`): physical signs of office entry need to be a discoverable clue regardless of whether Witness or Instigator surfaces it.
+- The Instigator's deck is now 2 cards. The third card slot was paper-trail content that lives more naturally as Location 5 Card 4 (access revocation record).
+- Thin spot remediation (`information_web.md`): physical signs of office entry are now Location 2 Card 1 (forced lock).

@@ -318,7 +318,7 @@ Vote structure: Two simultaneous questions — WHO IS THE MURDERER? and WHAT WAS
 
 ## PART SEVEN: TIMELINE — LOCATION BY LOCATION
 
-*Specific events, evidence, and anchor points for each of the five game locations.*
+*Narrative description of events at each of the five game locations. The formal card-level structure (Observable clue cards, access tiers, three-clue positioning) lives in [`locations.md`](locations.md). This section preserves the timeline narrative for design reference.*
 
 ---
 

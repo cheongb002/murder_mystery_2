@@ -111,6 +111,7 @@ Opens conversation about her work without exposing her agenda. *"What story brin
 - THE CLAIMANT's family knowledge surfacing publicly (their Cards 1-2; the photograph match + the warning conversation)
 - THE HEIR's grandmother fragment (their Card 2 — "William" name + locket)
 - Any equivalent corroboration in the room that elevates the family-thread case from "claim" to "verifiable"
+- **Players actively contributing clues to her** — bringing physical evidence, sharing what they've learned from their own investigations, or assembling a public case in her hearing. Verification is collaborative; she will accept what the room builds together as much as what individual cards reveal. Her professional standard is "I have what I need to publish," and that standard can be met by player initiative as well as by deck draws.
 
 She does not need *every* one of these — any combination that adds up to publishable verification fires the threshold. The standard is journalistic, not legal.
 

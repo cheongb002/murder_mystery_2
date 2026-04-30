@@ -48,17 +48,74 @@ Discovering what the Protector did on their behalf. This is the crack. Everythin
 - The authentication network — who was paid, who was blackmailed
 - The Protector's suspicious past (as a question, not an answer — but a question that points investigators toward the Chemist)
 
-## Deck (TBD)
+## Free Hook (Phase 1 public knowledge)
 
-### Card 1 — TBD
-Surface card; possibly: visible preoccupation observed in days before ball.
+> **THE FRAUDSTER** is a renowned archaeologist — the celebrated discoverer of the artifacts in tonight's exhibition. She has been visibly preoccupied throughout the evening: distracted during conversations, drifting away from her partner THE PROTECTOR more than usual, returning to the centrepiece display repeatedly. Her name is on the wall plaque next to the exhibition.
 
-### Card 2 — TBD
-### Card 3 — TBD
-### Card 4 — TBD
-Deep card surfaces the fraud. Threshold-gated.
+Opens conversation as a celebrated guest of honour — *"Congratulations on the exhibition,"* *"What's been on your mind tonight?"* — without exposing the fraud or her crisis. She can perform polite acknowledgement of the celebration while quietly fraying.
+
+## Deck (locked)
+
+### Card 1 — Examining the centrepiece replica
+**Type:** Observable / Elicited (surface)
+
+**Investigator prompt** (physical card text): *"Bring THE FRAUDSTER to the centrepiece display and ask her professional opinion on the piece — its condition, its provenance, anything that strikes her. She must answer truthfully."*
+
+**Fraudster-side trigger (in packet):**
+*"If brought to the centrepiece and asked your professional opinion — you must reveal:*
+- *The piece on display is a replica, not the original*
+- *You can name the specific tells: a small inconsistency in patina, a measurement off by a few millimetres against your published research notes, the wrong crackle pattern in the surface*
+- *You are confident in this identification — you have handled the original repeatedly*
+- *You do NOT know who took the original or when — only that what is here now is not what you authenticated*
+- *You do not yet surface the broader fraud (your own or the institution's); only the specific replica observation*
+
+*Frame as professional analysis. Your authority on this is the one thing that hasn't unravelled yet."*
+
+**Three-clue positioning:** Path 3 of three for "centrepiece is a replica" (Thread Four corroboration; the theft happened). Other paths: Thief's UV residue + theft admission, staff incident log noting an unfamiliar person near the centrepiece pre-opening. This is also her domain-knowledge proactive offer per design principles.
+
+### Card 2 — Suspicion of THE PROTECTOR's past
+**Type:** Elicited (mid-deep)
+
+**Investigator prompt** (physical card text): *"Ask THE FRAUDSTER about her partner THE PROTECTOR — how they met, what she knows about her partner's life before they were together, anything that has been bothering her. She must answer truthfully."*
+
+**Fraudster-side trigger (in packet):**
+*"If asked about THE PROTECTOR's history or anything that has been bothering you about her — you must reveal:*
+- *You and THE PROTECTOR have been together for several years*
+- *You know almost nothing about her life before the two of you met — she has always been vague about it*
+- *The vagueness has bothered you for some time but you have not pursued it*
+- *Recently — the last few weeks — your suspicion has sharpened. The pressure you were under from the victim mysteriously lifted shortly before the ball, and you don't know why. Something feels different and you can't name it*
+- *You do NOT have evidence; you have a structure of absences. The fact that there is no past to find is itself the thing you can't stop looking at*
+
+*Frame as the careful articulation of a private worry you have not yet said aloud — fragile, considered, surfacing for the first time."*
+
+**Three-clue positioning:** Path 3 (Circumstantial) of three for "THE PROTECTOR has prior history with violent problem-solving" (Thread One Sub-conclusion A). Functions as a question pointing investigators toward THE CHEMIST and THE REPORTER for confirmation, not independent evidence (per `information_web.md` Part One redundancy note).
+
+### Card 3 — The fraud and the network (threshold-gated)
+**Type:** Elicited (deep, threshold-gated)
+
+**Trigger condition:** THE FRAUDSTER's threshold has fired — she has crossed the breaking point she was approaching before THE PROTECTOR intervened. Triggers: someone surfaces credible evidence about THE PROTECTOR's past (the Chemist's testimony, the Reporter's evidence, the Heir's recognition) AND the Fraudster realizes what THE PROTECTOR did on her behalf; OR the institutional fraud is approaching public exposure (THE RESEARCHER's paper surfaces, THE STEWARD's willful-ignorance admission lands, etc.); OR she confronts the centrepiece replica together with the broader pattern.
+
+**Threshold parity check:** all listed triggers are Card 2 or shallower from other decks (Heir Card 2 William, Chemist Card 2 method, Researcher's Cards 1-2 provenance, Steward Card 3 willful ignorance — wait, Steward 3 is same depth). Adjusted: replace Steward Card 3 with Steward Card 2 (institutional knowledge of suppressed research). Compliant.
+
+**Investigator prompt** (physical card text): *"Press THE FRAUDSTER on the artifacts in the collection — which are genuine, which are not, and what the victim had over her. She must answer truthfully if her threshold has fired."*
+
+**Fraudster-side trigger (in packet):**
+*"Pre-threshold (no convergent pressure yet): you deflect with professional defensiveness — 'I am the authority on these pieces. I'd be careful with the implication.' AP is spent; card is held until threshold.*
+
+*Once your threshold has fired and you're pressed on the artifacts and the victim — you must reveal:*
+- *Many of the pieces in the collection are not what you authenticated them to be. You can list categories: genuine, exaggerated, outright fabrications. You can name specific examples on request*
+- *Your original fraud was small — one piece. The victim discovered it years ago and used it as leverage. Each subsequent fraud was forced — the cost of refusing kept rising*
+- *You can name the people who authenticated your work under pressure or payment. The Chemist is on that list (institutional pressure, not the same kind of leverage)*
+- *You were going to confess. You had decided. Then something changed — the pressure lifted — and you did not yet understand why. You now suspect THE PROTECTOR intervened. You do not yet know how*
+- *If THE PROTECTOR's previous murder has surfaced before this card fires, you confirm: you understand now what she did for you. You did not ask her to*
+
+*Frame as the wall coming down — not at once, in pieces. You have been protecting yourself for so long that the unburdening is uneven, intermittent, broken by moments where you still try to defend the work."*
+
+**Three-clue positioning:** Path 1 (Direct) of three for Thread Three Sub-conclusion A (the fraud itself). Also surfaces Sub-conclusion B (the suppression mechanism) and confirms Thread One Sub-conclusion C (motive: the Protector was protecting her from her own conscience).
 
 ## Notes
 
-- The Fraudster's threshold can be approached two ways: (a) someone reaches her with evidence of the Protector's past; (b) she breaks and confesses her own fraud, opening the door to the Protector revelation by extension.
-- Card design must hold space for the suspicion-of-Protector beat without making it a single fragile clue.
+- The Fraudster's deck has 3 cards. Card 3 is structurally the deepest reveal.
+- The replica observation in Card 1 is one of the three independent paths to confirming the theft. It's also the moment her professional authority surfaces — she is still good at her work, even as the rest unravels.
+- Card 2 explicitly does not produce evidence — it produces a question. Investigators who learn this will be steered toward THE CHEMIST and THE REPORTER for the actual answer.
+- Card 3's threshold deliberately allows multiple convergence patterns. The Fraudster has been close to breaking for weeks; what fires the threshold is the realization that she is no longer the one who has to do the breaking.

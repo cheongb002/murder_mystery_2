@@ -17,3 +17,6 @@ desktop.ini
 
 # Claude Code device-local settings
 .claude/settings.local.json
+
+# Remember plugin (per-project memory + hook logs)
+.remember/

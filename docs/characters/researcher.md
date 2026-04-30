@@ -62,15 +62,71 @@ Their research connects the institutional thread to the family thread. They are 
 - The funding trail — bridges family thread and board conspiracy
 - The institutional fraud's suppression mechanism (research was killed for two reasons)
 
-## Deck (TBD)
+## Free Hook (Phase 1 public knowledge)
 
-### Card 1 — TBD
-Surface card; possibly: visible carrying of research materials, observed agitation.
+> **THE RESEARCHER** has been observed carrying a folio of research materials throughout the evening — an unusual prop for a formal ball. They appear preoccupied and have been moving between the exhibition floor and the corridor with purpose. They were the one who found the body and raised the alarm at approximately 8:20pm.
 
-### Card 2 — TBD
-### Card 3 — TBD
-### Card 4 — TBD
-Deep card surfaces the funding compromise.
+Opens conversation as the discoverer of the body and as a working academic. They can describe the discovery and their general research focus on the collection without exposing the suppressed paper, the planned confrontation, or their bridge knowledge between threads.
+
+## Deck (locked)
+
+### Card 1 — Finding the body
+**Type:** Elicited (surface)
+
+**Investigator prompt** (physical card text): *"Ask THE RESEARCHER for their account of finding the victim — where, when, and what they observed at the scene. They must answer truthfully."*
+
+**Researcher-side trigger (in packet):**
+*"If asked about finding the victim — you must reveal:*
+- *You found the body in the small reading room at the end of the east corridor at approximately 8:20pm*
+- *The door was ajar — already open when you arrived*
+- *The victim was alone, slumped, no signs of struggle, expression not fearful*
+- *His notebook was on his person; you did not disturb it*
+- *You were passing through the corridor on your own agenda — you were not summoned, you stumbled in*
+- *You raised the alarm publicly within minutes*
+
+*Frame as factual recall. You are not yet sharing what your "own agenda" was."*
+
+**Three-clue positioning:** establishes the timeline anchor for the body discovery; corroborates the Latecomer's earlier presence (the door was already ajar when the Researcher arrived); contributes to Thread One Sub-conclusion D (timeline reconstruction).
+
+### Card 2 — The suppressed paper and provenance findings
+**Type:** Elicited (mid-deep)
+
+**Investigator prompt** (physical card text): *"Ask THE RESEARCHER what they were working on, why they were in the corridor, or why they brought research materials to a ball. They must answer truthfully."*
+
+**Researcher-side trigger (in packet):**
+*"If asked about your work, your agenda tonight, or the materials you brought — you must reveal:*
+- *You wrote a paper on the collection's provenance. It was blocked from publication. You were told various reasons — funding, board decision, academic dispute — none of which held up*
+- *Your paper found provenance anomalies in several pieces, including the centrepiece. The documentation surrounding the pieces does not consistently support the official authentication*
+- *Most damning: you were close to finding evidence of a falsified historical death record connected to the collection's origin. The Crestline family's founding bequest does not survive scrutiny*
+- *You came tonight to confront the victim with your findings. He is now dead, and you are recalibrating*
+- *You are willing to share the materials with the right partner — particularly THE CLAIMANT, whose family knowledge would complete what you have built*
+
+*Frame as the careful disclosure of suppressed academic work. Frustration, professional pride, and a willingness to be useful now."*
+
+**Three-clue positioning:** Path 2 (Documentary) of three for Thread Two Sub-conclusion B (the falsification) and Sub-conclusion A (two families share an origin). Pairs with THE CLAIMANT's photograph and THE REPORTER's whistleblower materials.
+
+### Card 3 — The compromised funding (threshold-gated)
+**Type:** Elicited (deep, threshold-gated)
+
+**Trigger condition:** THE RESEARCHER's threshold has fired — they have learned that their grant funding was improperly sourced. Triggers: the embezzlement thread is in play (Steward Card 2 institutional knowledge surfaces, Thief reveals their commission, cipher fragments begin to assemble); OR a board faction character (Anchor, Steward, Instigator, Second Board Member) brings them evidence that their funding was tied to the embezzlement.
+
+**Threshold parity check:** all listed triggers are Card 2 or shallower from other decks. Compliant.
+
+**Investigator prompt** (physical card text): *"Press THE RESEARCHER on their grant funding, where their research budget came from, and whether they have reason to believe the victim's reach extended into their work. They must answer truthfully if their threshold has fired."*
+
+**Researcher-side trigger (in packet):**
+*"Pre-threshold (embezzlement not yet in play): you deflect — 'My funding has been institutional. I haven't had reason to question it.' AP is spent; card is held until threshold.*
+
+*Once your threshold has fired (you've learned your funding was compromised) and you're pressed — you must reveal:*
+- *Your research grant was improperly sourced. The funding traces back to embezzled institutional money, routed through an ostensibly legitimate vehicle*
+- *You did not know this until tonight*
+- *Your paper was suppressed for TWO reasons, not one: the family-secret threat AND the embezzlement-trail threat. The victim was protecting himself from two directions*
+- *Your intellectual integrity is intact; your funding provenance is not. You are now reconsidering when and how to surface your materials, because they implicate the institution as well as the family*
+- *You are open to alliance with anyone who can help you navigate this — particularly THE STEWARD if she is willing to cooperate*
+
+*Frame as the harder of the two unburdenings. The first (suppressed paper) was injustice done to you; this (compromised funding) is injustice you accidentally participated in."*
+
+**Three-clue positioning:** bridges Thread Two and Thread Four. Confirms Thread Four Sub-conclusion D (distributed funds — Researcher is one of the four unwitting recipients). Also confirms the dual-suppression motive that connects the two threads.
 
 ## Notes
 

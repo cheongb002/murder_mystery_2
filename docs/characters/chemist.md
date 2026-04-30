@@ -51,28 +51,29 @@ Realizing they're being implicated in a murder they didn't commit, through a met
 
 *Listed on the master Roleplay Prompts table given to all players at the start of play.*
 
-> **THE CHEMIST** has a small UV penlight on their person — part of their professional kit as museum staff with conservation/forensic-chemistry duties. Visible if you're paying attention; can be borrowed or requested for inspection of suspect surfaces. They will lend it without resistance — it's a normal professional tool.
+> **THE CHEMIST** wears a museum staff lanyard and carries a small forensic kit on their belt — including a UV penlight. They are visibly working tonight, not socializing as a guest. They handle conservation and chemical questions for the institution.
 
-The penlight is a practical resource for the room. Anyone can ask to borrow it during Phase 1; investigators can use it to surface UV evidence on the centrepiece, the Thief's gloves, or the storage room without spending an AP on the Chemist's deck.
+Opens conversation as a "what do you actually do here?" angle. The penlight is visible and identifies them as a forensic-chemistry resource, but they will not loan it out for free use during Phase 1 — using it productively (on the centrepiece, on suspect gloves, in restricted areas) requires Phase 2 AP investigation, either of the Chemist's deck or of the relevant location. The hook establishes that they are someone whose expertise will matter later.
 
 ## Deck (locked)
 
-### Card 1 — Inventory discrepancy
+### Card 1 — Quiet investigation of her own workplace
 **Type:** Elicited (surface-mid)
 
-**Investigator prompt** (physical card text): *"Ask THE CHEMIST about their workspace, the chemical storage they manage, or anything unusual they've noticed at work recently. They must answer truthfully."*
+**Investigator prompt** (physical card text): *"Ask THE CHEMIST whether they've noticed anything unusual at work recently and what they've done about it. They must answer truthfully."*
 
 **Chemist-side trigger (in packet):**
-*"If asked about your workspace, the chemical storage, or workplace anomalies — you must reveal:*
-- *A vial of [compound — TBD specifics] is missing from your storage*
-- *You noticed the discrepancy recently — within the last few days*
-- *You don't know who took it or precisely when it went missing*
-- *You haven't reported it formally yet — you wanted to investigate first*
-- *The compound is one you're familiar with professionally; it has medical/forensic uses; not over-the-counter; would require specialized access*
+*"If asked about workplace anomalies and your response — you must reveal:*
+- *You noticed a vial missing from chemical storage within the last few days*
+- *You did NOT report it formally — you wanted to investigate quietly first, in case the explanation was mundane*
+- *You have your own theories about who might have accessed the storage; you are not yet ready to name names*
+- *You are uneasy. You are watching tonight more carefully than usual*
 
-*Frame as professional concern surfacing as a workplace anomaly — not yet connected to the murder."*
+*Frame as professional concern, slightly defensive — the question of why you didn't report immediately is its own sore point. You are not yet connecting this to the murder out loud."*
 
-**Three-clue positioning:** corroborates the storage-room evidence (Location 1, Visit 1). Other paths: missing vial as physical evidence in the storage room itself (discoverable by staff-access investigators), UV traces near chemical storage.
+**Three-clue positioning:** Path 2 of the missing-vial revelation. Other paths: Location 1 Card 1 (missing vial as physical evidence — discoverable directly by staff-access investigators) and Location 1 Card 2 (UV trace at storage cabinet). The Chemist's deck adds her *response* to the discrepancy; the location surfaces the underlying *fact*.
+
+**Cross-pointer:** the bare fact of the missing vial lives at [`Location 1`](../locations.md#location-1--the-storage-room) Card 1. This deck card surfaces what the Chemist did about it (and didn't), which is meaningful even if investigators already know the vial is missing.
 
 ### Card 2 — Domain expertise: identifying the compound
 **Type:** Elicited (mid-deep)
@@ -117,12 +118,9 @@ This is also THE CHEMIST's domain-knowledge proactive offer per design principle
 
 **Three-clue positioning:** completes Thread One Sub-conclusion A (the poison method connecting to prior history) AND Sub-conclusion C (motive — pattern of protective logic). Pairs with THE REPORTER's Card 3 (whistleblower evidence) and THE HEIR's Card 3 (vague recognition) to fully expose THE PROTECTOR.
 
-### Card 4 — TBD
-
-After the Free Hook migration (UV penlight moved out of the deck), the Chemist's deck has 3 cards. A fourth deep card is open for design — could surface technical details of the previous murder (specific compound, technique, traceable purchase records), behavioral observations of THE PROTECTOR earlier tonight, or other corroborating institutional knowledge.
-
 ## Notes
 
+- The Chemist's deck is 3 cards — Card 3 is structurally a deepest-card reveal and the deck doesn't need a fourth to be balanced.
 - Card 3 is the structural pivot of Thread One. Multiple paths must converge to fire the threshold — this is by design, not a single fragility.
 - The Chemist's domain expertise (Card 2) should be offered proactively in roleplay whenever UV/forensic topics surface, per the design principles. Card 2 formalizes what they'd volunteer; their proactive offers don't require AP investigation.
 - The compound's specific name and class is TBD — should be designed alongside the centrepiece artifact's physical form (production decision).
