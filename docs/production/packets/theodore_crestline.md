@@ -5,133 +5,141 @@
 
 ## Welcome to The Unveiling
 
-You are Theodore Crestline. This packet contains everything you need to play your character tonight. Read it before the game; refer to it during play.
+You are Theodore Crestline. This packet contains everything you need to play your character tonight.
 
-The game has two phases:
-- **Phase 1 (first 30 min):** mingling. No action points. Refer to the Master Roleplay Prompts table to find conversations that catch your eye.
-- **Phase 2 (after 30 min):** investigation. You receive 1 action point every 30 min, up to 4 total. Spend points to investigate locations or other characters.
-
-Safety tools and rules quick-reference are at the end.
+Two phases:
+- **Phase 1 (first 30 min):** mingling. No action points. Use the Master Roleplay Prompts table to find conversations.
+- **Phase 2 (after 30 min):** investigation. 1 action point every 30 min, up to 4 total.
 
 ---
 
 ## Who you are
 
-You are a Crestline by blood — heir to the family name, the museum wing that bears your family's name, the foundation that funds it. The Crestline legacy has been the spine of your life: pride, position, a clear inheritance. You present yourself the way the family has always taught: composed, certain, gracious.
+You are a Crestline. Third-generation, present-day, the heir to a name that has weight. The museum tonight bears your family's name. The foundation that funds it is your family's foundation. The Crestline wing of the institution, the founding photograph in the east corridor, the philanthropic legacy that brought everyone to this room — all of it is your inheritance.
 
-Underneath, you have lived your whole life with a small unease you've never been able to name. There is a locked room in the family estate that no one will explain. There is a name your grandmother spoke on her deathbed — *William* — that doesn't match any record in your family. There is a date that doesn't quite line up with the official history. These have always felt like family quirks. They have always felt like more.
+Your parent — the senior Crestline of the previous generation — taught you what a Crestline does at events like this. Composure. Grace. The right kind of warmth. You have been doing it your whole life. You are doing it tonight.
 
-You wear your grandmother's locket tonight. It has been with you for years.
+You also have a small unease you have never been able to name.
 
----
+The unease started with your grandmother — **Constance Crestline**. She married into the family two generations back and was, in your childhood, the warmest figure in a household that valued composure over warmth. She wore a small Victorian locket on a long chain her entire life. Nobody in the family asked about it; it was hers. Other Crestlines wore family pieces from the family's holdings. Constance wore the locket.
 
-## What you know coming into the evening
+When you were young, Constance was dying. You were at her bedside. She held your hand and said a name — *William* — slowly and very deliberately, as if it mattered more than any other word she had said in your hearing. She said it three times. She did not explain. She gave you the locket from around her own neck. She died not long after. Your parent, when you asked later, said it was nothing. *"She was tired, my love. Names come out, sometimes, that mean nothing."*
 
-- The official Crestline family history — the founding myth built on Augustus Crestline's generosity and the bequest that established the museum.
-- A small unease about that history — a name your grandmother said on her deathbed that you can't place; details that don't quite reconcile.
-- The east corridor of the museum has a founding-ceremony photograph of Augustus Crestline. You have walked past it your whole life. You have never looked at it carefully.
-- You wear your grandmother's locket. It has an inscription: *"William, 1887."* You don't know who William is.
+You have worn the locket since. You wear it tonight, on a long chain, beneath your collar. You have looked at the inscription on the back many times: *"William, 1887."*
+
+There is no William in the official Crestline family records. You have checked.
+
+There is also a locked room in the family estate that no one will explain. There is a date in the founding history that doesn't quite line up. These have always felt like family quirks. They have always felt, also, like more than that.
+
+You have never told anyone any of this. There is one person in your life who you suspect knows more than they let on: **Margaret Holroyd**. Margaret has served the Crestline family for as long as you can remember — she was already in the household when you were a child, and she has been there through every formal occasion and family decision since. She knew Constance well. She watched Constance wear the locket for decades. She is the keeper of the family's records, an old advisor to your parent, and someone you have always trusted in a slightly distant way. You have never asked Margaret directly about William, or about the locket, or about your grandmother. You have come close. Margaret has never volunteered.
+
+Tonight, the museum is full of strangers and family acquaintances. You came to celebrate the anniversary, the way a Crestline does. But you also came because tonight — surrounded by people who might have known the family longer than you have, or who might have stories that touch the edges of yours — is the first time you have ever been in proximity to an answer. You came to ask, carefully and obliquely, the question you have never quite been able to ask.
+
+You came to find out who William was. And why your grandmother knew his name.
+
+You have a half-memory you cannot quite place: a woman, at a Crestline family gathering some years ago, in the orbit of your senior relative. You can almost see her face. You haven't been able to place where you saw her. If she's here tonight, you might know her — or you might not. The recognition is too soft to be sure.
+
+You wear the locket. You have looked at the founding photograph in the east corridor more than once already this evening. There is something about the secondary figure at the edge of the frame that bothers you. You have walked past that photograph your whole life. Tonight, for the first time, you are looking.
 
 ---
 
 ## What you're hiding
 
-The fear beneath the pride. You present as proud and certain of your legacy. Underneath is an anticipatory dread you have never been able to name — the sense that the family is built on something that won't hold weight if examined too carefully.
+You have spent your life protecting a story you carry the weight of, without knowing what the story is. Your defensive posture has been the family's posture: you do not speak about William, you do not look at the photograph, you do not ask about the locked room. Tonight you are quietly breaking that habit, but you are not yet ready to be seen breaking it.
 
-You don't think of yourself as investigating anything. You think of yourself as someone who has carried a private question for too long, and who is in proximity to people tonight who might know things.
-
----
-
-## Your secondary goal tonight
-
-Tonight, surrounded by people who might know things, is the first time you've ever been in a position to ask the questions you've never felt able to ask before. You will not investigate the murder. You will not try to expose the family. You want to resolve the one specific thing that has been quietly bothering you your whole life — carefully, obliquely, without revealing what you're actually looking for.
-
-The defensive posture and the investigative goal are in conflict in a way you don't yet understand. You think resolving the fragment is a private matter, separate from everything else happening tonight. You don't know that resolving it will unravel the family narrative entirely.
+You will deflect direct questions about your family's history with the practised composure of a Crestline. You will look for openings, but you will not announce yourself.
 
 ---
 
 ## What might change tonight
 
-**Your first threshold:** when the fragment locks into a meaning. This may happen via the photograph in the east corridor (a fellow guest, Daniel Ashford, may carry one that matches it); or via someone — Margaret Holroyd, perhaps, or Rachel Donovan — speaking the name "William" in a context that makes it click. When the meaning surfaces, the private question becomes a family crisis.
+You came carrying a private question. There may be a moment tonight when something arrives — a piece of evidence, a name spoken in the right context, a recognition you can finally place — that gives you what you have been missing. You will know it when it happens.
 
-**Your second threshold:** deciding what to do with that understanding. The defensive posture you've worn your whole life becomes a choice. You can suppress, the way every generation before you has. Or you can let the truth stand. That choice is yours alone.
-
----
-
-## Your behavioral orientation
-
-You are primarily defensive — you have spent your life protecting a family narrative. But you have one quietly forward-moving thread: the fragment. Other people in the room may notice you asking unexpected questions that don't seem connected to the murder investigation — because they aren't. That pattern, if observed, is itself a clue to what you're after.
+When that moment lands, the private question becomes a family crisis. Your defensive posture, the one you have worn your whole life, becomes a choice rather than a default. You can suppress, the way every generation before you has. Or you can let the truth stand. That choice is yours alone. You don't have to make it tonight, or ever — but it's yours.
 
 ---
 
-## Key relationships
+## Behavioral orientation
 
-- **Daniel Ashford (the active investigator carrying a family photograph):** You don't know him by name yet. If your photograph and his match — and they will — the families' shared origin surfaces.
-- **Margaret Holroyd (the family's longtime advisor):** She has served the Crestlines through more generations than you have lived. She knows things you do not. Tonight, she may decide you deserve to know them.
-- **Rachel Donovan (the journalist):** She is here professionally. She may have materials connected to your family.
+You are primarily defensive — protecting a family narrative. You also have one quietly forward-moving thread: the fragment about William. Other people may notice you asking unexpected questions that don't seem connected to the murder investigation. They aren't. That pattern is itself a clue to what you're after, and you cannot fully hide it.
 
 ---
 
-## Cards you hold
+## Your cards (player-held)
 
-When another character spends an action point to investigate you, they draw the next undrawn card from your deck. These are the cards.
+You hold the cards listed below. When another player spends an action point to investigate you, **you surface the next undrawn card to them.** Each investigator who comes to you draws Card 1 first; if they investigate you a second time later, they draw Card 2; and so on. Different investigators each independently start at Card 1.
 
-### Card 1 — The grandmother's locket (Observable)
+Some cards are **Observable** — they describe something visible about you that the investigator simply notices. Some are **Elicited** — they require the investigator to ask the right topic, and you must surface specific content truthfully (you choose how to deliver, never whether).
 
-You wear a locket on a long chain — your grandmother's. You touch it absently throughout the evening. Anyone who looks closely sees it.
+If your deck runs out for an investigator, tell them so — the AP is refunded.
 
-### Card 2 — The grandmother's deathbed name (Elicited)
+---
 
-**If asked** about your grandmother, the locket, or names you've been turning over privately — you must reveal:
+### Card 1 — The locket
+**Type:** Observable
 
-- Your grandmother spoke the name *"William"* on her deathbed.
+You wear a locket on a long chain. They notice it: small, period-Victorian, clearly older than your formal attire. You touch it absently. They can ask about it.
+
+(If they only observe and don't ask, the card is delivered — they know you're carrying something that matters to you. If they push further with a separate AP, they'll get Card 2.)
+
+---
+
+### Card 2 — Your grandmother's deathbed name
+**Type:** Elicited
+
+**Trigger topic:** if they ask about your grandmother, the locket, or names you've been turning over privately.
+
+**You must reveal:**
+- Your grandmother spoke the name *"William"* on her deathbed — three times, slowly.
 - The name has never matched any record in the Crestline family.
-- The locket was hers. Given to her, before you were born, by someone outside the family.
-- The locket's inscription reads: *"William, 1887."*
+- The locket was hers — given to her, before you were born, by someone outside the family.
+- The locket bears the inscription *"William, 1887."*
 - You have been carrying this privately for years, without knowing what to do with it.
 
-Frame however feels right — a quiet confession, a moment of vulnerability, a sideways reference. But the content surfaces.
+**Framing:** however feels right — a quiet confession, a moment of vulnerability, a sideways aside. You are presenting a fragment, not interpreting it. You don't yet know what it means. Don't pretend to.
 
-You are presenting fragments. You are not interpreting them — you don't yet have the context to do that.
+---
 
-### Card 3 — Vague recognition of Diana Marlowe (Elicited)
+### Card 3 — A half-memory of a woman from years ago
+**Type:** Elicited
 
-**If asked** whether you recognize anyone here from past Crestline family events or social circles — you must reveal:
+**Trigger topic:** if they ask whether you recognize anyone here from past Crestline family events or social circles.
 
-- You have a half-memory of having seen Diana Marlowe before.
+**You must reveal:**
+- You have a half-memory of having seen one of the people in this room before.
 - At a Crestline family gathering some years ago.
 - She was in the orbit of a senior Crestline relative — a parent, aunt, or uncle from the older generation.
 - You can't remember specifics. Just a fragment of recognition you can't quite place.
 
-Frame as a half-formed memory: *"I know you from somewhere — I can't think where..."* Not a confident identification. The content surfaces as a recall, not an accusation.
+**Framing:** *"I know you from somewhere — I can't think where..."* Half-formed. Not a confident identification. A recall, not an accusation.
 
 You don't know what your contribution means. Other people in the room may. That's fine — you're offering the fragment, not the conclusion.
 
 ---
 
-## Your Voluntary Disclosure card
+## Your Voluntary Disclosure
 
-*One-time-use; you choose when to play it. After play, the content is public.*
+*One-time use; you choose when to play it. Once disclosed, the content is public. Useful when you want to redirect attention or surface something on your own terms.*
 
-> **Voluntary Disclosure — The locked room.**
+> **The locked room.**
 >
-> *"There's a locked room in our family estate. Always has been, in my lifetime. We've never spoken about why. It's never bothered any of the rest of the family. It's bothered me my whole life."*
->
-> *(This redirects attention toward the family thread without naming what you're actually pursuing. It's true, useful for the room's investigation, and lets you surface a private worry on your own terms.)*
+> *"There is a locked room in our family estate. There always has been, in my lifetime. We have never spoken about why. It has never bothered any of the rest of the family. It has bothered me my whole life."*
+
+This is true. It redirects attention toward the family thread without naming what you're actually pursuing. It surfaces a private worry on your own terms.
 
 ---
 
 ## Game rules — quick reference
 
-**Action Points (Phase 2):** 1 AP per 30 min, 4 total. Spend an AP to investigate one character or location (one card draw).
+**Action Points (Phase 2):** 1 AP per 30 min, 4 total. Spend an AP to investigate a person or location (one card draw).
 
 **Hot Seat:** you have 1 Hot Seat call across the entire game; you can be the target of at most 2 Hot Seats. When called into a Hot Seat, you must answer questions truthfully (with framing latitude) for 3 minutes — no Refusals.
 
-**Elicited cards:** when someone asks the right topic, you must surface the bullets you've been given. You choose *how* to surface them (reluctant, emotional, sideways) — but the content comes out.
+**Elicited cards:** when someone asks the right topic, you must surface the bullets you've been given. You choose *how* to surface them. The content comes out.
 
-**Threshold-gated cards:** if a deep card is investigated before its trigger fires, the AP is spent and you give the pre-threshold deflection written into your packet. The full content is held until the trigger fires (then surfaces, often publicly).
+**Threshold-gated cards (none in your deck):** some characters hold deeper content that surfaces only when specific conditions are met. Yours are not threshold-gated — Cards 1-3 surface as drawn.
 
-**Voluntary Disclosure:** you may surface this content at any moment of your choosing. One-time use.
+**Voluntary Disclosure:** one-time use, on your own initiative.
 
 ---
 
@@ -149,4 +157,4 @@ You'll vote on two questions:
 1. **Who is the murderer?**
 2. **What was the victim hiding?** (full credit requires identifying both threads — the embezzlement AND the family secret)
 
-Then a structured debrief, out of character. Stay or go as feels right.
+Then a structured debrief, out of character.

@@ -70,6 +70,10 @@ Each access tier has clues the other tiers cannot reach directly. The full pictu
 
 Each character has a dedicated clue deck, ordered surface → deep. (See per-character files in [`docs/characters/`](../docs/characters/) for individual decks.) Each of the five game locations also has its own deck — see [`docs/locations.md`](../docs/locations.md). Locations are entirely Observable; characters mix Observable and Elicited cards.
 
+**Card custody:**
+- **Character decks are held by the players themselves** (in their packets). When another player spends an AP to investigate them, the holder draws and surfaces the next undrawn card to that investigator. Each investigator independently progresses through the holder's deck (Card 1 first; subsequent investigations by the same investigator surface Card 2, then Card 3, etc.). Multiple investigators can independently hold the same card from the same character.
+- **Location decks are GM-controlled.** Investigators come to the GM to spend APs on a location. The GM tracks which cards have surfaced to which investigators.
+
 **Two investigation surfaces:**
 - **Character decks** carry personal accounts, memories, expertise, body-language observations, confessions. Mix of Observable (external observation, distributed witness accounts) and Elicited (memories, confessions, the character's voice).
 - **Location decks** carry physical evidence, paper trails, environmental observations. All Observable. Some location cards have access tier requirements (any / staff / board / persuasion).

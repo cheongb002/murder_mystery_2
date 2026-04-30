@@ -13,146 +13,162 @@
 *[One-line tagline drawn from the character file's tagline]*
 
 ## Welcome to The Unveiling
-
-You are [Character Name]. This packet contains everything you need to play
-your character tonight. Read it before the game; refer to it during play.
-
-The game has two phases:
-- **Phase 1 (first 30 min):** mingling. No action points yet. You'll have the
-  Master Roleplay Prompts table to help you decide who to approach.
-- **Phase 2 (after 30 min):** investigation phase. You receive 1 action
-  point every 30 min, up to 4 total. Spend points to investigate locations
-  or other characters' decks.
-
-Safety tools, rules summary, and the ballot system are at the end of this
-packet.
+[Brief frame: two-phase economy, AP allocation. ~3 sentences.]
 
 ## Who you are
+[Long, immersive bio in second-person present-tense narrative voice.
+Includes:]
+- Their family / professional background
+- Names of key relationships woven in (NOT a separate section)
+- The character's life-experience context for the things they know
+- The card content woven into the bio narratively (so they enter the
+  game knowing themselves fully, not learning about themselves from
+  cards)
+- The pre-murder events they participated in or witnessed (if any)
+  woven into the bio context
+- Their intent for the evening — why they came, what they're hoping for
 
-[Two-paragraph character bio. Pulled from the character file's "tagline"
-+ "What they know" + "Behavioral orientation," reframed in second-person
-present-tense for the player.]
-
-## What you know coming into the evening
-
-[Bulleted list of the character's starting knowledge. Pulled from the
-character file's "What they know" section, with character names substituted
-for working titles.]
+## Your timeline (if applicable)
+[For characters who participated in or witnessed pre-murder events,
+list their personal timeline from their perspective. e.g.:
+- 6:25pm — Arrived with [partner]; checked in at reception
+- 6:30pm — Briefly separated to [...] while [partner] spoke with a
+  colleague
+- ...
+This is what the player remembers; should align with what they could
+share if asked, and with the events documented in info_web.md PART
+SEVEN.]
 
 ## What you're hiding
-
-[Pulled from the character file's "What they're hiding" section. Stated as
-character psychology — concealment motivation written in character voice.]
+[Brief: the psychological frame. What you protect, why you protect it,
+what kinds of questions make you tighten. NOT the specific bullets —
+those are in the cards section.]
 
 ## What might change tonight
+[Vague about specifics. Doesn't telegraph what other characters will
+bring. Frame as character psychology:]
 
-[Pulled from the character file's "Threshold" section. Each threshold-gated
-disclosure includes:]
+"There may be a moment tonight when [generic description of trigger
+condition without naming who or how]. When that arrives, [internal
+shift]. The choice that follows is yours."
 
-- **What might shift:** [the threshold trigger condition, in narrative form]
-- **What you must surface if pressed:** [the bullets from the elicited card,
-  if applicable; or the disclosure content for threshold-gated cards]
-- **How to surface it:** [framing latitude — reluctant admission, emotional
-  moment, etc.]
+[NO mention of specific other characters by name unless the character
+already knows them.]
 
-## Your behavioral orientation
+## Behavioral orientation
+[One paragraph. Pulled from the character file.]
 
-[Pulled from the character file's "Behavioral orientation" section. One
-paragraph framed for the player.]
+## Domain knowledge (if applicable)
+[For characters with proactive expertise — Researcher, Chemist,
+Fraudster, Reporter, Anchor. What you can offer the room if a topic
+comes up; no AP required to volunteer.]
 
-## Key relationships
+## Your cards (player-held)
+[Mechanical, clear. Format:]
 
-[Pulled from the character file's "Key relationships" section, with
-character names substituted.]
-
-## What you can offer the room (if applicable)
-
-[Domain knowledge section, if the character has one. Pulled from "Domain
-knowledge — What you know that others might need" in the character file.]
-
-## Your Voluntary Disclosure card
-
-[The character's Voluntary Disclosure content, in plain language.
-Spendable once, at any time, on the player's own initiative.]
-
-## Cards you hold (when investigated)
-
-[For each card in the character's deck, summarize:]
+You hold the cards listed below. When another player spends an AP to
+investigate you, you surface the next undrawn card to them. Each
+investigator independently starts at Card 1.
 
 ### Card 1 — [Title]
-**If asked about [topic]:** you must reveal:
-- [bullets from the card's "must reveal" content]
-
-[Frame as: how to deliver the content. Reluctant, emotional, sideways, etc.]
+**Type:** Observable / Elicited
+[For Observable: just describe what they observe.]
+[For Elicited:]
+**Trigger topic:** [if asked about X / if approached on Y]
+**You must reveal:**
+- [bullet]
+- [bullet]
+**Framing:** [reluctant / emotional / sideways / professional analysis /
+etc.]
 
 ### Card 2 — [Title]
-[Same structure]
+[Same format]
 
-### Card 3 — [Title — if threshold-gated, note pre-threshold behavior]
-**Pre-threshold (no trigger fired):** deflect. *"[example deflection
-phrase]."* The investigator's AP is spent; this content is held until the
-trigger fires.
+### Card 3 — [Title; threshold-gated if applicable]
+**Threshold:** [vague-about-other-characters trigger description]
 
-**Once the trigger fires** ([narrative description of the trigger]):
-**If asked about [topic]:** you must reveal:
+**Pre-threshold:** if drawn before trigger fires, deflect. Suggested
+deflection: *"[example phrase]."* The AP is spent; the content is
+held until the trigger fires (then surfaces, often publicly).
+
+**Post-threshold reveal — Trigger topic:** [if asked about X]
+**You must reveal:**
 - [bullets]
-
-[Frame as: how to deliver.]
+**Framing:** [how to deliver]
 
 ### Card 4 — [Title — if applicable]
 [Same structure]
 
-## Game rules — quick reference
+## Your Voluntary Disclosure
+*One-time use; you choose when. Once disclosed, the content is public.*
 
-[Standard inclusion: AP economy, Hot Seat (1 call per player, 2 received
-per character, no Refusals), elicited card mechanic, Voluntary Disclosure,
-threshold-gated cards, vote.]
+> **[Disclosure title]**
+>
+> *"[Disclosure content as the character would deliver it.]"*
+
+[Brief note on what this contributes / why it matters / when it's
+useful.]
+
+## Game rules — quick reference
+[Standard inclusion: AP, Hot Seat (1 call/player, 2 received/character,
+no Refusals), elicited mechanic, threshold-gated cards, Voluntary
+Disclosure, vote.]
 
 ## Safety tools
-
-- **X-card:** if any moment is too much, signal X-card to pause the scene.
-- **Open door:** step out anytime without explanation.
-- **Content warnings:** manipulation, coercion, death, family trauma,
-  poisoning. The game does not include sexual content.
+- X-card, open door, content warnings.
 
 ## At the end of the evening
-
-- **Vote** on two questions: WHO IS THE MURDERER? and WHAT WAS THE VICTIM
-  HIDING? Full credit on the second requires both: the embezzlement AND
-  the Crestline family origins.
-- **Debrief:** out-of-character conversation about what you understood vs.
-  what you learned at the reveal. Stay or go as feels right.
-
----
+- Vote on the two questions; debrief.
 ```
 
 ## NOTES FOR THE PACKET-GENERATION PROCESS
 
 When generating each character's packet from their GM file:
 
-1. **Substitute names throughout.** Replace `THE PROTECTOR` → "Diana Marlowe", `THE FRAUDSTER` → "Marcus Calder", etc. Same for all 16 character names + the victim (Edward Whitfield) + historical names (Augustus Crestline, Edmund Crestline, William Ashford, Reginald Crestline, James Pendle).
+1. **Substitute names throughout.** Replace `THE PROTECTOR` → "Diana Marlowe", etc. Same for all 16 character names + the victim (Edward Whitfield) + historical names (Augustus Crestline, Edmund Crestline, William Ashford, Reginald Crestline, James Pendle). The character names are listed in `docs/story_bible.md` CHARACTER NAMES section.
 
-2. **Reframe to second-person present-tense.** GM files describe the character in third person; packets address the player as the character ("you have been carrying this fragment for years," not "they have been carrying this fragment").
+2. **Reframe to second-person present-tense.** GM files describe the character in third person; packets address the player as the character.
 
-3. **Strip GM-only metadata.** Do not include in player packets:
+3. **Bio includes card content.** The player should enter the game knowing their character fully — including the things they would naturally know about themselves. The bio weaves in the content of the cards narratively, so the cards section is purely about *when and how to surface* that content during play.
+
+4. **Bio includes named relationships.** Don't have a separate "Key relationships" section. Weave names of relevant other characters into the bio narratively — but only those the character would already know going into the evening.
+
+5. **Bio includes the character's pre-murder timeline** if they participated in or witnessed pre-murder events. List their movements/observations as a "Your timeline" section after the bio. Cross-check against `docs/information_web.md` PART SEVEN (Location-by-Location) to ensure consistency.
+
+6. **Threshold section is vague about other characters.** Do NOT name specific other characters in the threshold trigger conditions — that telegraphs the design. Use phrases like "when something arrives — a piece of evidence, a name spoken in the right context, a recognition you can finally place — that gives you what you've been missing." Players should make discoveries organically, not look for the listed trigger conditions.
+
+7. **Cards section is purely mechanical.** Trigger topic, bullets to reveal, framing latitude. No narrative; the narrative is in the bio. Cards section answers: *what do I do when investigated?*
+
+8. **Strip GM-only metadata.** Do not include:
    - "Three-clue positioning" notes
    - "Threshold parity check" notes
-   - Cross-pointers to other characters' card numbers
-   - Design rationale (e.g., "Card 1 must not expose the agenda")
-   - References to other docs (info_web.md, locations.md, etc.)
-   - Cast pairing notes
+   - Specific card numbers for other characters' decks (e.g., "Reporter Card 3" is GM language; player packets refer to events by content)
+   - Design rationale
+   - References to other docs
+   - Cast pairing notes / IRL pairing references
    - Casting and player-name references
 
-4. **Keep the elicited-card content explicit.** Players need to know:
-   - What topic triggers the elicited reveal
-   - What bullets they must surface
-   - The framing latitude they have
+9. **Length target:** each packet ~4-7 pages when printed. Bio + timeline expand the packet versus the original draft. Characters without pre-murder events (Heir, Partner, Reporter, etc.) will be shorter; characters with rich pre-murder action (Protector, Thief, Witness, Latecomer) will be longer.
 
-5. **Keep threshold-gated cards explicit.** Players need to know:
-   - The pre-threshold deflection (what to say if the AP is spent before trigger fires)
-   - The trigger condition (in narrative terms)
-   - What surfaces post-threshold
+## CHARACTERS WITH PRE-MURDER TIMELINES
 
-6. **Remove production decisions and TBD-flags** that are GM-internal.
+These characters need a "Your timeline" section in their packet:
 
-7. **Length target:** each packet ~3-6 pages when printed. Some characters (e.g., Anchor, Latecomer) may be shorter; the Protector packet is the longest.
+- **Diana Marlowe (Protector):** poison application 6:30-6:50pm; partner-side activities
+- **Margot Ridley (Thief):** centrepiece swap 6:50-7:05pm
+- **Cordelia Vance (Instigator):** office break-in 6:50-7:15pm
+- **Albie Finch (Witness):** office break-in accomplice (memory gap covers most; the timeline notes what they CAN remember and where the gap sits)
+- **Jonathan Holst (SBM):** storage room visit 6:45-7:15pm (separate filing search)
+- **Helen Ashby (Steward):** pre-event setup eyewitness observation
+- **Owen Hargrove (Latecomer):** arrived early; passed through corridor; found victim dying ~8:00-8:10pm; left without raising alarm
+- **Felix Bramwell (Researcher):** found body at ~8:20pm; raised alarm publicly
+- **Olivia Tremaine (Protégé):** last conversation with victim ~7:30pm
+- **Daniel Ashford (Claimant):** victim's warning conversation ~7:15pm
+- **Beatrice Ellis (Anchor):** file transfer at 7:45pm
+- **Marcus Calder (Fraudster):** present at setup with Diana; saw her brief separation; had a conversation with the victim; observed victim with Olivia
+
+These characters do NOT need a timeline section (their pre-murder activity is non-distinctive):
+
+- **Theodore Crestline (Heir)** — arrived as a guest; mingled
+- **Margaret Holroyd (Partner)** — arrived as part of the family contingent; observed the Heir
+- **Rachel Donovan (Reporter)** — arrived as a guest with a notebook; mingled and observed

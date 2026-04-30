@@ -308,6 +308,7 @@ Each character has a dedicated file in [`characters/`](characters/) — their en
 - **William Ashford** — the chosen heir; rebuilt his life under the Ashford name; commissioned the memorial inscription dated 1887; died 1908 in Westhaven (deceased)
 - **Reginald Crestline** — Edmund's descendant; THE HEIR's parent (or aunt/uncle); commissioned the previous murder. Not present at the ball but referenced.
 - **James Pendle** — the previous whistleblower; Ashford-aligned; killed by Diana Marlowe (THE PROTECTOR) on Reginald's commission, with Adrian Pemberton (THE CHEMIST) supplying the compound. Named in Albie's pocketed lineage chart and in Rachel's whistleblower materials.
+- **Constance Crestline** — Theodore's grandmother (deceased; spoke the name "William" on her deathbed and gave Theodore the locket). She was a Crestline by marriage, an Ashford-sympathizer within the family — the one Crestline of her generation who would not look away. At some point in her thirties she received the William, 1887 locket from an Ashford-line contact (likely a quiet act of reconciliation or protest); she wore it for the rest of her life. She did not tell Theodore directly — she passed the question forward via the deathbed naming. Margaret Holroyd knew Constance well; James Pendle's research had identified Constance as one of the few Crestlines who knew the truth.
 
 ### Institutions
 

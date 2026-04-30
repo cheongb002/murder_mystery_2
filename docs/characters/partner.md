@@ -15,6 +15,7 @@
 - A previous whistleblower was silenced (may not know by whom exactly)
 - The Instigator commissioned the Thief — knows of the commission but not the Thief's identity. Carries reservations about the operational moves being made tonight on the family's behalf.
 - Possibly: the previous murder was commissioned by a Crestline family member, though perhaps not its full details
+- Constance Crestline (THE HEIR's grandmother) was an Ashford-sympathizer within the family — the one Crestline of her generation who would not look away. The Partner knew Constance well across decades of service. Constance received the William, 1887 locket from an Ashford-line contact in her thirties and wore it for the rest of her life. The Partner watched her wear it and never asked. The Partner knows Theodore (the Heir) inherited the locket on Constance's death.
 
 ## What they're hiding
 
@@ -105,6 +106,7 @@ Opens conversation as the family retainer or longtime advisor. They can describe
 - *William was reported dead before the bequest was executed. The death was falsified. You have known this — or strongly suspected it — for decades*
 - *The previous Crestline generation (THE HEIR's parent or aunt/uncle) acted to protect the legacy when a whistleblower came close to surfacing the falsification. They commissioned a killing through an intermediary (a woman whose name you know but will not yet say)*
 - *You knew about the commission at the time. You did not stop it. You have lived with that since*
+- *Constance — THE HEIR's grandmother — was the only Crestline of her generation who would not look away. She knew the truth. She received the William, 1887 locket from an Ashford-line contact (a quiet act of reconciliation, or protest) when she was in her thirties. She wore it for the rest of her life. She did not tell THE HEIR directly; she passed the question forward by naming William on her deathbed and giving the locket to her grandchild. THE HEIR has been carrying the question without the answer.*
 - *You believe the Heir deserves to inherit the truth as well as the wealth — even if the wealth is now in question*
 
 *Frame as the unburdening of a long-carried secret. Not catharsis — duty. The Partner is choosing the Heir over the family narrative."*
