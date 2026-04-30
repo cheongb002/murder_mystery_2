@@ -3,9 +3,9 @@
 *The killer. The most controlled person in the room.*
 
 **Threads:** Killer's story (primary) / Family (secondary, via prior murder) / Institutional (secondary, via Fraudster)
-**Casting:** Rose
+**Casting:** Chloe
 
-⚠️ **Safety note:** Rose and Simone (THE FRAUDSTER) are dating IRL. The Protector killed for the Fraudster. Simone's arc involves discovering this mid-game. Talk with Rose privately before the game. See [casting.md](../casting.md) for full safety briefing notes.
+**Cast pairing:** Chloe (Protector) and Atharva (Fraudster) are not IRL partners. The Protector-killed-for-Fraudster reveal is purely fictional. Pre-game conversation with Chloe still required to walk through the role's structural demands (sustained controlled deception, hardest deck in the game, Card 4 confession dynamics). See [casting.md](../casting.md) for full briefing notes.
 
 ---
 
@@ -138,5 +138,5 @@ Opens conversation as the partner of the celebrated archaeologist — *"You must
 
 - The Protector's deck has 4 cards — the deepest in the game, structured around her being the hardest to break.
 - Cards 1-2 surface her means/access without naming her as suspect. Card 3 is the smoking gun. Card 4 is the confession (which she may deny through to the vote).
-- Pre-game conversation with Rose is required before packets are sent. Confirm she has thought about how Simone's mid-game discovery moment lands for both of them at the table. (Subject to reshuffle — Rose has asked not to be the murderer; see [`casting.md`](../casting.md).)
+- Pre-game conversation with Chloe required before packets are sent. Walk through the role's demands: sustained controlled deception, the hardest deck in the game (Cards 1-2 surface means/access circumstantially; Card 3 is the smoking-gun UV evidence; Card 4 is the threshold-gated confession that may be denied through the vote). Confirm she is comfortable with playing a character who may deny truthfully through to the final ballot.
 - The Heir-recognition risk (Heir Card 3) is handled in roleplay, not as a Protector deck card — when the Heir surfaces recognition, the Protector deflects in the moment. Her packet should include explicit guidance on how to handle that beat without breaking cover.

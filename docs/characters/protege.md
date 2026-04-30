@@ -3,7 +3,9 @@
 *The victim's mentee. The clean investigator with a compromised foundation.*
 
 **Threads:** Victim's inner circle / Board (unknowingly implicated via Second Board Member relationship)
-**Casting:** Richard
+**Casting:** Rose
+
+**Cast pairing:** Rose (Protégé) and Simone (Heir) are dating IRL — lower-stakes plot overlap; their characters share a setting but no load-bearing relationship beat. Standard safety tools apply.
 
 ---
 
@@ -123,5 +125,5 @@ Opens conversation as a fellow grieving party — *"I'm trying to understand wha
 
 ## Notes
 
-- Player Richard is outgoing and charming — naturally a "receiver" of information rather than an extractor. Cards should account for this — others bring fragments to them, and the Protégé synthesizes.
+- Player Rose plays a "receiver" of information rather than an extractor — others bring fragments to her, and the Protégé synthesizes. Casting note: Rose explicitly requested a solver role and was placed here after the Protector slot was reassigned.
 - The Second Board Member's steering behavior should manifest in another character's deck as an observable pattern (e.g., Reporter's deck or as a clue card in a public location).

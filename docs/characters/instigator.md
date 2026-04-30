@@ -3,7 +3,7 @@
 *The board conspirator. The architect of the diversion. The one who got there first — in a different way.*
 
 **Threads:** Board conspiracy
-**Casting:** TBD
+**Casting:** Samantha
 
 ---
 

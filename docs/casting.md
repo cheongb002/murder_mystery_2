@@ -4,64 +4,92 @@
 
 ---
 
-## CAST TABLE
+## CAST TABLE (locked, 16 of 16 assigned)
 
 | Player | Working Name | Notes |
 |---|---|---|
 | Michael C. | THE CLAIMANT | Outgoing, gregarious — active investigator, agenda-driven |
-| Atharva | THE HEIR | Serious, experienced — defensive, proud, quietly afraid |
-| Rose | THE PROTECTOR ⚠️ subject to reshuffle | Has asked specifically not to be the murderer; prefers a solver role. Hold position until reshuffle. |
-| Simone | THE FRAUDSTER | Rose's real-life partner — coupled to Protector slot, will move with Rose if reshuffled |
-| Nikoo | THE THIEF | Greedy/thief archetype — red herring |
-| Katrina | THE REPORTER | Dislikes lying — character built on holding back rather than inventing |
-| Anton | THE WITNESS | Memory gap, false self-suspicion — comic/dramatic red herring |
-| Shivani | THE ANCHOR | New player, dating Anton — logical focus, neutral-investigative |
-| ~~Richard~~ unavailable | THE PROTÉGÉ — open | Richard dropped out; slot vacant |
-| Michelle | THE STEWARD | Immersive player, made a deal, willful ignorance |
-| Ethan | THE LATECOMER | Intended to kill, found victim already dead — morally stranded |
+| Simone | THE HEIR | Defensive surface, fragment investigation underneath |
+| Sydney | THE PARTNER | New player; quiet-watcher role suits a sustained-restraint arc with a single threshold reveal |
+| Chloe | THE PROTECTOR | First murder mystery but RPG-experienced; comfortable with deception. Hardest deck in the game. |
+| Atharva | THE FRAUDSTER | Serious, experienced — defensive, approaching breaking point, growing suspicions of partner |
 | Eddie | THE CHEMIST | Flexible — kept away from romantic/central roles |
-| TBD | THE PARTNER | Open slot |
-| TBD | THE RESEARCHER | Open slot |
-| TBD | THE INSTIGATOR | Open slot |
-| TBD | THE SECOND BOARD MEMBER | Open slot |
+| Morgan | THE RESEARCHER | Experienced gamer; fits active investigator with academic frame |
+| Michelle | THE STEWARD | Immersive player; willful-ignorance arc; **legally exposed via Aldridge & Co. ownership — heavier than original brief, flag in pre-game conversation** |
+| Samantha | THE INSTIGATOR | Some RPG experience; sustained controlled deception under cover of murder investigation |
+| Sam | THE SECOND BOARD MEMBER | New player; warmth-as-cover, internal fracture with Instigator |
+| Rose | THE PROTÉGÉ | Solver-preference confirmed; emotion-driven investigator, grief-fueled |
+| Katrina | THE REPORTER | Dislikes lying — character built on holding back rather than inventing |
+| Nikoo | THE THIEF | Greedy/thief archetype; cover = freelance auction-house specialist invited by a board member |
+| Anton | THE WITNESS | Memory gap, false self-suspicion; locksmith / fine-art-handling backstory baked into design |
+| Ethan | THE LATECOMER | Comfort with moral ambiguity that doesn't resolve cleanly; identity = friend of the previous whistleblower |
+| Shivani | THE ANCHOR | New player; logical focus, neutral-investigative; modest patron of the museum |
 
-**Current player pool: 15 confirmed humans (Richard unavailable).** Solver slot count is 16 (14 core + 2 optional). With 15 people available, the structure needs to drop to either (a) 14 core + 1 optional, or (b) 14 core + 2 optional with no performers, or (c) keep both optional and find a 16th. Reshuffle decision deferred.
-
-### Pending reshuffle
-
-- **Richard's departure** opens the Protégé slot. Need a replacement or reassignment.
-- **Rose's request** to not play the murderer means the Protector role needs a new player. Simone (Fraudster) is structurally coupled to whoever plays Protector via the IRL relationship — if Rose moves, the Protector goes to a different player and the Rose/Simone IRL safety concern dissolves (for the better) but the design's emotional hook between Protector and Fraudster will need re-evaluation against the new pairing.
-- **Open slots remain:** Partner, Researcher, Instigator, Second Board Member.
-
-GM intends to revisit casting after story writing is further along.
+**Total: 16 players, 16 roles.** All slots filled.
 
 ---
 
 ## REAL-LIFE RELATIONSHIPS PLAYING ENTANGLED CHARACTERS
 
-### Rose (Protector) ↔ Simone (Fraudster) — *high stakes*
-Dating IRL. The Protector killed for the Fraudster's character. Simone's arc involves discovering this mid-game.
-
-**Required:** Private briefing with Rose after casting is sent. The character's entire architecture is built around protecting her real-life partner. Confirm Rose has thought about how that moment of discovery lands for both of them at the table. Not about changing the casting — about making sure it's been considered deliberately.
-
-Be prepared to monitor and pause the discovery scene if needed.
+### Rose (Protégé) ↔ Simone (Heir) — *low stakes*
+Dating IRL. Their characters do not have a direct character-relationship of significance — Rose's Protégé arc revolves around the SBM and the victim's mentorship; Simone's Heir arc is around the Crestline family fragment. Plot-relationship overlap is incidental (both are at the same ball). No special handling needed beyond standard safety tools.
 
 ### Anton (Witness) ↔ Shivani (Anchor) — *low stakes*
 Dating IRL. Their characters interact but the relationship between them is not a load-bearing dramatic beat. No special handling needed.
+
+### Chloe (Protector) ↔ Atharva (Fraudster) — *standard*
+NOT IRL partners. The Protector-killed-for-Fraudster reveal is purely fictional. Standard safety tools (X-card, open door) apply. The previous concern about an IRL-couple playing this dynamic dissolves with this casting.
 
 ---
 
 ## POST-CASTING CONVERSATIONS REQUIRED
 
-### Rose (Protector)
-- Talk privately after casting is sent
-- See *Real-Life Relationships* above for content
-- Confirm she's comfortable with the architecture of her arc
+### Chloe (Protector)
+- Brief on the role's structural demands: sustained controlled deception, the hardest deck in the game (4 cards including UV-residue smoking gun and threshold-gated confession), the partner-discovery beat with the Fraudster
+- Confirm she is comfortable with playing a character who may deny through to the vote
+- Walk through the threshold conditions and what fires Card 4 (UV residue + 2 corroborating Card 3s) so she knows when she must surface content
+
+### Atharva (Fraudster)
+- Brief on the emotional weight: Card 3 surfaces fraud confession; the eventual realization of what the Protector did on her behalf is the game's most emotionally loaded beat
+- Confirm comfort with the breaking-point arc
+- Note: he was previously Heir; this is a heavier role with more performance demand
+
+### Simone (Heir)
+- Brief on the fragment-keeper structure: she knows William's name from her grandmother's deathbed; her deck delivers content to other characters at her thresholds
+- Card 3 (vague Protector recognition) is bidirectional knowledge with Chloe — the two should be aware of this bridge
+- Note: she was previously Fraudster; the Heir is more contained but still emotionally significant (the family secret unraveling)
 
 ### Michael C. (Claimant)
 - Brief on the active investigator role and what that means mechanically
 - He'll be the most visibly mobile player in the room — make sure he understands the structural purpose of that energy
 - Discuss the photograph prop and how to use it naturally
+
+### Michelle (Steward)
+- Flag the heavier-than-expected arc: she is the registered owner of Aldridge & Co. (the embezzlement laundering vehicle), exposed legally as a result of routine board paperwork she didn't read carefully
+- Confirm she is comfortable with this depth of culpability — original brief was lighter
+- Walk through the two thresholds (willful ignorance → embezzlement participation including Aldridge ownership)
+
+### Rose (Protégé)
+- Brief on the receptive-investigator role — she attracts information rather than chasing it
+- Confirm comfort with the SBM-relationship-realization beat (Card 3): the realization that the warm relationship that supported her career was financially compromised
+
+### Morgan (Researcher)
+- Brief on the bridge function: connects Thread 2 (family) and Thread 4 (board, via compromised funding)
+- Note the body-discovery role at game start
+- The cipher fragment is in their suppressed-paper footnote (Card 2)
+
+### Samantha (Instigator)
+- Brief on the controlled-deception requirement: running a second investigation under cover of the murder one
+- Note the asymmetric questioning pattern is deliberately observable to triangulating investigators
+- Confirm comfort with the sustained-act demand
+
+### Sam (Second Board Member)
+- Brief on the protective-warm framing toward the Protégé: the care is real; the financial arrangement doesn't erase that, but it changes what it means
+- Note the internal fracture with Samantha (Instigator) — they are technically allies, functionally opposed
+
+### Sydney (Partner)
+- Brief on the watch-and-wait arc — Partner is mostly observational until the threshold fires, at which point they deliver substantial Crestline family history
+- Note this is well-suited to a new player: low active demand, one significant threshold reveal
 
 ### (Add others as they come up)
 
@@ -77,8 +105,11 @@ Dating IRL. Their characters interact but the relationship between them is not a
 - **Pre-game safety briefing:** GM runs through tools out of character before play begins
 - **Post-game debrief:** Structured unwrap — full solution revealed, secrets shared, players step out of character formally
 
-### Specific monitoring point
-The in-game revelation of Rose's character's actions toward Simone's character is emotionally loaded given their real relationship. Monitor and be prepared to pause if needed.
+### Specific monitoring points
+- The Protector-Fraudster reveal beat (Card 4 confession or pressure conversation): Chloe and Atharva are not IRL partners, so the previous IRL-loaded version of this concern has dissolved; standard monitoring still applies.
+- The Protégé's SBM-realization beat: Rose discovering that the warm relationship was compromised. Watch the energy in the moment.
+- The Heir's family-collapse beat: Simone's fragment locking into the Ashford story. Watch for emotional weight.
+- The Steward's full reveal: Michelle confessing the Aldridge ownership. Heavier than her original arc; she may want to pace the disclosure.
 
 ---
 
@@ -89,6 +120,7 @@ For future reference if recasting becomes necessary:
 - **Logical/analytical characters** (Anchor, Researcher, Reporter) → engineering-minded players
 - **Emotionally charged characters** (Protector, Fraudster, Heir, Protégé) → roleplay-oriented players
 - **Sustained controlled deception** (Protector, Instigator) → players comfortable with maintaining a long-running act
-- **Moral ambiguity that doesn't resolve** (Latecomer, Steward) → players comfortable sitting in discomfort
+- **Moral ambiguity that doesn't resolve** (Latecomer, Steward, SBM) → players comfortable sitting in discomfort
 - **Active/extractive investigation** (Claimant) → players who enjoy being mobile and trading information
-- **Receptive/passive investigation** (Protégé) → players who attract information rather than chasing it
+- **Receptive/passive investigation** (Protégé, Anchor) → players who attract information rather than chasing it
+- **Watch-and-wait, single threshold reveal** (Partner) → new-player-friendly with one significant emotional beat

@@ -113,20 +113,17 @@ The victim ran an embezzlement scheme. THE INSTIGATOR and THE SECOND BOARD MEMBE
 ## LOCKED MECHANICS
 
 ### Investigation
-- Action points (finite) spent to investigate locations or characters
+- Two-phase economy: Phase 1 (first 30 min) = free Roleplay-Hook mingling; Phase 2 = 1 AP per 30 min, 4 APs per player total
 - Role-based access tiers: staff (back areas), board (financial records), guests (public spaces)
-- Each character has a dedicated clue deck ordered surface → deep
-- Drawing a card: first unrevealed card not yet drawn by that player
-- Multiple players can hold the same card
-- Cards publicly revealed (irrefutable) OR verbally repeated (can be doubted/lied)
-- Investigated character does NOT know what was drawn
-- Exhausted deck: player notified, no action point spent
+- Each character has a Free Hook (Phase 1 public) + 2-4 paid deck cards ordered surface → deep
+- Each location has its own Observable-only deck (3-7 cards)
+- Card types: Observable (immediate reveal) / Elicited (structured conversation, must answer truthfully)
+- Threshold-gated cards: AP spent pre-threshold; content held until trigger fires
 
 ### Hot Seat
-- Any player can call a Hot Seat on any character
-- 3 minutes of open questioning
-- Options: answer / invoke Refusal (2 per player) / offer Voluntary Disclosure
-- Declining costs one Refusal — visible social choice
+- Each player gets 1 Hot Seat call across the entire game; each character may receive at most 2
+- 3 minutes of open questioning; targeted character must answer truthfully (no Refusals)
+- Can fire social-pressure-gated thresholds; cannot fire hard-evidence-only thresholds
 - Voluntary Disclosure: one labeled card per packet, real information surfaced on player's own terms
 
 ### Information Handling

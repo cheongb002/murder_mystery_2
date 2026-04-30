@@ -3,7 +3,7 @@
 *The Crestline loyalist. What the family knows but the heir doesn't.*
 
 **Threads:** Family (primary) / Board (peripheral — knows of the commission)
-**Casting:** TBD
+**Casting:** Sydney
 
 ---
 

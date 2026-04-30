@@ -3,7 +3,7 @@
 *The burial faction. Protecting a relationship at the cost of the truth.*
 
 **Threads:** Board conspiracy
-**Casting:** TBD
+**Casting:** Sam
 
 ---
 

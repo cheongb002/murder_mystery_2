@@ -3,9 +3,9 @@
 *The archaeologist. Villain and victim simultaneously.*
 
 **Threads:** Institutional (primary) / Killer's story (secondary)
-**Casting:** Simone
+**Casting:** Atharva
 
-⚠️ **Safety note:** Simone and Rose (THE PROTECTOR) are dating IRL. Mid-game, Simone discovers her partner's character killed for her. See [casting.md](../casting.md).
+**Cast pairing:** Atharva (Fraudster) and Chloe (Protector) are not IRL partners. The Protector-killed-for-Fraudster reveal is purely fictional. Standard safety tools apply. See [casting.md](../casting.md).
 
 ---
 

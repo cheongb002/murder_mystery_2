@@ -3,7 +3,9 @@
 *The Crestline representative. Pride on the surface, fear underneath, and a question they've never been able to answer.*
 
 **Threads:** Family
-**Casting:** Atharva
+**Casting:** Simone
+
+**Cast pairing:** Simone (Heir) and Rose (Protégé) are dating IRL — lower-stakes plot overlap; their characters share a setting but no load-bearing relationship beat. Standard safety tools apply.
 
 ---
 
