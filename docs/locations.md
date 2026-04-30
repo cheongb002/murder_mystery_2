@@ -166,7 +166,13 @@ Three observations available to any investigator who specifically approaches and
 2. THE LATECOMER's early arrival — purposeful, scanning the room, not the manner of a social guest
 3. THE SECOND BOARD MEMBER moving toward the restricted corridor during the early ball when most guests were on the exhibition floor
 
-**Cross-references:** Cards 3-4 corroborate THE INSTIGATOR's Card 2 (break-in confession) and THE SECOND BOARD MEMBER's Card 2 (deep arrangement). Card 5 corroborates THE RESEARCHER's Card 3 (compromised funding) — same vehicle, same paper trail. Card 6 reception observations are corroborating evidence for multiple characters' decks.
+### Card 7 — Vendor registration records (Helix Materials)
+**Access:** Board / persuasion
+Museum vendor due-diligence records show the formation paperwork and ongoing payment history for **Helix Materials** — a vendor entity that received a substantial volume of museum disbursements over the past several years for "supplementary materials" and "consulting services." The registration paperwork is signed by **THE STEWARD** as the entity's registered owner. Cross-referencing Helix's payment history with the museum's general fund disbursements shows a pattern of round-tripping consistent with a laundering vehicle — money goes in as a vendor payment, comes out to several disbursements that don't align with documented services.
+
+This is the independent corroboration path for the cipher: a board-access investigator can find Helix Materials and the Steward's ownership directly through Reception records, without needing to combine the Anchor / Reporter / Researcher fragments. Solves the embezzlement-conduit reveal whether or not the cipher fragments come together.
+
+**Cross-references:** Cards 3-4 corroborate THE INSTIGATOR's Card 2 (break-in confession) and THE SECOND BOARD MEMBER's Card 2 (deep arrangement). Card 5 corroborates THE PROTÉGÉ's Card 3 (compromised relationship) — Helix is the foundation's ultimate source. Card 6 reception observations are corroborating evidence for multiple characters' decks. Card 7 is the cipher's location-side resolution — pairs with the Anchor + Reporter + Researcher cipher fragments.
 
 ---
 

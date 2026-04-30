@@ -99,7 +99,7 @@ Opens conversation as a fellow grieving party — *"I worried about how Protég�
 
 *Once your threshold has fired and you're pressed — you must reveal:*
 - *You participated in the embezzlement scheme alongside THE INSTIGATOR and THE STEWARD. You knew*
-- *You routed funds to THE PROTÉGÉ over the years through institutional vehicles. The funds were sourced through the embezzlement. THE PROTÉGÉ did not know*
+- *You routed funds to THE PROTÉGÉ over the years through a small foundation administered by you. The foundation was capitalized through Helix Materials — the vendor entity legally registered to THE STEWARD that the victim used as the laundering conduit. THE PROTÉGÉ did not know any of this*
 - *You did this because you believed you were investing in someone deserving — and the financial arrangement made you part of their career rather than just an admirer of it. The care is real; that's what made the manipulation possible*
 - *Tonight you have been steering THE PROTÉGÉ away from threads that could surface the truth. You wanted everything buried — for their sake, you told yourself*
 - *You disagreed with THE INSTIGATOR's recovery strategy. Their search created exposure; you wanted the money written off and the whole thing forgotten*

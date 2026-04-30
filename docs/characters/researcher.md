@@ -98,12 +98,13 @@ Opens conversation as the discoverer of the body and as a working academic. They
 - *You wrote a paper on the collection's provenance. It was blocked from publication. You were told various reasons — funding, board decision, academic dispute — none of which held up*
 - *Your paper found provenance anomalies in several pieces, including the centrepiece. The documentation surrounding the pieces does not consistently support the official authentication*
 - *Most damning: you were close to finding evidence of a falsified historical death record connected to the collection's origin. The Crestline family's founding bequest does not survive scrutiny*
+- *Your paper has a footnote citing **Helix Materials** as a "minor source of supplementary materials" for one of the questioned artifacts. You didn't think anything of it at the time — vendors are a routine part of museum work*
 - *You came tonight to confront the victim with your findings. He is now dead, and you are recalibrating*
 - *You are willing to share the materials with the right partner — particularly THE CLAIMANT, whose family knowledge would complete what you have built*
 
 *Frame as the careful disclosure of suppressed academic work. Frustration, professional pride, and a willingness to be useful now."*
 
-**Three-clue positioning:** Path 2 (Documentary) of three for Thread Two Sub-conclusion B (the falsification) and Sub-conclusion A (two families share an origin). Pairs with THE CLAIMANT's photograph and THE REPORTER's whistleblower materials.
+**Three-clue positioning:** Path 2 (Documentary) of three for Thread Two Sub-conclusion B (the falsification) and Sub-conclusion A (two families share an origin). Pairs with THE CLAIMANT's photograph and THE REPORTER's whistleblower materials. The Helix Materials footnote is the Researcher's contribution to the cipher (Thread Four Sub-conclusion D) — a corroborating fragment, not a load-bearing one (the Anchor + Reporter fragments suffice to surface Helix Materials and THE STEWARD as registered owner).
 
 ### Card 3 — The compromised funding (threshold-gated)
 **Type:** Elicited (deep, threshold-gated)
@@ -118,8 +119,8 @@ Opens conversation as the discoverer of the body and as a working academic. They
 *"Pre-threshold (embezzlement not yet in play): you deflect — 'My funding has been institutional. I haven't had reason to question it.' AP is spent; card is held until threshold.*
 
 *Once your threshold has fired (you've learned your funding was compromised) and you're pressed — you must reveal:*
-- *Your research grant was improperly sourced. The funding traces back to embezzled institutional money, routed through an ostensibly legitimate vehicle*
-- *You did not know this until tonight*
+- *Your research grant was improperly sourced. The funding traces back to embezzled institutional money, routed through Helix Materials — the same vendor entity you cited in your paper's footnote without recognizing what it was*
+- *You did not know this until tonight. The footnote was a routine vendor citation in your view; in retrospect, the citation is part of the trail*
 - *Your paper was suppressed for TWO reasons, not one: the family-secret threat AND the embezzlement-trail threat. The victim was protecting himself from two directions*
 - *Your intellectual integrity is intact; your funding provenance is not. You are now reconsidering when and how to surface your materials, because they implicate the institution as well as the family*
 - *You are open to alliance with anyone who can help you navigate this — particularly THE STEWARD if she is willing to cooperate*

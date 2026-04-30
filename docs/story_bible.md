@@ -204,6 +204,14 @@ Each of the four unknowing characters has a different emotional register when th
 **The board faction's search:**
 The Instigator and the Second Board Member are looking for the distribution trail — they need to find where the money went before an official investigation does. They cannot ask directly. Their cover is the murder investigation. Every conversation is actually a financial search running underneath a murder investigation. Characters who are unknowingly implicated are the ones the board members most need to find and manage tonight — though those characters don't know that yet.
 
+**The conduit business:**
+The funds did not flow directly from museum accounts to the four unwitting recipients — they were laundered through a vendor entity ("Helix Materials" — placeholder name pending naming pass). Helix Materials looks on its face like a routine museum supplier; in practice it was the vehicle the victim used to obscure the trail. Money entered the museum's general fund, was disbursed to Helix as legitimate-looking vendor payments, and Helix in turn made the disbursements to the four unwitting recipients (the Anchor's physical asset, the Thief's previous payment, the Claimant's promised generosity, the Researcher's grant funding).
+
+**The conduit's registered owner — THE STEWARD:**
+Helix Materials is legally registered to THE STEWARD. She signed the formation paperwork as part of routine board administrative duties without reading it carefully — it looked like a vendor approval, which it nominally was. By the time it was clear what Helix was being used for, she was already legally implicated as the registered owner. Her willful ignorance has a paper trail; the paper trail is in her name. This is the specific piece of the embezzlement she has been most afraid will surface tonight. (Her culpability is greater than her current knowing-participant role suggests — but consistent with her arc of "you knew more than you admitted, and the legal record is harder than you let yourself remember.")
+
+When the cipher resolves and Helix Materials surfaces with THE STEWARD as the registered owner, this is the most charged single revelation in the embezzlement thread.
+
 ---
 
 ## THE MEMORIAL ARTIFACT

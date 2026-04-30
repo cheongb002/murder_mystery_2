@@ -245,12 +245,27 @@ Characters with specialist knowledge have a **"What you know that others might n
 - **The Reporter** — investigative pattern recognition; contextualizing suppression evidence
 - **The Anchor** — holds the missing file; cipher component
 
-### Three confirmed puzzle threads (details TBD)
-1. **Researcher's provenance cross-reference** → proves family secret documentation discrepancy (Path 1 of three for the family secret proof)
-2. **Chemist's compound identification** → confirms previous murder connection to current method (Path 1 of three for the Protector's prior history)
-3. **Fraudster's authentication examination** → confirms centrepiece is a replica (Path 1 of three for the theft surfacing)
+### Domain-knowledge moments (not paper-and-pencil puzzles)
 
-Each puzzle is one of three paths to its higher truth. None block progress if unsolved.
+The following are reframings of what an earlier draft labeled as "puzzles." On reflection these are domain-knowledge moments — they require character expertise to surface, not paper-and-pencil puzzle-solving by the player. They're proactive offers during play, not gated reveals that require deciphering.
+
+1. **Researcher's provenance cross-reference** (Researcher Card 2) → proves family secret documentation discrepancy
+2. **Chemist's compound identification** (Chemist Card 2) → confirms poison method matches previous murder
+3. **Fraudster's authentication examination** (Fraudster Card 1) → confirms centrepiece is a replica
+
+Each is one of three paths to its higher truth. None block progress if unsolved.
+
+### The cipher — the one true puzzle
+
+The cipher is the only paper-and-pencil-style puzzle in the design. See [`docs/information_web.md`](../docs/information_web.md) Part Six for the full design.
+
+**Mechanic:** cross-reference puzzle. Players combine documents and the answer emerges through pattern-matching, not decoding.
+
+**Fragments:** distributed across THE ANCHOR (Card 1, transaction log), THE REPORTER (Card 2, whistleblower's names-of-interest list), THE RESEARCHER (Card 2, provenance paper footnote). Two fragments suffice to surface the answer; three confirm.
+
+**Independent corroboration:** [`docs/locations.md`](../docs/locations.md) Location 5 Card 7 (vendor registration records) provides the same reveal directly through Reception records investigation.
+
+**Resolution:** Helix Materials (placeholder name) is the embezzlement laundering conduit. THE STEWARD is the registered owner. The four unwitting recipients (Anchor, Thief, Claimant, Researcher) all received funds *through* Helix.
 
 ---
 

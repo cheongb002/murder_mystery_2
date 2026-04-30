@@ -283,8 +283,25 @@ Any one of the three triggers the chain. Players who investigate any of these lo
 **Eyewitness observation — clue card path**
 The eyewitness observation does not need to be in a character's starting knowledge. A clue card works: "During pre-event setup, the access log shows an entry at [time] near the centrepiece display that doesn't match any authorized personnel." Discoverable through investigation of the exhibition floor or museum records.
 
-**Cipher design — confirmed**
-The cipher reveals embezzlement distribution endpoints: specific transactions pointing to a particular business. The business name is in the cipher. Who owns that business is discovered through play — a separate social deduction step that requires interaction. The business owner is one of the unwitting recipients; the ownership connection is the revelation.
+**Cipher design — confirmed (locked)**
+
+The cipher reveals the embezzlement conduit business: a vendor entity called "Helix Materials" (placeholder name) through which the embezzled funds were laundered before reaching the four unwitting recipients (Anchor, Thief, Claimant, Researcher).
+
+**Mechanic — cross-reference puzzle.** Players combine documents and the answer emerges through pattern-matching, not decoding. Three fragments distributed across THE ANCHOR, THE REPORTER, and THE RESEARCHER. Two fragments are sufficient to surface the business name and registered owner; three confirm.
+
+**The three fragments:**
+
+1. **Anchor's fragment** (`anchor.md` Card 1 — the file the victim transferred): a transaction log spanning several years. Each entry: date, amount, source (museum accounts), destination. Multiple destinations appear; one (Helix Materials) dominates — appearing in roughly 60% of suspicious transactions. The pattern is visible without decoding.
+
+2. **Reporter's fragment** (`reporter.md` Card 2 — broad whistleblower contents): the whistleblower compiled a "names of interest" list pairing businesses with their registered owners. The list includes Helix Materials, with the registered owner named: **THE STEWARD**.
+
+3. **Researcher's fragment** (`researcher.md` Card 2 — suppressed paper): a footnote in the provenance paper cites Helix Materials as a "minor source of supplementary materials" for one of the questioned artifacts. The Researcher mentioned the vendor in passing without recognizing its significance.
+
+**The registered owner — THE STEWARD.** She signed the formation paperwork during routine board administrative duties without reading it carefully. She is the legal owner of the laundering vehicle. Her existing card 4 (embezzlement participation) surfaces this as part of her threshold-2 reveal.
+
+**Who owns the conduit ≠ who received funds from it.** The four unwitting recipients (Anchor, Thief, Claimant, Researcher) all received funds *through* Helix Materials. THE STEWARD owns Helix Materials but did not personally receive disbursements through it (her benefits from the embezzlement scheme were institutional — board appointments, speaking opportunities — not laundered cash). The structural separation matters: ownership of the conduit is the most legally exposed position; receiving funds is the most exploited position; the Steward is the former, the unwitting four are the latter.
+
+**Independent corroboration path:** Location 5 has a vendor records card (Card 7 — to be added) where a board-access investigator can directly find Helix Materials' registration paperwork and confirm THE STEWARD as the owner without going through the cipher fragments.
 
 **Player count — confirmed at 16**
 14 core solver characters + Anchor and Latecomer as optional/flexible. If both attend: 16 solvers. If one or both drop: their information moves to clue cards as documented in Part Four.
