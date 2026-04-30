@@ -57,18 +57,74 @@ The moment she can verify what the whistleblower found and knows she has enough 
 - The family secret documentation (corroborating the Researcher's provenance work)
 - Which characters the whistleblower contacted (multiple conversation starters)
 
-## Deck (TBD)
+## Deck (locked)
 
-### Card 1 — TBD
-Surface card; possibly: visibly carrying a notebook, observed taking discreet notes.
+### Card 1 — Working journalist with notebook
+**Type:** Observable (surface)
 
-### Card 2 — TBD
-### Card 3 — TBD
-### Card 4 — TBD
-Deep card surfaces the whistleblower's evidence placing the Protector at the previous murder scene — the most explosive piece. Threshold-gated.
+THE REPORTER has been observed carrying a small notebook and pen, taking discreet notes during specific conversations. Slightly out of place at a formal ball but consistent with her profession. The notebook is well-thumbed; she came tonight prepared with prior research, not improvising.
+
+**Roleplay hook:** opens conversation about her work without exposing her agenda. *"What story brings you out tonight?"* — she can deflect generically (a piece on the museum, the donation anniversary) without surfacing the whistleblower thread.
+
+### Card 2 — Connection to the whistleblower
+**Type:** Elicited (surface-mid)
+
+**Investigator prompt:** *"Ask THE REPORTER what story she's working on, who her sources are, or whether she knew the previous whistleblower. She must answer truthfully."*
+
+**Reporter-side trigger (in packet):**
+*"If asked about your work, your sources, or the previous whistleblower — you must reveal:*
+- *You knew the whistleblower; they contacted you before they disappeared*
+- *They left you materials before they vanished*
+- *You've been sitting on those materials for months because you couldn't verify what they contained*
+- *The whistleblower contacted other characters in this room too — specifically THE CHEMIST [and others — TBD during their deck audits]*
+- *You don't reveal what's IN the materials yet — only that they exist*
+
+*You're known not to invent or lie. But you can deflect on the contents until pressed further: 'I have what they sent. I'm not ready to talk about specifics.'"*
+
+**Three-clue positioning:** opens the whistleblower thread. Other characters who may surface adjacent knowledge: Chemist (the whistleblower contacted them before disappearing), Partner (knows of the silencing).
+
+### Card 3 — What the materials broadly contain
+**Type:** Elicited (mid-deep)
+
+**Investigator prompt:** *"Press THE REPORTER on what's in her materials, what the whistleblower was investigating, or why she hasn't published. She must answer truthfully."*
+
+**Reporter-side trigger (in packet):**
+*"If pressed on the contents of your whistleblower materials, what they were investigating, or why you've held off — you must reveal:*
+- *The whistleblower was investigating the Crestline family for an old inheritance dispute — connected to the Ashford line*
+- *They had found enough to be concerned the family had been suppressing the truth via 'unusual means'*
+- *They sent you the materials shortly before they disappeared*
+- *The most explosive piece — physical evidence — needs corroboration from someone in the room before you'll release it (your professional standards)*
+- *You can describe the broad shape of the case without surfacing the specific evidence yet*
+
+*Frame as professional reluctance: 'I can't burn what I have without verification — but here's what the case is about.'"*
+
+**Three-clue positioning:** corroborates Thread Two (Family Secret). Other paths to the family-thread context: Claimant's family knowledge, Researcher's provenance, Heir's grandmother fragment.
+
+### Card 4 — The whistleblower's evidence: THE PROTECTOR at the previous murder
+**Type:** Elicited (deep, threshold-gated)
+
+**Trigger condition:** THE REPORTER's threshold has fired — she has verification. Verification arrives via THE CHEMIST confirming the previous poisoning method, THE CLAIMANT assembling enough family-thread evidence, or any equivalent corroboration in the room that makes the case publishable.
+
+**Investigator prompt:** *"Ask THE REPORTER if she's ready to release the whistleblower's evidence now that the case is coming together. She must answer truthfully — and if her threshold has fired, she releases."*
+
+**Reporter-side trigger (in packet):**
+*"Pre-threshold (no verification yet): you say 'I have it. I'm not releasing it without confirmation. Bring me corroboration and I'll publish.' The investigator's AP is spent; the card is held until verification.*
+
+*Once your threshold has fired (verification through THE CHEMIST's testimony, THE CLAIMANT's assembled family case, or equivalent corroboration in the room), if asked about your whistleblower materials — you must surface:*
+- *A specific piece of physical evidence from the whistleblower (photographic or documentary — TBD)*
+- *It places THE PROTECTOR at the scene of the previous murder*
+- *It's not a name — it's a visual or contextual identifier (a face, a posture, a setting that puts her there)*
+- *When THE CHEMIST sees it, the Chemist recognizes THE PROTECTOR as the woman who came for the previous poisoning*
+
+*This is your release. Frame it as professional satisfaction or grim purpose — but the evidence enters play."*
+
+**Three-clue positioning:** completes Thread Three (Killer's Story) corroboration alongside the Heir's vague recognition (Card 4) and the Chemist's method recognition. Resolves Thin Spot 5 in `information_web.md`.
 
 ## Notes
 
-- The Reporter's whistleblower materials place the Protector at the previous murder scene (photographic or documentary). Not a name — a visual or contextual identifier the Chemist will recognize. Resolves Thin Spot 5 in `information_web.md`.
-- The Reporter/Researcher fracture is canonical. Both packets describe it from their own vantage.
-- The Anchor's choice between Reporter and Researcher means the Reporter may end up disadvantaged information-wise. Their packet should include leads they can pursue independently if not chosen.
+- The whistleblower's evidence form (photograph vs. document) is TBD. Both work; pick one for production. Photograph is more vivid; document allows more contextual richness.
+- The whistleblower's full contact list beyond THE CHEMIST is TBD — to be confirmed during deck audits of other characters. Plausible additional contacts: the Researcher (provenance angle), the Claimant (Ashford-aligned).
+- The Reporter/Researcher fracture is canonical and not in the deck — it's character texture both files describe from their own vantage. Surfaces through roleplay, not card draw.
+- The Anchor's choice between Reporter and Researcher (for the missing-file recipient) may leave the Reporter without that file. Her four cards above should give her enough to play even if not chosen.
+- Pre-threshold Card 4 mechanic: investigator's AP is spent but the card content is held. Investigator knows they hit a gate; the Reporter behaves consistently with her psychology (won't release unverified material). When verification arrives, content surfaces. Confirm this gating pattern is acceptable for the broader card system or document as a Reporter-specific exception.
+- Player note: Katrina dislikes lying. The elicited mechanic ("must answer truthfully") fits her character well — she gets a clear "I don't have to lie" framework.

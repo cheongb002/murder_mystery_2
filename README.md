@@ -158,9 +158,10 @@ Two simultaneous secret ballots:
 
 **In progress:**
 - [Heir](docs/characters/heir.md): all 4 cards locked (photograph, locket, grandmother + inscription, vague recognition of THE PROTECTOR). Year on locket inscription pending Ashford-ancestor timeline.
+- [Reporter](docs/characters/reporter.md): all 4 cards locked (notebook, whistleblower connection, broad contents of materials, threshold-gated release of evidence placing THE PROTECTOR at previous murder).
 
 **Remaining for deck audit:**
-Partner, Protector, Fraudster, Chemist, Researcher, Steward, Instigator, Second Board Member, Protégé, Reporter, Thief, Witness, Latecomer, Anchor.
+Partner, Protector, Fraudster, Chemist, Researcher, Steward, Instigator, Second Board Member, Protégé, Thief, Witness, Latecomer, Anchor.
 
 ---
 
