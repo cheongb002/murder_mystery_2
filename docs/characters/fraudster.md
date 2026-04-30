@@ -3,9 +3,9 @@
 *The archaeologist. Villain and victim simultaneously.*
 
 **Threads:** Institutional (primary) / Killer's story (secondary)
-**Casting:** Atharva
+**Casting:** Michael C.
 
-**Cast pairing:** Atharva (Fraudster) and Chloe (Protector) are not IRL partners. The Protector-killed-for-Fraudster reveal is purely fictional. Standard safety tools apply. See [casting.md](../casting.md).
+**Cast pairing:** Michael C. (Fraudster) and Chloe (Protector) are not IRL partners. The Protector-killed-for-Fraudster reveal is purely fictional. Standard safety tools apply. See [casting.md](../casting.md).
 
 ---
 

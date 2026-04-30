@@ -8,11 +8,11 @@
 
 | Player | Working Name | Notes |
 |---|---|---|
-| Michael C. | THE CLAIMANT | Outgoing, gregarious — active investigator, agenda-driven |
+| Atharva | THE CLAIMANT | Serious, experienced — methodical, agenda-driven Ashford representative; the most visibly mobile in the room |
 | Simone | THE HEIR | Defensive surface, fragment investigation underneath |
 | Sydney | THE PARTNER | New player; quiet-watcher role suits a sustained-restraint arc with a single threshold reveal |
 | Chloe | THE PROTECTOR | First murder mystery but RPG-experienced; comfortable with deception. Hardest deck in the game. |
-| Atharva | THE FRAUDSTER | Serious, experienced — defensive, approaching breaking point, growing suspicions of partner |
+| Michael C. | THE FRAUDSTER | Outgoing, gregarious — fits the celebrated guest-of-honor surface; the role asks him to surface a defensive arc beneath the social presence |
 | Eddie | THE CHEMIST | Flexible — kept away from romantic/central roles |
 | Morgan | THE RESEARCHER | Experienced gamer; fits active investigator with academic frame |
 | Michelle | THE STEWARD | Immersive player; willful-ignorance arc; **legally exposed via Aldridge & Co. ownership — heavier than original brief, flag in pre-game conversation** |
@@ -37,7 +37,7 @@ Dating IRL. Their characters do not have a direct character-relationship of sign
 ### Anton (Witness) ↔ Shivani (Anchor) — *low stakes*
 Dating IRL. Their characters interact but the relationship between them is not a load-bearing dramatic beat. No special handling needed.
 
-### Chloe (Protector) ↔ Atharva (Fraudster) — *standard*
+### Chloe (Protector) ↔ Michael C. (Fraudster) — *standard*
 NOT IRL partners. The Protector-killed-for-Fraudster reveal is purely fictional. Standard safety tools (X-card, open door) apply. The previous concern about an IRL-couple playing this dynamic dissolves with this casting.
 
 ---
@@ -49,20 +49,21 @@ NOT IRL partners. The Protector-killed-for-Fraudster reveal is purely fictional.
 - Confirm she is comfortable with playing a character who may deny through to the vote
 - Walk through the threshold conditions and what fires Card 4 (UV residue + 2 corroborating Card 3s) so she knows when she must surface content
 
-### Atharva (Fraudster)
-- Brief on the emotional weight: Card 3 surfaces fraud confession; the eventual realization of what the Protector did on her behalf is the game's most emotionally loaded beat
-- Confirm comfort with the breaking-point arc
-- Note: he was previously Heir; this is a heavier role with more performance demand
+### Michael C. (Fraudster)
+- Brief on the emotional weight: Card 3 surfaces fraud confession; the eventual realization of what the Protector did on his behalf is the game's most emotionally loaded beat
+- Confirm comfort with the breaking-point arc — the Fraudster is defensive and approaching collapse, which is a different register from his outgoing/gregarious default
+- The "celebrated guest of honor" surface gives him a natural place for his sociable energy; the arc asks him to crack beneath that surface as the evening progresses
 
 ### Simone (Heir)
 - Brief on the fragment-keeper structure: she knows William's name from her grandmother's deathbed; her deck delivers content to other characters at her thresholds
 - Card 3 (vague Protector recognition) is bidirectional knowledge with Chloe — the two should be aware of this bridge
-- Note: she was previously Fraudster; the Heir is more contained but still emotionally significant (the family secret unraveling)
+- Note: she was previously slated for Fraudster; the Heir is more contained but still emotionally significant (the family secret unraveling)
 
-### Michael C. (Claimant)
+### Atharva (Claimant)
 - Brief on the active investigator role and what that means mechanically
 - He'll be the most visibly mobile player in the room — make sure he understands the structural purpose of that energy
 - Discuss the photograph prop and how to use it naturally
+- Note: his "serious, experienced" register fits the methodical-investigator framing; the Claimant has a defensive undertone (hiding the full extent of the investigation) that he can lean into beneath the active surface
 
 ### Michelle (Steward)
 - Flag the heavier-than-expected arc: she is the registered owner of Aldridge & Co. (the embezzlement laundering vehicle), exposed legally as a result of routine board paperwork she didn't read carefully
