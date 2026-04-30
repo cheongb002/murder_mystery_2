@@ -13,7 +13,7 @@
 
 - A piece of the puzzle that is legible on its own but uninterpretable without context — possibly given directly by the victim in the days before his death
 - The victim transferred a missing file to them at ~7:45pm with explicit instructions to keep it hidden — this exchange was deliberately private with no witnesses
-- They hold a small antique brass barometer received approximately three years ago as a "thank-you for continued support" gift from a museum-affiliated foundation. They accepted it in good faith and display it in their home.
+- They hold an antique brooch received approximately three years ago as a "thank-you for continued support" gift from a museum-affiliated foundation. They accepted it in good faith. They are wearing it tonight at the ball — pinned to their formal attire, period-appropriate, modestly distinctive.
 
 **Does not yet know:**
 - The physical asset's provenance is compromised — it traces to the embezzlement
@@ -62,9 +62,9 @@ The Anchor must choose between the Reporter and Researcher as the recipient of t
 
 ## Free Hook (Phase 1 public knowledge)
 
-> **THE ANCHOR** was observed in a private, focused conversation with the victim shortly before he withdrew from the floor — a quiet exchange in a quiet corner, briefer than a long catch-up but more substantial than a polite greeting. They have been carrying themselves since with the slight self-consciousness of someone holding something they don't fully understand.
+> **THE ANCHOR** was observed in a private, focused conversation with the victim shortly before he withdrew from the floor — a quiet exchange in a quiet corner, briefer than a long catch-up but more substantial than a polite greeting. They have been carrying themselves since with the slight self-consciousness of someone holding something they don't fully understand. They wear an antique brooch pinned to their formal attire — period-appropriate, modestly distinctive, the kind of piece that prompts attention.
 
-Opens conversation as the person who had a notable last interaction with the victim — *"I saw you talking with him earlier; what was that about?"* — without exposing the file or the cipher fragment. The Anchor is genuinely puzzle-curious; they will engage warmly with anyone investigating.
+Opens conversation as the person who had a notable last interaction with the victim — *"I saw you talking with him earlier; what was that about?"* — or as the wearer of an interesting piece of jewelry — *"That brooch is striking — where did it come from?"* The Anchor will engage warmly with anyone investigating; in Phase 1 they can casually describe the brooch as a thank-you gift from the museum without exposing the underlying paper trail (which surfaces in Card 2).
 
 ## Deck (locked)
 
@@ -90,10 +90,11 @@ Opens conversation as the person who had a notable last interaction with the vic
 
 **What surfaces (GM-side):**
 - THE ANCHOR is a modest patron of the museum — small donor, sits on a friends-of-the-museum committee or similar civic-cultural affiliation. Plausible recipient of institutional thank-you gestures.
-- Approximately three years ago, THE ANCHOR received **a small antique brass barometer** as a "thank-you for continued support" gift, presented through a museum-affiliated foundation. The gift was registered in the museum's records as "professional development support." Modest nominal value; period-appropriate; the kind of object a patron would display in their study.
-- The gift's paper trail traces through Aldridge & Co.: the foundation that "purchased" the barometer was capitalized through Aldridge & Co. transfers. The barometer's provenance does not survive scrutiny.
-- THE ANCHOR does not yet know this is the case. They accepted the gift in good faith and have displayed it modestly since.
-- This makes them the fourth of the four unwitting recipients of embezzled funds (alongside THE THIEF, THE CLAIMANT, and THE RESEARCHER) — but in object form rather than cash.
+- Approximately three years ago, THE ANCHOR received **an antique brooch** as a "thank-you for continued support" gift, presented through a museum-affiliated foundation. The gift was registered in the museum's records as "professional development support." Modest nominal value; period-appropriate; the kind of piece a patron would wear to formal events.
+- THE ANCHOR is wearing the brooch tonight, pinned to their formal attire. Anyone who looks closely can see it; if asked casually about it, the Anchor will describe it as a thank-you gift from the museum without yet recognizing what's underneath.
+- The gift's paper trail traces through Aldridge & Co.: the foundation that "purchased" the brooch was capitalized through Aldridge & Co. transfers. The brooch's provenance does not survive scrutiny.
+- THE ANCHOR does not yet know this is the case. They accepted the gift in good faith and have worn it to museum-related events since.
+- This makes them the fourth of the four unwitting recipients of embezzled funds (alongside THE THIEF, THE CLAIMANT, and THE RESEARCHER) — but in object form rather than cash. The fact that they have been wearing the brooch all evening lands harder when the implication surfaces.
 
 **Three-clue positioning:** Path 3 (Unwitting recipients' implication surfacing) for Thread Four Sub-conclusion D (distributed funds). Combined with the cipher (Card 1 + Reporter Card + Researcher Card), this confirms the embezzlement distribution scheme.
 
