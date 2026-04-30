@@ -58,17 +58,86 @@ Embodies the gap between what the museum presents publicly and what it actually 
 - The victim's funding arrangement specifics — she knew more than she admitted
 - The artifact eyewitness path (she saw the Protector during setup — see thin spot remediation)
 
-## Deck (TBD)
+## Deck (locked)
 
-### Card 1 — TBD
-Surface card; should not expose her embezzlement participation. Possibly: she observed an unfamiliar woman near the centrepiece during pre-event setup (the Protector eyewitness — surfaces as a noticed-but-dismissed observation).
+### Card 1 — The eyewitness observation
+**Type:** Elicited (surface)
 
-### Card 2 — TBD
-### Card 3 — TBD
-### Card 4 — TBD
-Threshold-gated; embezzlement participation.
+**Investigator prompt:** *"Ask THE STEWARD about the pre-event setup, the museum's arrangements, or anything she observed before the floor opened. She must answer truthfully."*
+
+**Steward-side trigger (in packet):**
+*"If asked about the pre-event setup or what you observed before the ball opened — you must reveal:*
+- *During pre-event setup (~6:30–6:50pm), you noticed an unfamiliar woman near the centrepiece artifact*
+- *Formal dress, unhurried, moving with purpose but without obvious task*
+- *You assumed an early guest or donor and didn't follow up*
+- *You did not register significance at the time — now, in retrospect, you wonder*
+
+*Frame as a casual recall, the kind of thing you almost forgot — until tonight."*
+
+**Three-clue positioning:** Path 2 (Eyewitness) of three for "THE PROTECTOR's access to the artifact" (resolves Thin Spot 1 in `information_web.md`). Other paths: museum access records anomaly, Protector's relational access via THE FRAUDSTER.
+
+**Selfless:** advances THE PROTECTOR's exposure rather than her own arc. Doesn't expose her embezzlement participation.
+
+### Card 2 — Institutional knowledge: funding dependency and suppressed research
+**Type:** Elicited (surface-mid)
+
+**Investigator prompt:** *"Ask THE STEWARD about the museum's operations, the victim's relationship with the institution, or board decisions she's been part of. She must answer truthfully."*
+
+**Steward-side trigger (in packet):**
+*"If asked about the museum's operational realities, the victim's institutional influence, or board-level decisions — you must reveal:*
+- *The museum was heavily financially dependent on the victim's donations*
+- *Certain research papers were blocked at board level for reasons that didn't quite hold up — including THE RESEARCHER's paper on the collection's provenance*
+- *The collection's authentication arrangements were unusual; only certain people were ever permitted to study specific pieces*
+- *You did not push on these things at the time — they seemed like institutional pragmatism*
+
+*Frame as a senior board member sharing operational context, possibly with mild self-justification ('this is just how museums work with major donors')."*
+
+**Three-clue positioning:** Path 4 (Steward's acknowledged willful ignorance) for Thread Three Sub-conclusion A ("the fraud itself") and corroborates the suppression mechanism (Sub-conclusion B). Pairs with the Researcher's testimony.
+
+### Card 3 — Willful ignorance crystallizes
+**Type:** Elicited (mid-deep, threshold-1-gated)
+
+**Trigger condition:** THE STEWARD's first threshold has fired — the provenance documentation has surfaced (via THE RESEARCHER's materials, the Reporter's whistleblower fragments, or equivalent), making it impossible to claim she didn't know something was wrong with the collection.
+
+**Investigator prompt:** *"Press THE STEWARD on what she actually knew about the collection, what she suspected, and what she chose not to look at. She must answer truthfully if her threshold has fired."*
+
+**Steward-side trigger (in packet):**
+*"Pre-threshold (no provenance documentation surfaced yet): you deflect — 'I wasn't aware of anything specific. I did my job.' The investigator's AP is spent; the card is held until threshold.*
+
+*Once your first threshold has fired (provenance documentation surfaces; institutional deniability collapses) and you're pressed on what you actually knew — you must reveal:*
+- *Yes, you suspected something was wrong with the collection*
+- *You chose not to look closely enough to be certain*
+- *You had a personal arrangement with the victim that benefited you professionally — board appointments, speaking opportunities, institutional standing*
+- *You told yourself it was institutional pragmatism. Tonight that story is harder to maintain*
+
+*Frame as a confession by erosion — not a sudden break, a slow admission that the wall has finally come down."*
+
+**Three-clue positioning:** corroborates Thread Three Sub-conclusion B ("the suppression mechanism") and B ("acknowledged willful ignorance"). The Steward's arc is the institutional conscience: the person who kept the machine running by not asking questions, now forced to ask them.
+
+### Card 4 — Embezzlement participation
+**Type:** Elicited (deep, threshold-2-gated)
+
+**Trigger condition:** THE STEWARD's second threshold has fired — the embezzlement thread is close enough to exposure that controlled disclosure is safer than continued concealment. Triggers: THE THIEF's commission revealed, THE WITNESS's office break-in surfaced, the cipher assembled, or THE INSTIGATOR exposed.
+
+**Investigator prompt:** *"Ask THE STEWARD directly about the embezzlement, her financial arrangement with the victim, or whether she profited from the scheme. She must answer truthfully if her threshold has fired."*
+
+**Steward-side trigger (in packet):**
+*"Pre-threshold (embezzlement thread not yet close to exposure): you deny — 'That's a serious accusation. I'd need to see what you have.' AP is spent; card is held until threshold.*
+
+*Once your second threshold has fired (embezzlement thread close to exposure) and you're asked directly about your involvement — you must reveal:*
+- *You participated in the embezzlement scheme*
+- *You were drawn in gradually by the victim, never fully understanding the scope*
+- *You know the general shape of how the scheme worked at your level — but not the specific destinations of the distributed funds*
+- *THE INSTIGATOR was a knowing, active participant; you were reluctant — but participated*
+- *Your hope is for cooperation rather than prosecution; you may offer testimony in exchange for that path*
+
+*Frame as a calculated disclosure — controlled, careful, looking for an alliance with someone (likely THE RESEARCHER) who might offer that path."*
+
+**Three-clue positioning:** Path 2 (Steward's threshold reluctant acknowledgment) of three for Thread Four Sub-conclusion A ("the embezzlement existed"). Other paths: Instigator/Second Board Member admission, cipher assembly.
 
 ## Notes
 
-- The Protector eyewitness card is the thin spot remediation flagged in `information_web.md`. Confirm placement here vs. distributing.
-- Player Michelle is an immersive player — keep her curiosity unobstructed.
+- Card 1 resolves Thin Spot 1 in `information_web.md` (the artifact eyewitness path).
+- Cards 3 and 4 use the threshold-gating pattern (AP spent, content held until threshold). Same as THE REPORTER's Card 4. Pattern needs broader confirmation in `working-notes/game_notes.md` — flagging here to track.
+- Player Michelle is an immersive player. The Steward's deck progression (eyewitness → institutional → willful ignorance → embezzlement) gives her a clear arc to play across the evening as her thresholds fire.
+- Steward's deck is well-balanced: Cards 1-2 selfless (advance Protector/Researcher), Cards 3-4 self-reveal that also advance institutional + board threads.

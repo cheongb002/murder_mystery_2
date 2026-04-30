@@ -47,13 +47,26 @@ Each character has a dedicated clue deck, ordered surface → deep. (See per-cha
 
   Both players know an elicited beat is firing. The investigatee chooses *how*, never *whether*. Investigators never spend an AP and learn nothing.
 
+### Threshold-gated cards
+
+Deep cards may be gated by a character's threshold (the trigger condition under which their concealment-vs-disclosure calculation flips). When such a card is drawn pre-threshold:
+
+- The investigator's AP is still spent
+- The investigatee gives a pre-threshold deflection that signals a gate exists — e.g., *"I'm not ready to share this,"* *"I won't burn what I have without verification,"* or a character-appropriate denial. Pre-threshold deflection content is itself written into the packet alongside the post-threshold reveal
+- The card content is held; the GM tracks that this card is "ready to fire" once the threshold trigger occurs
+- When the threshold trigger occurs (typically a discoverable event in play — another character's reveal, a piece of physical evidence surfacing, an assembled circumstantial case — not a wall-clock timer), the held content surfaces. Either back to the investigator who originally hit the gate, or as a public release moment, depending on framing
+
+This preserves character psychology (the investigatee behaves consistently with their threshold) while preventing the investigator's AP spend from being wasted. The pre-threshold deflection is itself information — investigators learn that a gate exists and what triggers it.
+
 ### Card design rules
 
 (See [`.claude/skills/clue-card-design/SKILL.md`](../.claude/skills/clue-card-design/SKILL.md) for full guidance.)
+
 - Cards must be evidential (concrete observable things), not psychological (feelings, vague memories)
 - Card 1 must not expose the character's agenda — it should open roleplay naturally
 - Deep cards are gated by the character's threshold
 - Performer-leaning characters (fragment-keepers like the Heir) should mix self-centered fragments with at least one card that moves another character's story forward
+- **GM-doc vs physical card:** the per-character files in `docs/characters/` are GM-side and may include context the investigator wouldn't have (thread names, threshold trigger conditions, design rationale). The actual physical card given to the investigator must use only language the investigator could plausibly know to use. Investigator prompts should ask about generic topics (e.g., "her work, her sources") not pre-loaded specifics (e.g., "the whistleblower she knew") unless prior cards have surfaced that specific. When designing each card, mark the investigator-prompt portion as "physical card text" so production can pull it cleanly.
 
 ---
 

@@ -69,14 +69,16 @@ THE REPORTER has been observed carrying a small notebook and pen, taking discree
 ### Card 2 — Connection to the whistleblower
 **Type:** Elicited (surface-mid)
 
-**Investigator prompt:** *"Ask THE REPORTER what story she's working on, who her sources are, or whether she knew the previous whistleblower. She must answer truthfully."*
+**Investigator prompt** (the version that goes on the physical card given to the investigator): *"Ask THE REPORTER about her work, her sources, or who she's been talking to recently. She must answer truthfully."*
+
+(GM-side context, not on the card: this prompt is the entry point for the whistleblower thread. The investigator doesn't need to know the whistleblower exists to ask the question — they just ask about her work, and the Reporter's required reveal introduces the whistleblower as new information.)
 
 **Reporter-side trigger (in packet):**
-*"If asked about your work, your sources, or the previous whistleblower — you must reveal:*
-- *You knew the whistleblower; they contacted you before they disappeared*
-- *They left you materials before they vanished*
-- *You've been sitting on those materials for months because you couldn't verify what they contained*
-- *The whistleblower contacted other characters in this room too — specifically THE CHEMIST [and others — TBD during their deck audits]*
+*"If asked about your work, your sources, or who you've been in contact with recently — you must reveal:*
+- *You had a source who contacted you several months ago — a whistleblower investigating something significant*
+- *They sent you materials, then went silent. They never came back*
+- *You've been sitting on those materials because you couldn't verify what they contained*
+- *The same source had also been in contact with other people in this room — specifically THE CHEMIST [and others — TBD during their deck audits]*
 - *You don't reveal what's IN the materials yet — only that they exist*
 
 *You're known not to invent or lie. But you can deflect on the contents until pressed further: 'I have what they sent. I'm not ready to talk about specifics.'"*
