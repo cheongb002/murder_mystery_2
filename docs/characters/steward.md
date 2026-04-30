@@ -70,9 +70,9 @@ Embodies the gap between what the museum presents publicly and what it actually 
 - *During pre-event setup (~6:30–6:50pm), you noticed an unfamiliar woman near the centrepiece artifact*
 - *Formal dress, unhurried, moving with purpose but without obvious task*
 - *You assumed an early guest or donor and didn't follow up*
-- *You did not register significance at the time — now, in retrospect, you wonder*
+- *You did not register significance at the time — once the murder surfaced, you started to wonder*
 
-*Frame as a casual recall, the kind of thing you almost forgot — until tonight."*
+*Frame as a casual recall — a small thing you noticed earlier that didn't seem like anything until the murder reframed it."*
 
 **Three-clue positioning:** Path 2 (Eyewitness) of three for "THE PROTECTOR's access to the artifact" (resolves Thin Spot 1 in `information_web.md`). Other paths: museum access records anomaly, Protector's relational access via THE FRAUDSTER.
 
@@ -119,19 +119,22 @@ Embodies the gap between what the museum presents publicly and what it actually 
 
 **Trigger condition:** THE STEWARD's second threshold has fired — the embezzlement thread is close enough to exposure that controlled disclosure is safer than continued concealment. Triggers: THE THIEF's commission revealed, THE WITNESS's office break-in surfaced, the cipher assembled, or THE INSTIGATOR exposed.
 
-**Investigator prompt:** *"Ask THE STEWARD directly about the embezzlement, her financial arrangement with the victim, or whether she profited from the scheme. She must answer truthfully if her threshold has fired."*
+**Investigator prompt** (physical card text): *"Ask THE STEWARD about her financial arrangement with the victim, anything she received from him beyond a board appointment, or what specifically he was holding over her. She must answer truthfully."*
+
+(GM-side context, not on the card: this prompt avoids naming "embezzlement" specifically — by Card 4's threshold the term is in play in the room, but the prompt itself stays grounded in what an investigator would naturally ask. The Steward's required reveal surfaces the embezzlement.)
 
 **Steward-side trigger (in packet):**
 *"Pre-threshold (embezzlement thread not yet close to exposure): you deny — 'That's a serious accusation. I'd need to see what you have.' AP is spent; card is held until threshold.*
 
-*Once your second threshold has fired (embezzlement thread close to exposure) and you're asked directly about your involvement — you must reveal:*
-- *You participated in the embezzlement scheme*
-- *You were drawn in gradually by the victim, never fully understanding the scope*
-- *You know the general shape of how the scheme worked at your level — but not the specific destinations of the distributed funds*
-- *THE INSTIGATOR was a knowing, active participant; you were reluctant — but participated*
-- *Your hope is for cooperation rather than prosecution; you may offer testimony in exchange for that path*
+*Once your second threshold has fired and you're asked about your arrangement with the victim — you must reveal new information beyond simply confirming participation:*
 
-*Frame as a calculated disclosure — controlled, careful, looking for an alliance with someone (likely THE RESEARCHER) who might offer that path."*
+- *In the last weeks before his death, the victim's behavior toward the board changed. He was accumulating leverage on the participants specifically — documenting things he hadn't documented before. You can describe a specific incident: a board meeting (or private conversation) where he referenced a record you hadn't known he was keeping. You realized he was building a case that protected himself and exposed the rest of you*
+- *You don't know exactly what the documentation contained, but you can describe its general shape: financial records, timestamped, with names and amounts. He showed it to you briefly — possibly as a warning, possibly as a threat. You've been worried about it since*
+- *You know the recruitment pattern: the victim drew you in gradually, with small favors first, then larger arrangements that would have been costly to refuse. You can describe at least one specific transaction or arrangement you participated in (TBD specifics — date, amount, mechanism)*
+- *You believe at least one other board member was being recruited the same way you were; you're not certain who, but you have a guess (TBD which character — design choice)*
+- *Your hope is for cooperation rather than prosecution. You're willing to offer testimony — particularly about the victim's leverage-building behavior — in exchange for that path*
+
+*Frame as a calculated disclosure — controlled, careful, looking for an alliance. The point is to be useful to the investigation while protecting yourself. New information here advances the room's understanding of why the board faction was acting tonight: the victim was about to expose them."*
 
 **Three-clue positioning:** Path 2 (Steward's threshold reluctant acknowledgment) of three for Thread Four Sub-conclusion A ("the embezzlement existed"). Other paths: Instigator/Second Board Member admission, cipher assembly.
 
