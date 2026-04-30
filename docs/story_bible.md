@@ -216,7 +216,9 @@ When the cipher resolves and Aldridge & Co. surfaces with THE STEWARD as the reg
 
 ## THE MEMORIAL ARTIFACT
 
-**What it is:** A commissioned memorial object bearing an inscription. Physical form TBD — to be sourced from thrift/vintage stores, must be plausible in a museum display case and capable of bearing an engraved or printed inscription.
+**What it is:** A small Victorian-era bronze commemorative plaque, approximately the size of a hand, with the inscription engraved on its face. The kind of object a private commission would produce as a memorial keepsake — too small for a public memorial, large enough to display modestly in a study or a small museum case. The plaque is held in the museum's centrepiece display as a piece of historical curio rather than as a major artwork.
+
+**Sourcing:** the original prop is sourceable from antique stores, estate sales, or online (eBay / period-antiques sellers); the replica (used in the display tonight after THE THIEF's swap) can be fabricated as a 3D-printed core finished with bronze paint, or sourced as a second similar plaque from the same channels. The Fraudster's identification clues (small inconsistency in patina, measurement off by a few millimetres, wrong crackle pattern) lock to differences between the two plaques.
 
 **What it contains:**
 The family secret does not live in the object itself — it lives in the provenance documentation surrounding it. The object is not especially rare. The Fraudster assessed it correctly. What they didn't assess was the accompanying documentation, which records the object's origin and the name of the man who commissioned it.
@@ -227,7 +229,7 @@ Cross-referenced with the falsified death record in the museum's archive, the do
 *In memory of what was taken, not lost.*
 *W. — chosen, rightful, erased.*
 *That the truth may outlast the teller.*
-*[Location — placeholder], 1887*
+*Westhaven, 1887*
 
 "Chosen" records the patron's intent. "Rightful" records his claim. "Erased" records what was done to him. Reads as standard Victorian memorial language until players understand the context. The 1887 date is critical: the falsified Crestline death record places William's death at 1882. The memorial inscription dated 1887 directly contradicts the death record — proof that William was alive five years after his "official" death. Neither the inscription nor the death record is conclusive alone; cross-referenced, they prove the falsification.
 
@@ -332,7 +334,7 @@ Each character has a dedicated file in [`characters/`](characters/) — their en
 
 - [x] ~~Character names — victim, all sixteen solver characters, family ancestors (Edmund/William placeholders)~~ — locked: see CHARACTER NAMES section above
 - [x] ~~Museum and foundation name~~ — locked: The Crestline Museum / The Crestline Foundation
-- [ ] Physical form of the memorial artifact
+- [x] ~~Physical form of the memorial artifact~~ — locked: small Victorian-era bronze commemorative plaque with engraved inscription
 - [x] ~~Specific content of family thread fragments (Witness document, Anchor component)~~ — both locked: Witness document is a handwritten Ashford lineage chart in the victim's hand; Anchor component is a transaction log dominated by Aldridge & Co. as conduit destination
 - [ ] What the Instigator found in the office and what they missed
 - [ ] Precise murder timeline — times for poisoning, ball start, death, office break-in (mostly resolved in `information_web.md` Part Nine, confirm)
