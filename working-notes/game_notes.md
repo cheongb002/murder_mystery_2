@@ -101,18 +101,46 @@ This preserves character psychology (the investigatee behaves consistently with 
 
 ## CONFLICT RESOLUTION — HOT SEAT
 
+The Hot Seat is the **public-pressure** counterpart to private deck investigation. Where deck investigation is one-on-one, sequential, AP-mediated, and surfaces one card at a time, the Hot Seat is room-wide, simultaneous, and produces public irrefutable testimony. The two mechanics complement each other; neither replaces the other.
+
 ### Structure
-Any player may call a Hot Seat at any time, directing it at any other character. The Hot Seat places one character in the center of the room for **three minutes** of open questioning from anyone present.
+A player calls a Hot Seat by directing it at any other character. The targeted character is placed in the center of the room for **three minutes** of open questioning from anyone present.
 
-### The questioned character's options
-- **Answer truthfully**
-- **Invoke a Refusal** — each character has a limited number of refusals (suggested: 2 per player). Using a refusal declines the question without answering. A declined question is itself information — the room notices.
-- **Offer a Voluntary Disclosure** instead (see below)
+### Caps (locked)
+- **1 call per player.** Each player may call exactly one Hot Seat over the course of the game. This makes the call a deliberate strategic choice — players save it for the target where coalition pressure will produce the most.
+- **2 calls received per character.** Each character may be the target of at most two Hot Seats across the game. Once a character has been Hot-Seated twice, no further Hot Seats may be called against them.
 
-### Consent protection
-No player can be forced into a Hot Seat against their will. A challenged player can decline the Hot Seat entirely, but this costs one Refusal from their total. Declining is a visible social choice — other players will draw their own conclusions.
+### Compelled disclosure
+The targeted character must answer questions truthfully. **There are no Refusals** — the elicited-card mechanic already gives characters framing latitude (you choose *how* you answer, not *whether*), and the threshold-gating mechanic already controls when deep content surfaces. Adding a Refusal layer on top would duplicate signaling and offer ways out that contradict the deck system.
 
-**Calling a Hot Seat costs nothing** — it's a social action available to all players at any time.
+The character may still:
+- **Invoke their Voluntary Disclosure** (see below) to redirect the room's attention
+- **Frame their answer with as much latitude as the elicited mechanic permits** — reluctant admission, sideways reference, emotional moment, etc. — but the substantive content must come out
+
+### How the Hot Seat interacts with the deck
+
+A Hot Seat can extract elicited card content **without an AP cost**. If a question's answer is in the targeted character's deck, the answer surfaces. This is one of the Hot Seat's structural powers: it short-circuits the per-card AP investigation when the room is willing to spend its limited calls.
+
+Hot Seat content surfaces **publicly** by default — no "verbally repeated, subject to lying or doubt" ambiguity. What comes out in the Hot Seat is in front of the room.
+
+### Hot Seat and threshold-gated cards
+
+A Hot Seat **can fire** a threshold-gated card when the card's documented triggers include **social-pressure-style conditions** — phrases like "Hot Seat pressure," "explicit framing pressure," "direct accusation," "confronted with assembled evidence," or "the cost of silence has begun to exceed the cost of disclosure." For these cards, the Hot Seat itself is one valid trigger.
+
+A Hot Seat **cannot fire** a threshold-gated card whose triggers are **exclusively hard-evidence-based** — physical evidence (UV residue, paper trail, examined object) or knowledge-gates (the character must have *learned* something specific). Examples that cannot be forced by Hot Seat alone:
+- THE PROTECTOR's UV-residue card (Card 3) — requires actual UV examination of her person
+- THE RESEARCHER's compromised-funding card (Card 3) — requires the Researcher to have learned the funding was compromised
+- THE PROTÉGÉ's SBM-realization card (Card 3) — requires the Protégé to have learned the SBM relationship was financial
+- THE ANCHOR's choice card (Card 3) — requires the Anchor to understand what the cipher fragment means
+
+For these cards, a Hot Seat may extract pre-threshold deflection content (which is itself information — the room learns the gate exists), but the deep content stays held until the documented hard-evidence or knowledge condition fires through the appropriate channel.
+
+### Calling cost
+Calling a Hot Seat costs the player one of their single Hot Seat calls (see caps above). Beyond that, it costs nothing — there is no Refusal economy or reputation cost for calling.
+
+### Why caps matter
+
+With 14-16 players and a 1-per-player call cap, the room produces at most ~14-16 Hot Seats across the game. The 2-per-character receiving cap means popular suspects (THE PROTECTOR, THE INSTIGATOR) hit their cap quickly and gain protection from further Hot Seat dogpiling. Lower-suspicion characters may never be Hot-Seated. This forces players to spend their call on the highest-leverage target — the character whose deck content or threshold-firing they most want to surface publicly.
 
 ---
 
@@ -159,16 +187,15 @@ If a player can explain in character why they're not sharing something, the rest
 
 ---
 
-## REPUTATION TOKENS
+## REPUTATION TOKENS — STATUS: UNDER REVIEW
 
-A lightweight resource tracking each character's social standing in the room. Not a combat mechanic — a social pressure mechanic.
+Originally designed as a lightweight social-standing resource (gaining tokens via voluntary disclosure / credible testimony; spending them via Refusals or declining Hot Seats). With Refusals removed from the Hot Seat mechanic, the spending side of this economy has lost most of its purpose. The mechanic may be redundant given:
 
-**Gaining tokens:** Voluntary disclosure, credible public testimony, successfully challenging another character's account
-**Spending tokens:** Declining a hot seat challenge, invoking a refusal during questioning, calling a public hearing
+- The deck system already produces visible information when a character has been investigated (publicly revealed cards)
+- The Hot Seat caps already encode social cost (calling burns your single call; being targeted twice maxes out your exposure)
+- Voluntary Disclosure already produces a positive social signal without needing token gains
 
-Reputation tokens are visible — other players can see how many each character holds. A character with few tokens is socially compromised. A character with many tokens has credibility that makes their testimony harder to dismiss.
-
-Specific token counts TBD. The mechanic should be light enough to not dominate play — it's a texture, not a core system.
+**Decision pending:** retain Reputation Tokens with a redesigned purpose, or retire the mechanic. Flag for review during the next mechanics pass.
 
 ---
 
