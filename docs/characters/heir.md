@@ -123,6 +123,6 @@ After the Free Hook migration (founding photograph observation moved out of the 
 ## Notes
 
 - The specific fragment is locked: a name spoken by the Heir's dying grandmother. The name is "William" (Ashford ancestor's first name).
-- Locket inscription year is TBD — placeholder until the Ashford-ancestor timeline is locked.
+- Locket inscription year is locked at 1887 (William Ashford was officially declared dead in 1882; the 1887 inscription is the proof of his survival).
 - All `THE PROTECTOR`-style placeholder titles in this deck will need replacing with character names once those are locked (tracked in README).
 - Card 3's recognition is bidirectional knowledge — see [`protector.md`](protector.md) for the corresponding entry on her side.

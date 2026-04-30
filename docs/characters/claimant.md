@@ -125,8 +125,8 @@ If allowed to examine THE CLAIMANT's photograph closely, the investigator sees:
 *"Pre-threshold (no proof yet): you share fragments — *'My family carried a story about an ancestor who was chosen, and then erased.'* You don't go deeper without proof; you've been trained by your family's silences. AP is spent; the deeper content is held until threshold.*
 
 *Once your threshold has fired (proof in hand) and you're pressed on the full story — you must reveal:*
-- *Your ancestor was named William [Ashford surname — TBD]. He was the builder, the visionary, the one chosen by the Crestline Grandfather to inherit*
-- *The Crestline Ancestor faked his death to steal the inheritance*
+- *Your ancestor was named William Ashford. He was the builder, the visionary, the one chosen by Augustus Crestline to inherit*
+- *Edmund Crestline (Augustus's grandson) faked William's death to steal the inheritance*
 - *He survived. He rebuilt elsewhere under the Ashford name. He commissioned the memorial object that bears his inscription*
 - *Your family has carried this story partially — names, fragments, a sense of displacement — for generations. Tonight is the first time it's becoming legible*
 - *The museum's founding wing, the foundation, the philanthropic legacy — all of it should have been William's. Should have been your family's*
