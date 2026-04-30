@@ -30,6 +30,7 @@
   story_bible.md          — World, plot, four threads, victim, murder, embezzlement scheme, memorial artifact
   information_web.md      — Cross-character views: thread resolution paths, key interactions, timeline narrative, locked design decisions
   locations.md            — Formal location decks: 5 locations × 3-6 Observable clue cards each, with access tiers and cross-pointers
+  gm_run_sheet.md         — Operational run sheet: chronological walkthrough of the evening, designed beats, threshold quick-reference, pacing diagnostics, safety protocols
   casting.md              — Player assignments, post-casting briefings, safety tools, real-life relationship considerations
   characters/             — One file per character: entry, knowledge, threshold, deck cards, key relationships
     claimant.md           heir.md                  partner.md
@@ -194,13 +195,13 @@ Two simultaneous secret ballots:
 - [ ] **Placeholder-replacement pass for clue cards:** once character names are locked, all clue card text and packet content needs updating to use names instead of role titles (e.g., `THE PROTECTOR` → actual name)
 - [ ] Museum and foundation name
 - [ ] Physical form of memorial artifact
-- [ ] Locket inscription year (Heir Card 3) — pending Ashford-ancestor timeline lock
-- [ ] Cipher design — business name encoded, owner identity discovered through play
-- [ ] Precise action point counts per player
-- [ ] Thief's cover story — moderate, plausible reason to be at the ball (their primary plot point is secret from the start)
+- [x] ~~Locket inscription year (Heir Card 3)~~ — locked: 1887 (William's actual death 1908; falsified death 1882)
+- [x] ~~Cipher design — business name encoded, owner identity discovered through play~~ — locked: Aldridge & Co., owner = THE STEWARD
+- [x] ~~Precise action point counts per player~~ — locked: 4 APs per player, 1 per 30-min Phase 2 window, accumulating
+- [x] ~~Thief's cover story~~ — locked: freelance auction-house specialist / fine-art appraiser, board-member professional contact
 - [ ] Performer character designs (2 slots)
 - [ ] Safety tool specifics (see [`docs/casting.md`](docs/casting.md) for the safety framework)
-- [ ] Game run sheet / GM guide
+- [x] ~~Game run sheet / GM guide~~ — drafted: see [`docs/gm_run_sheet.md`](docs/gm_run_sheet.md)
 - [ ] Individual player-facing packets (distinct from the GM-side character files)
 - [ ] Prop list and production plan
 - [ ] Invitation and player briefing materials

@@ -26,10 +26,30 @@ Each character's packet contains exactly one Free Hook — a one-line, publicly-
 
 The hook is delivered to all players via a master Roleplay Prompts table at the start of play, listing each character (working name + actual name) alongside their hook. This means players can decide who to approach during Phase 1 based on what catches their eye.
 
-### Action Points
-During Phase 2, each player receives 1 AP every 30 minutes. Spending a point allows investigation of a character's deck or a location. APs are finite within each window — players cannot investigate everything, which creates meaningful choices.
+### Action Points (locked)
 
-Specific point counts and game length TBD (will be set during playtesting). Rough guidance: 30-min Phase 1 + 3 × 30-min investigation windows = 4 AP per player across investigation phases, which is enough to investigate ~25% of targets meaningfully — prioritization is essential.
+During Phase 2, each player receives **1 AP every 30 minutes**. Spending a point allows investigation of a character's deck or a location. Spending one AP draws one card.
+
+**Total: 4 APs per player** across the game, distributed at the start of each Phase 2 window:
+- T = 30 min (start of Act 2): 1st AP
+- T = 60 min: 2nd AP
+- T = 90 min (start of Act 3): 3rd AP
+- T = 120 min: 4th AP
+- T = 150 min: Phase 2 ends; no more APs awarded; Act 4 (testimonies and vote) begins
+
+**Accumulating, not strict cadence.** APs are awarded on schedule, but unspent APs accumulate into later windows — players are not forced to spend each AP within its 30-min window. This gives players flexibility while pacing still encourages timely investigation.
+
+**Total investigation budget across the room:**
+- 4 APs × 14 players = 56 investigations
+- Distributed across 16 character decks (~50 cards) + 5 location decks (~22 cards) = ~72 total cards available
+- Most targets will be investigated 2-3 times across the game; some less popular targets may only see one visit
+- Players will draw ~50% of available cards across the room, leaving 50% surfaced through roleplay, Hot Seats, and shared discussion
+
+**Investigators may revisit a target across windows.** Spending an AP on a character whose Card 1 has already been drawn surfaces Card 2 (the next undrawn card). Multiple players can independently draw the same card; cards default to "verbally repeated" (subject to lying or doubt) until publicly revealed.
+
+**GM may award a 5th AP to all players** if pacing runs slow and additional investigation windows are needed before Act 4. Use sparingly — most games should land at 4.
+
+### Role-Based Access
 
 ### Role-Based Access
 Not all locations are accessible to all characters. Access is determined by character background and role:
