@@ -133,7 +133,7 @@ If allowed to examine THE CLAIMANT's photograph closely, the investigator sees:
 
 *Frame as the moment the family's silent inheritance becomes speakable. Not triumph — recognition. The room learns what your family has been carrying."*
 
-**Three-clue positioning:** completes Thread Two from the Ashford side. Pairs with THE PARTNER's threshold disclosure (Crestline-side acknowledgment), THE HEIR's Card 3 + 4 (the William fragment from the family's quiet keeper), and THE RESEARCHER's provenance work to close the family-secret resolution.
+**Three-clue positioning:** completes Thread Two from the Ashford side. Pairs with THE PARTNER's threshold disclosure (Crestline-side acknowledgment), THE HEIR's Card 2 (the William fragment from the family's quiet keeper), and THE RESEARCHER's provenance work to close the family-secret resolution.
 
 ## Notes
 

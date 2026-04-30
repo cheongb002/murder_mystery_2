@@ -59,15 +59,64 @@ The Anchor must choose between the Reporter and Researcher as the recipient of t
 - The embezzlement's distribution trail (their asset is one endpoint)
 - The board conspiracy's encoded records (once cipher is assembled)
 
-## Deck (TBD)
+## Free Hook (Phase 1 public knowledge)
 
-### Card 1 — TBD
-Surface card; possibly: observed deep in conversation with the victim ~7:45pm (file transfer).
+> **THE ANCHOR** was observed in a private, focused conversation with the victim shortly before he withdrew from the floor — a quiet exchange in a quiet corner, briefer than a long catch-up but more substantial than a polite greeting. They have been carrying themselves since with the slight self-consciousness of someone holding something they don't fully understand.
 
-### Card 2 — TBD
-### Card 3 — TBD
-### Card 4 — TBD
-Deep card surfaces the cipher fragment and the physical asset's compromised provenance.
+Opens conversation as the person who had a notable last interaction with the victim — *"I saw you talking with him earlier; what was that about?"* — without exposing the file or the cipher fragment. The Anchor is genuinely puzzle-curious; they will engage warmly with anyone investigating.
+
+## Deck (locked)
+
+### Card 1 — The file the victim transferred
+**Type:** Observable (the file is on their person; they will produce it readily)
+
+**Investigator prompt** (physical card text): *"Ask THE ANCHOR what the victim gave them in that conversation, and request to examine it. They will produce it readily."*
+
+**What surfaces (GM-side):**
+- THE ANCHOR produces a slim folder or envelope the victim handed them at approximately 7:45pm
+- The victim's instruction was specific: *"Keep this safe. Don't open it. If anyone asks, you don't have it."* The Anchor has been failing to follow that instruction successfully — they are not by nature a withholder
+- The file contains a single legible component: a list of transactions, dates, and a partial business name or abbreviation. It is clearly a fragment of something larger — incomplete on its own
+- THE ANCHOR did not understand why the victim chose them, nor what the file is part of
+
+**Three-clue positioning:** Path 1 of three for "the cipher fragments exist and can be assembled" (Thread Four Sub-conclusion D — distributed funds, cipher assembly). Other fragments are held by THE REPORTER and THE RESEARCHER (per `information_web.md` Part Six, Cipher design — confirmed). The Anchor's component is the most legible of the three; it makes sense only when combined with the others.
+
+### Card 2 — The physical asset received from the victim (paper trail)
+**Type:** Observable (paper-trail investigation, requires board access OR persuasion)
+
+**Investigator prompt** (physical card text): *"Check the museum's acquisition or grant records to see whether THE ANCHOR has received any object, asset, or financial instrument from the victim or from a foundation he administered. The records will show what they show."*
+
+**What surfaces (GM-side):**
+- The records show THE ANCHOR received [a physical asset — TBD: an acquisition piece, a financial instrument, or a similar object — should be designed to fit the Anchor's plausible domain] from the victim or from a foundation administered by him, within the past few years
+- The asset's provenance is irregular when examined closely — the funds that financed it traced back through a vehicle that doesn't survive scrutiny
+- THE ANCHOR does not yet know this is the case. They received what looked like a legitimate gift or grant
+- This makes them the fourth of the four unwitting recipients of embezzled funds (alongside THE THIEF, THE CLAIMANT, and THE RESEARCHER)
+
+**Three-clue positioning:** Path 3 (Unwitting recipients' implication surfacing) for Thread Four Sub-conclusion D (distributed funds). Combined with the cipher (Card 1 + Reporter Card + Researcher Card), this confirms the embezzlement distribution scheme.
+
+**Cross-pointer:** the broader paper trail of board-faction asset distribution lives at [`Location 5`](../locations.md#location-5--the-entrance-and-reception-area) Card 5 (personal grants to THE PROTÉGÉ) and as a pattern across multiple records. Investigators may surface the Anchor's specific asset there; the asset itself is the Anchor's deck card.
+
+### Card 3 — The choice between Reporter and Researcher (threshold-gated)
+**Type:** Elicited (deep, threshold-gated)
+
+**Trigger condition:** THE ANCHOR's threshold has fired — they understand what they are holding and recognize that they have a choice to make. Triggers: their physical asset is revealed as compromised (Card 2 surfaces); OR another character explains to them what their cipher fragment is part of; OR they have heard enough of THE REPORTER's and THE RESEARCHER's investigations to recognize both as candidates for the file the victim asked them to keep.
+
+**Threshold parity check:** Card 2 (own deck) is shallower; the Reporter and Researcher's cipher fragments are at parity-equivalent depth (Card 2 from each), reachable through their own shallow paths. Compliant.
+
+**Investigator prompt** (physical card text): *"Ask THE ANCHOR what they intend to do with the file the victim gave them, and whether they have decided who in this room they trust enough to hand it to. They must answer truthfully if their threshold has fired."*
+
+**Anchor-side trigger (in packet):**
+*"Pre-threshold (file's significance not yet clear, no need to choose): you remain neutral — 'I'm still trying to figure out what it means.' AP is spent; the card is held until threshold.*
+
+*Once your threshold has fired and you understand what you're holding — you must reveal:*
+- *You now understand the file is one fragment of three. THE REPORTER and THE RESEARCHER each hold related fragments. The cipher only resolves with all three*
+- *You face an exclusive choice: you can hand your fragment to ONE of them — THE REPORTER or THE RESEARCHER. The one you choose gets the cipher; the one you don't may become hostile when they learn they were not chosen*
+- *Reasons to choose THE REPORTER: she will publish, she has institutional reach, she has the whistleblower's evidence to integrate with. Risks: she may publish before the room is ready, she has a pre-existing fracture with THE RESEARCHER*
+- *Reasons to choose THE RESEARCHER: their suppressed paper completes the institutional picture, their compromised funding makes them an ally rather than a threat, their academic standing gives the cipher legitimate weight. Risks: their compromised funding is itself the trail, they may not survive the embezzlement exposure professionally*
+- *This is your decision. The game does not predetermine the outcome. Make the call you would make*
+
+*Frame as the puzzle-solver finally understanding the puzzle is also a moral choice. You came tonight as the neutral logical character; now you have a side to take."*
+
+**Three-clue positioning:** the Anchor's choice is the player-agency moment for Thread Four resolution. Both branches advance the cipher; the choice determines which of THE REPORTER / THE RESEARCHER becomes the primary public voice for the embezzlement reveal. The mystery remains solvable on either branch.
 
 ## Notes
 

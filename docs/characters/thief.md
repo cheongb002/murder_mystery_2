@@ -60,15 +60,73 @@ The Thief stole the original (which carries the inscription) and replaced it wit
 - The original artifact's location (recovers the inscription)
 - The embezzlement's financial implication for them (when board thread surfaces)
 
-## Deck (TBD)
+## Free Hook (Phase 1 public knowledge)
 
-### Card 1 — TBD
-Surface card; possibly: UV residue on gloves observed (this is the trigger for their threshold).
+> **THE THIEF** is at the ball as [cover TBD — peripheral guest, donor's plus-one, or professional contractor]. They are observably out of place at a formal black-tie event of this caliber — slightly too watchful, slightly less easy than the people around them. They wear gloves longer into the evening than is fashionable.
 
-### Card 2 — TBD
-### Card 3 — TBD
-### Card 4 — TBD
-Deep card surfaces the Instigator commission and the original artifact's location.
+Opens conversation as the awkward outsider — *"How do you know the host?"*, *"Have you been to one of these before?"* — without exposing the theft, the commission, or their inside connection. They are guilty of something but Phase 1 reveals nothing about what.
+
+## Deck (locked)
+
+### Card 1 — UV residue on the gloves (Observable, requires UV light)
+**Type:** Observable (requires UV light)
+
+**Investigator prompt** (physical card text): *"Borrow a UV light (THE CHEMIST has one) and examine THE THIEF's gloves and hands. The light will show what it shows."*
+
+**What surfaces (GM-side):**
+- Faint UV residue is visible on the fingertips of THE THIEF's gloves and along the seams
+- The pattern is consistent with single-contact transfer from a coated surface — different from THE PROTECTOR's application pattern (Cards 3) but the same compound
+- THE THIEF will visibly tense when this is surfaced — they know they touched something they shouldn't have, even if they don't know what
+- Once surfaced, this is irrefutable physical evidence of contact with the centrepiece display case
+
+**Three-clue positioning:** Path 1 of three for "the contact poison was applied to the centrepiece" (Thread One Sub-conclusion A). Pairs with Location 3 Card 1 (display case residue) and THE CHEMIST's Card 2 (compound identification).
+
+This card also fires THE THIEF's first threshold pressure — they realize they're implicated in something more than theft.
+
+### Card 2 — Theft confession and the original's location (threshold-gated)
+**Type:** Elicited (mid-deep, threshold-gated)
+
+**Trigger condition:** UV residue has surfaced (Card 1 OR Location 3 Card 1) AND THE THIEF realizes they are being implicated in the murder rather than the theft. This typically arrives as a Hot Seat or direct accusation; they may also be triggered by the public surfacing of the centrepiece replica (Location 3 Card 2 + THE FRAUDSTER's Card 1).
+
+**Threshold parity check:** Card 1 (own deck), Location 3 cards (Observable, no parity rule), Fraudster Card 1 (Card 1 from another deck). All compliant.
+
+**Investigator prompt** (physical card text): *"Confront THE THIEF with the UV evidence on their hands. Ask whether they touched the centrepiece, what they did, and where the original is now. They must answer truthfully if their threshold has fired."*
+
+**Thief-side trigger (in packet):**
+*"Pre-threshold (UV not surfaced or no murder accusation in play): you deflect with offended dignity. 'I have no idea what you mean by that residue. I have been a guest tonight, nothing more.' AP is spent; the card is held until threshold.*
+
+*Once your threshold has fired and you're confronted with UV evidence + murder implication — you must reveal:*
+- *Yes, you stole the original centrepiece artifact and replaced it with a replica during the pre-event setup window (~6:50-7:05pm)*
+- *You did NOT poison anyone. You did not know there was poison on the artifact when you handled it. The residue on your gloves is from contact with the case, nothing more*
+- *You can describe where the original is currently held — a specific location off-site, retrievable by the right party*
+- *You will trade the original's location and your full account for distance from the murder charge — you are guilty of theft, not murder, and the distinction matters to you now*
+- *You do NOT yet name the person who commissioned the theft (Card 3 territory)*
+
+*Frame as fast pivot under pressure. You came tonight expecting one set of consequences; you are now negotiating against another."*
+
+**Three-clue positioning:** Path 1 of three for "centrepiece is a replica and the original is recoverable" (Thread Four Sub-conclusion B + Thread Two dependency on the inscription). Pairs with THE FRAUDSTER's Card 1 (replica identification) and Location 3 Card 2 (the replica object on display).
+
+### Card 3 — The Instigator's commission (deeper threshold)
+**Type:** Elicited (deep, threshold-gated)
+
+**Trigger condition:** Card 2 has surfaced (theft confessed) AND additional pressure has been applied — the investigation is closing on the larger conspiracy (THE WITNESS surfacing the office break-in, OR THE INSTIGATOR's questioning pattern observed via Instigator Card 1, OR direct Hot Seat pressure). The Thief will name their client only when staying silent costs more than naming.
+
+**Threshold parity check:** Card 2 (own deck) is shallower; Witness threshold cards are at parity-equivalent depth (Card 2 or 3 from Witness, both shallower than this); Instigator Card 1 is shallower. Compliant.
+
+**Investigator prompt** (physical card text): *"Press THE THIEF on who hired them — the commission source, the contact, anything they know about why this specific artifact. They must answer truthfully if their threshold has fired."*
+
+**Thief-side trigger (in packet):**
+*"Pre-threshold (Card 2 surfaced but not enough additional pressure): you protect your client out of professional habit. 'I keep my contracts private. That's the work.' AP is spent; the card is held until threshold.*
+
+*Once your threshold has fired and you're pressed for the client — you must reveal:*
+- *THE INSTIGATOR commissioned you. Direct contact, paid in advance through accounts that looked legitimate to you*
+- *You were told the centrepiece needed to be removed before "fresh scrutiny" of the collection. You did not ask why; the fee was sufficient*
+- *You did NOT know the theft was a diversion for something else. As far as you understood, the theft WAS the job*
+- *You did receive an earlier payment from the same client some time ago, for a different job. You can describe approximately when and approximately how much. You did not know that money was sourced through the museum's embezzlement (this is the unwitting-recipient layer; surfaces here even though you didn't know)*
+
+*Frame as a professional acknowledging the client relationship is now over. No bitterness — just recognition that the contract didn't survive the night."*
+
+**Three-clue positioning:** Path 1 (primary) for Thread Four Sub-conclusion B (Instigator commissioned the Thief as diversion). Pairs with THE WITNESS's office break-in confession and THE INSTIGATOR's Card 2 (deep confession). Surfaces the Thief's previous-payment connection to embezzled funds (Thread Four Sub-conclusion D — distributed funds to unwitting recipients).
 
 ## Notes
 

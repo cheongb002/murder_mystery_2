@@ -149,6 +149,6 @@ Opens conversation as a natural meet-the-host moment — *"Thank you for hosting
 ## Notes
 
 - Card 1 resolves Thin Spot 1 in `information_web.md` (the artifact eyewitness path).
-- Cards 3 and 4 use the threshold-gating pattern (AP spent, content held until threshold). Same as THE REPORTER's Card 4. Pattern needs broader confirmation in `working-notes/game_notes.md` — flagging here to track.
+- Cards 3 and 4 use the threshold-gating pattern (AP spent, content held until threshold) — same pattern as THE REPORTER's Card 3 release. Pattern is now formalized in `working-notes/game_notes.md` (Threshold-gated cards section).
 - Player Michelle is an immersive player. The Steward's deck progression (eyewitness → institutional → willful ignorance → embezzlement) gives her a clear arc to play across the evening as her thresholds fire.
 - Steward's deck is well-balanced: Cards 1-2 selfless (advance Protector/Researcher), Cards 3-4 self-reveal that also advance institutional + board threads.

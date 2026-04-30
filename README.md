@@ -152,7 +152,7 @@ Two simultaneous secret ballots:
 
 ## CURRENT WORK IN PROGRESS
 
-**Deck audit** — working through each character's clue deck card by card. Per-character progress lives in each character file under the `## Deck` section in [`docs/characters/`](docs/characters/).
+**Deck audit — drafted for all 16 characters.** Per-character decks live in each file's `## Deck` section in [`docs/characters/`](docs/characters/). Pending review: full review pass over recently drafted decks (Partner, Fraudster, Researcher, Reporter, Protector, Protégé, Thief, Witness, Latecomer, Anchor), with revisions as needed.
 
 **Free Hook + paid deck structure (locked).** Each character has a Free Hook (Phase 1 public knowledge — published on the master Roleplay Prompts table) plus 2-4 paid deck cards. Each location has its own deck of 3-6 Observable cards. See [`working-notes/game_notes.md`](working-notes/game_notes.md) for the two-phase economy and [`docs/locations.md`](docs/locations.md) for location decks.
 
@@ -174,17 +174,22 @@ Two simultaneous secret ballots:
 - [Instigator](docs/characters/instigator.md): Hook = concerned board member with oddly specific questions. Cards 1-2: distributed observation of paper-trail-style questioning, break-in/commission confession (threshold-gated). Paper trail moved to Location 5.
 - [Second Board Member](docs/characters/second-board-member.md): Hook = visibly close to Protégé, fatherly/maternal concern. Cards 1-2: distributed observation of steering Protégé, arrangement + burial confession (threshold-gated). Paper trail moved to Location 5.
 
-**Locations (Free hook = floor plan map; all cards Observable):**
-- [`docs/locations.md`](docs/locations.md): 5 locations × 3-6 cards each. Locations 1-5 fully drafted with access tiers and cross-pointers.
+**Newly drafted (pending review):**
+- [Protector](docs/characters/protector.md): Hook = early arrival, composed self-contained presence. Cards 1-4: pre-event arrival gap (distributed observation), anomalous staff access (paper trail), UV residue on her person (threshold-gated, smoking gun), confession (threshold-gated, deepest).
+- [Protégé](docs/characters/protege.md): Hook = visibly grieving, often near SBM. Cards 1-3: last conversation with victim, victim's confidences, discovering SBM relationship was compromised (threshold-gated).
+- [Thief](docs/characters/thief.md): Hook = out-of-place at black-tie event, gloves on too long. Cards 1-3: UV residue on gloves (Observable), theft confession + original's location (threshold-gated), Instigator commission (deeper threshold).
+- [Witness](docs/characters/witness.md): Hook = visibly drunk, near Instigator. Cards 1-3: memory gap, pocketed document (Observable), break-in confession (threshold-gated).
+- [Latecomer](docs/characters/latecomer.md): Hook = unsocial, watchful, asking about victim. Cards 1-3: distributed observation of asking, time-of-death anchor (threshold-gated), intent + Ashford sympathy (threshold-gated).
+- [Anchor](docs/characters/anchor.md): Hook = observed in private last conversation with victim. Cards 1-3: the file the victim transferred (Observable), physical asset paper trail (Observable), choice between Reporter and Researcher (threshold-gated, player agency moment).
 
-**Remaining for deck audit:**
-Protector, Protégé, Thief, Witness, Latecomer, Anchor.
+**Locations:**
+- [`docs/locations.md`](docs/locations.md): 5 locations × 3-6 cards each. Locations 1-5 fully drafted with access tiers and cross-pointers. ~22 Observable cards.
 
 ---
 
 ## WHAT STILL NEEDS TO BE DESIGNED
 
-- [ ] Deck audit — full deck for remaining characters (Claimant has 4 cards locked at title level; Heir has 4 fully locked; everyone else needs work)
+- [ ] Review pass over the 10 character decks drafted in this session (Partner, Fraudster, Researcher, Reporter, Protector, Protégé, Thief, Witness, Latecomer, Anchor) plus consistency check across all 16
 - [ ] All character names (victim, 16 solvers, ancestors — William is locked as Ashford first name; surname + everyone else placeholder)
 - [ ] **Placeholder-replacement pass for clue cards:** once character names are locked, all clue card text and packet content needs updating to use names instead of role titles (e.g., `THE PROTECTOR` → actual name)
 - [ ] Museum and foundation name

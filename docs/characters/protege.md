@@ -56,15 +56,70 @@ Two thresholds.
 - Last known conversations with the victim (in the hour before death) — timeline contribution
 - The Second Board Member's exposure (when their own threshold is triggered by the revelation)
 
-## Deck (TBD)
+## Free Hook (Phase 1 public knowledge)
 
-### Card 1 — TBD
-Surface card; possibly: their last conversation with the victim (timeline contribution).
+> **THE PROTÉGÉ** is visibly shaken — a young rising professional in the museum's orbit who clearly admired the victim. They have been moving through the room with grief-driven energy, asking gentle but persistent questions about the victim's last hours. They are also frequently in the company of THE SECOND BOARD MEMBER, who has been checking in on them.
 
-### Card 2 — TBD
-### Card 3 — TBD
-### Card 4 — TBD
-Deep card surfaces the financial trail through the Second Board Member; threshold-gated.
+Opens conversation as a fellow grieving party — *"I'm trying to understand what his last evening was like,"* *"You knew him too?"* — without exposing the Protégé's discomfort with what their inquiry might reveal.
+
+## Deck (locked)
+
+### Card 1 — Last conversation with the victim
+**Type:** Elicited (surface)
+
+**Investigator prompt** (physical card text): *"Ask THE PROTÉGÉ when they last spoke with the victim and what was said. They must answer truthfully."*
+
+**Protégé-side trigger (in packet):**
+*"If asked about your last conversation with the victim — you must reveal:*
+- *You spoke with him at approximately 7:30pm on the exhibition floor*
+- *He looked tired — paler than usual, slow on his feet, sweating slightly. You assumed it was the long day*
+- *He spoke gently with you. He thanked you for everything. He said something about being proud of what you'd built*
+- *The thanks felt strange — too valedictory for a normal anniversary night. You let it go at the time*
+- *You can describe his physical state in some detail, which contributes to the timeline of when the poison was taking effect*
+
+*Frame as a tender recall, painful in retrospect. You're not yet processing what the conversation might have been preparing you for."*
+
+**Three-clue positioning:** Path 3 (Last conversations) for Thread One Sub-conclusion D (timeline connection — establishing the victim was already symptomatic at 7:30pm, narrowing the poisoning window). Pairs with THE LATECOMER's time-of-death anchor and THE WITNESS's office-window memory.
+
+### Card 2 — The victim's confidences
+**Type:** Elicited (mid-deep)
+
+**Investigator prompt** (physical card text): *"Ask THE PROTÉGÉ what the victim trusted them with — what they knew about his work, his arrangements, the people in his orbit. They must answer truthfully."*
+
+**Protégé-side trigger (in packet):**
+*"If asked about the victim's confidences — you must reveal:*
+- *He shared fragments with you over the years — not full pictures, but pieces*
+- *You knew THE FRAUDSTER was under significant pressure recently — he mentioned managing a difficult situation, never specified what*
+- *You overheard part of a conversation between him and THE INSTIGATOR a few weeks ago that didn't sit right — accounting language, too tense for the topic*
+- *He occasionally referenced a "long-standing arrangement" with THE STEWARD that you understood not to ask about*
+- *You did not ask follow-up questions. You believed in him*
+
+*Frame as the painful realization that you were always being given fragments — never the picture. The question of why he chose you specifically as a fragment-keeper is part of what tonight is making you ask."*
+
+**Three-clue positioning:** corroborates the institutional thread (Thread Three) and Thread Four (board conspiracy). The Protégé's fragments are independently insufficient; assembled with other characters' fuller knowledge they confirm the pattern. Selfless — advances multiple other threads.
+
+### Card 3 — Discovering the SBM relationship is compromised (threshold-gated)
+**Type:** Elicited (deep, threshold-gated)
+
+**Trigger condition:** THE PROTÉGÉ's threshold has fired — they have learned that the relationship with THE SECOND BOARD MEMBER, including the grants they received over the years, was sourced through embezzlement. Triggers: THE SECOND BOARD MEMBER's Card 2 surfaces (their threshold disclosure); OR Location 5 Card 5 (personal grants paper trail) is presented to them; OR a board-faction character explicitly tells them the funding was compromised; OR the cipher assembly surfaces them as an unwitting recipient.
+
+**Threshold parity check:** SBM Card 2 is depth 2 (their deepest card; SBM has 2 cards total); Location 5 Card 5 is a location card (Observable, no parity rule). Compliant — this card depends on Card 2 or shallower from another character.
+
+**Investigator prompt** (physical card text): *"Ask THE PROTÉGÉ what they now believe about the people who supported their career — the victim, THE SECOND BOARD MEMBER, the institution. They must answer truthfully if their threshold has fired."*
+
+**Protégé-side trigger (in packet):**
+*"Pre-threshold (no awareness yet that the funding was compromised): you defend the relationships — 'They believed in me. That was real.' AP is spent; card is held until threshold.*
+
+*Once your threshold has fired and you're asked what you now believe — you must reveal:*
+- *You have realized that THE SECOND BOARD MEMBER was funding your career through compromised institutional money*
+- *The grants you received — you can name approximately how many, over how many years — were not what you understood them to be*
+- *THE SECOND BOARD MEMBER has been steering you tonight away from the people who would surface this. You can identify specific moments where the steering happened in retrospect*
+- *Your gratitude for the victim was given to a man who weaponized generosity. Your gratitude for THE SECOND BOARD MEMBER was given to someone who used real care as cover for using you*
+- *Both relationships were real. Both were also corrupted. You do not yet know what to do with that*
+
+*Frame as the moment a person realizes the foundation of their professional life has been compromised. Not catharsis. Not anger yet. The slower recognition that you cannot trust the story you've been telling yourself."*
+
+**Three-clue positioning:** completes the Protégé's arc as one of the four unwitting recipients (Thread Four Sub-conclusion D). Pairs with THE SECOND BOARD MEMBER's Card 2 confession — together they make the relationship's corruption legible.
 
 ## Notes
 

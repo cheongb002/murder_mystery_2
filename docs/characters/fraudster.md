@@ -93,9 +93,9 @@ Opens conversation as a celebrated guest of honour — *"Congratulations on the 
 ### Card 3 — The fraud and the network (threshold-gated)
 **Type:** Elicited (deep, threshold-gated)
 
-**Trigger condition:** THE FRAUDSTER's threshold has fired — she has crossed the breaking point she was approaching before THE PROTECTOR intervened. Triggers: someone surfaces credible evidence about THE PROTECTOR's past (the Chemist's testimony, the Reporter's evidence, the Heir's recognition) AND the Fraudster realizes what THE PROTECTOR did on her behalf; OR the institutional fraud is approaching public exposure (THE RESEARCHER's paper surfaces, THE STEWARD's willful-ignorance admission lands, etc.); OR she confronts the centrepiece replica together with the broader pattern.
+**Trigger condition:** THE FRAUDSTER's threshold has fired — she has crossed the breaking point she was approaching before THE PROTECTOR intervened. Triggers: someone surfaces credible evidence about THE PROTECTOR's past (the Chemist's domain expertise, the Reporter's whistleblower contents, the Heir's grandmother fragment or recognition) AND the Fraudster realizes what THE PROTECTOR did on her behalf; OR the institutional fraud is approaching public exposure (THE RESEARCHER's suppressed paper surfaces, THE STEWARD's institutional knowledge lands publicly); OR she confronts the centrepiece replica together with the broader pattern.
 
-**Threshold parity check:** all listed triggers are Card 2 or shallower from other decks (Heir Card 2 William, Chemist Card 2 method, Researcher's Cards 1-2 provenance, Steward Card 3 willful ignorance — wait, Steward 3 is same depth). Adjusted: replace Steward Card 3 with Steward Card 2 (institutional knowledge of suppressed research). Compliant.
+**Threshold parity check:** all listed triggers are Card 2 or shallower from other decks (Heir Card 2/3, Chemist Card 2, Researcher Cards 1-2, Steward Card 2). Compliant.
 
 **Investigator prompt** (physical card text): *"Press THE FRAUDSTER on the artifacts in the collection — which are genuine, which are not, and what the victim had over her. She must answer truthfully if her threshold has fired."*
 
