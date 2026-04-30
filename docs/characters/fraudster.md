@@ -95,7 +95,7 @@ Opens conversation as a celebrated guest of honour — *"Congratulations on the 
 
 **Trigger condition:** THE FRAUDSTER's threshold has fired — she has crossed the breaking point she was approaching before THE PROTECTOR intervened. Triggers: someone surfaces credible evidence about THE PROTECTOR's past (the Chemist's domain expertise, the Reporter's whistleblower contents, the Heir's grandmother fragment or recognition) AND the Fraudster realizes what THE PROTECTOR did on her behalf; OR the institutional fraud is approaching public exposure (THE RESEARCHER's suppressed paper surfaces, THE STEWARD's institutional knowledge lands publicly); OR she confronts the centrepiece replica together with the broader pattern.
 
-**Threshold parity check:** all listed triggers are Card 2 or shallower from other decks (Heir Card 2/3, Chemist Card 2, Researcher Cards 1-2, Steward Card 2). Compliant.
+**Threshold parity check:** primary triggers are Card 2 or shallower from other decks (Heir Card 2 William fragment, Chemist Card 2 method, Researcher Cards 1-2 provenance, Steward Card 2 institutional knowledge). Heir Card 3 (Protector recognition) is also a valid trigger via the same-depth-but-independently-reachable allowance — Heir Card 3 has no threshold of its own and can fire whenever an investigator asks the Heir about prior Crestline gatherings, so the dependency is one-directional. Compliant.
 
 **Investigator prompt** (physical card text): *"Press THE FRAUDSTER on the artifacts in the collection — which are genuine, which are not, and what the victim had over her. She must answer truthfully if her threshold has fired."*
 

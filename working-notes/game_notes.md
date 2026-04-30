@@ -93,7 +93,7 @@ This preserves character psychology (the investigatee behaves consistently with 
 - Deep cards are gated by the character's threshold
 - Performer-leaning characters (fragment-keepers like the Heir) should mix self-centered fragments with at least one card that moves another character's story forward
 - **GM-doc vs physical card:** the per-character files in `docs/characters/` are GM-side and may include context the investigator wouldn't have (thread names, threshold trigger conditions, design rationale). The actual physical card given to the investigator must use only language the investigator could plausibly know to use. When designing each card, mark the investigator-prompt portion as "physical card text" so production can pull it cleanly.
-- **Threshold parity rule:** a card's threshold must not depend on information at its own depth or deeper from another character's deck. A Card 4 threshold may include surfacing of any other character's Card 3 or shallower, but never another Card 4. This prevents threshold deadlock (two Card 4s waiting on each other) and ensures threshold triggers are always reachable through the natural depth-by-depth investigation flow.
+- **Threshold parity rule:** a card's threshold must not create a *mutual dependency* with another character's card at the same or greater depth. The intent is to prevent threshold deadlock — two cards each waiting on the other to fire. Same-depth dependencies are acceptable when the dependency runs one direction only and the other card is reachable through paths independent of this card. When a same-depth dependency exists, document it explicitly with a "Threshold parity check" note explaining why it's not a deadlock. Card 4 thresholds should still strongly prefer Card 3 or shallower triggers from others; deeper-than-self dependencies (Card 3 depending on Card 4 from another character) remain disallowed because they cannot be reached without the deeper card already firing.
 - **New-information rule:** every card must reveal information to the investigator that they could not have known from prior cards already in play. A card whose content is purely a confirmation of something the investigator already knows fails this rule and should be redesigned.
 - **No-assumed-knowledge rule:** the physical-card investigator prompt must use only language the investigator can plausibly produce given the cards they've already drawn (theirs and others' that have been publicly revealed). Because investigators draw cards in order (1 → 2 → 3 → 4), each card's prompt may build on its own preceding cards and any publicly-revealed information from other characters — but must not assume specific knowledge from cards the investigator hasn't seen. Generic topical questions ("about her work, her sources") are always safe; specific named entities ("the whistleblower she knew") are only safe if those entities have been surfaced previously.
 
@@ -187,15 +187,14 @@ If a player can explain in character why they're not sharing something, the rest
 
 ---
 
-## REPUTATION TOKENS — STATUS: UNDER REVIEW
+## REPUTATION TOKENS — RETIRED
 
-Originally designed as a lightweight social-standing resource (gaining tokens via voluntary disclosure / credible testimony; spending them via Refusals or declining Hot Seats). With Refusals removed from the Hot Seat mechanic, the spending side of this economy has lost most of its purpose. The mechanic may be redundant given:
+The Reputation Tokens mechanic has been retired. Originally designed as a lightweight social-standing resource (gaining via voluntary disclosure / credible testimony; spending via Refusals or declining Hot Seats), it became redundant once Refusals were removed from the Hot Seat. With no compelling spend or gain mechanics, no end-of-game payoff, and no integration with the deck or Hot Seat systems, retaining it would bloat the rules without adding play value.
 
-- The deck system already produces visible information when a character has been investigated (publicly revealed cards)
-- The Hot Seat caps already encode social cost (calling burns your single call; being targeted twice maxes out your exposure)
-- Voluntary Disclosure already produces a positive social signal without needing token gains
-
-**Decision pending:** retain Reputation Tokens with a redesigned purpose, or retire the mechanic. Flag for review during the next mechanics pass.
+The functions Reputation Tokens were meant to serve are now distributed across other mechanics:
+- **Visible social standing** is produced by publicly revealed cards (deck system) and Hot Seat outcomes (compelled public testimony)
+- **Cost of declining engagement** is produced by Hot Seat caps (1 call per player; 2 received per character)
+- **Reward for cooperation** is produced by Voluntary Disclosure as a narrative-control move
 
 ---
 

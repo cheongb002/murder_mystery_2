@@ -101,7 +101,7 @@ Opens conversation as the partner of the celebrated archaeologist — *"You must
 
 **Threshold parity check:** all triggers are Card 1-2 from her own deck or Location cards (Observable). Compliant.
 
-**Investigator prompt** (physical card text): *"Examine THE PROTECTOR's person — her hands, her cuffs, her jewelry — under UV light. Press for examination if she refuses. The light will show what it shows."*
+**Investigator prompt** (physical card text): *"With UV light in hand (borrow THE CHEMIST's penlight or use a museum security light), examine THE PROTECTOR's person — her hands, her cuffs, her jewelry. Press for examination if she refuses. The light will show what it shows."*
 
 **What surfaces (GM-side):**
 - Faint UV residue is visible on the inside of her cuffs and on her hands, where gloves she wore during application would have made imperfect contact
