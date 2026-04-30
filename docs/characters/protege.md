@@ -4,6 +4,7 @@
 
 **Threads:** Victim's inner circle / Board (unknowingly implicated via Second Board Member relationship)
 **Casting:** Rose
+**Character name:** Olivia Tremaine
 
 **Cast pairing:** Rose (Protégé) and Simone (Heir) are dating IRL — lower-stakes plot overlap; their characters share a setting but no load-bearing relationship beat. Standard safety tools apply.
 

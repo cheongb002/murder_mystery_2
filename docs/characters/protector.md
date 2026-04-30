@@ -4,6 +4,7 @@
 
 **Threads:** Killer's story (primary) / Family (secondary, via prior murder) / Institutional (secondary, via Fraudster)
 **Casting:** Chloe
+**Character name:** Diana Marlowe
 
 **Cast pairing:** Chloe (Protector) and Michael C. (Fraudster) are not IRL partners. The Protector-killed-for-Fraudster reveal is purely fictional. Pre-game conversation with Chloe still required to walk through the role's structural demands (sustained controlled deception, hardest deck in the game, Card 4 confession dynamics). See [casting.md](../casting.md) for full briefing notes.
 

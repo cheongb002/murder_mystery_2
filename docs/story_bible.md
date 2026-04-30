@@ -37,7 +37,7 @@ The when and where of the murder night is a puzzle layer, not flavor. Alibi gaps
 No literal masks or disguises. "Everyone wears a mask" is the game's thesis statement. The unmasking is metaphorical — carefully constructed public personas cracking under pressure across the evening. The event is called The Unveiling, which means one thing publicly and something else entirely to those who know what's buried underneath the evening.
 
 **The Setting**
-A formal black-tie anniversary ball held at a prestigious museum. The occasion: the fifth anniversary of the victim's celebrated donation of a significant artifact collection to the museum. The ball celebrates his generosity. Several people in the room know he is already dead. One person made sure of it.
+A formal black-tie anniversary ball held at **The Crestline Museum** — a prestigious institution founded in the 1880s, funded today by **The Crestline Foundation**. The occasion: the fifth anniversary of the victim's celebrated donation of a significant artifact collection to the museum. The ball celebrates his generosity. Several people in the room know he is already dead. One person made sure of it.
 
 **Costuming**
 Formal wear, black tie. Easy for players, thematically resonant — everyone dressed to project status, to be seen a certain way, wearing the armor of the wealthy and powerful.
@@ -83,11 +83,11 @@ The funding dependency is background texture throughout: the museum's financial 
 
 **The historical backstory:**
 
-Two men — friends and collaborators — worked together under the patronage of a wealthy collector, referred to here as the Crestline Grandfather. The first man, William (Ashford Ancestor), was the builder: the scholar, collector, and visionary whose talent and labor created what became significant. The second man, the Crestline Ancestor, was the facilitator: the family connection to the patron, the social capital that gave the work its platform.
+Two men — friends and collaborators — worked together under the patronage of a wealthy collector, **Augustus Crestline**. The first man, **William Ashford** (the Ashford Ancestor), was the builder: the scholar, collector, and visionary whose talent and labor created what became significant. The second man, **Edmund Crestline** (the Crestline Ancestor), was the facilitator: Augustus's grandson by blood, providing the family connection to the patron and the social capital that gave the work its platform.
 
-The Crestline Grandfather, recognizing William's genius, bequeathed his entire legacy to him — passing over his own grandson entirely. He chose the man who built something over the man who shared his blood. The bequest was finalized in the early 1880s.
+Augustus Crestline, recognizing William's genius, bequeathed his entire legacy to him — passing over Edmund entirely. He chose the man who built something over the man who shared his blood. The bequest was finalized in the early 1880s.
 
-The Crestline Ancestor, motivated by entitlement and jealousy, faked William's death in **1882**, before the bequest could be claimed. A death certificate was forged. Legal filings were falsified. With the rightful heir apparently dead, the estate passed to the Crestline family by default. The institution, the collection, the name — everything passed to the family that was never supposed to have it.
+Edmund Crestline, motivated by entitlement and jealousy, faked William's death in **1882**, before the bequest could be claimed. A death certificate was forged. Legal filings were falsified. With the rightful heir apparently dead, the estate passed to the Crestline family by default. The institution, the collection, the name — everything passed to the family that was never supposed to have it.
 
 The Ashford Ancestor survived. He rebuilt his life elsewhere under a different name — the Ashford name. He couldn't or wouldn't fight someone who had already demonstrated willingness to go to those lengths. Before he died, he commissioned a memorial object to record his survival and his claim. Not to mourn a person. To leave a record.
 
@@ -272,6 +272,49 @@ Each character has a dedicated file in [`characters/`](characters/) — their en
 
 ---
 
+## CHARACTER NAMES (locked)
+
+### Solver characters
+
+| Working name | Character name | Player |
+|---|---|---|
+| THE CLAIMANT | **Daniel Ashford** | Atharva |
+| THE HEIR | **Theodore Crestline** | Simone (he/him) |
+| THE PARTNER | **Margaret Holroyd** | Sydney |
+| THE PROTECTOR | **Diana Marlowe** | Chloe |
+| THE FRAUDSTER | **Marcus Calder** | Michael C. |
+| THE CHEMIST | **Adrian Pemberton** | Eddie |
+| THE RESEARCHER | **Dr. Felix Bramwell** | Morgan (he/him) |
+| THE STEWARD | **Helen Ashby** | Michelle |
+| THE INSTIGATOR | **Cordelia Vance** | Samantha |
+| THE SECOND BOARD MEMBER | **Jonathan Holst** | Sam |
+| THE PROTÉGÉ | **Olivia Tremaine** | Rose |
+| THE REPORTER | **Rachel Donovan** | Katrina |
+| THE THIEF | **Margot Ridley** | Nikoo (she/her) |
+| THE WITNESS | **Albie Finch** | Anton |
+| THE LATECOMER | **Owen Hargrove** | Ethan |
+| THE ANCHOR | **Beatrice Ellis** | Shivani |
+
+### The victim
+
+- **Edward Whitfield** — the philanthropist; donor of the centrepiece collection; murdered tonight
+
+### Historical / off-stage
+
+- **Augustus Crestline** — the Crestline Grandfather; Victorian patron who made the original bequest (1880s; deceased)
+- **Edmund Crestline** — Augustus's grandson; faked William's death in 1882 to steal the inheritance (deceased)
+- **William Ashford** — the chosen heir; rebuilt his life under the Ashford name; commissioned the memorial inscription dated 1887; died 1908 in Westhaven (deceased)
+- **Reginald Crestline** — Edmund's descendant; THE HEIR's parent (or aunt/uncle); commissioned the previous murder. Not present at the ball but referenced.
+- **James Pendle** — the previous whistleblower; Ashford-aligned; killed by Diana Marlowe (THE PROTECTOR) on Reginald's commission, with Adrian Pemberton (THE CHEMIST) supplying the compound. Named in Albie's pocketed lineage chart and in Rachel's whistleblower materials.
+
+### Institutions
+
+- **The Crestline Museum** — the institution at the centre of the family secret
+- **The Crestline Foundation** — the philanthropic body funding the museum; legally entangled with the Crestline family
+- **Aldridge & Co.** — the embezzlement laundering vehicle; legally registered to Helen Ashby (THE STEWARD)
+
+---
+
 ## INFORMATION ARCHITECTURE PRINCIPLES
 
 **The threshold model:** Every character's behavior is driven by a cost-benefit calculation — what is the cost of disclosure right now versus the cost of continued concealment? Characters move from concealment to disclosure when their threshold condition is met, not before. Design the threshold conditions; the behavior follows.
@@ -287,8 +330,8 @@ Each character has a dedicated file in [`characters/`](characters/) — their en
 ## OPEN QUESTIONS
 *(Cross-cutting plot/world questions. Character-specific TBDs live in the character files.)*
 
-- [ ] Character names — victim, all sixteen solver characters, family ancestors (Edmund/William placeholders)
-- [ ] Museum and foundation name
+- [x] ~~Character names — victim, all sixteen solver characters, family ancestors (Edmund/William placeholders)~~ — locked: see CHARACTER NAMES section above
+- [x] ~~Museum and foundation name~~ — locked: The Crestline Museum / The Crestline Foundation
 - [ ] Physical form of the memorial artifact
 - [x] ~~Specific content of family thread fragments (Witness document, Anchor component)~~ — both locked: Witness document is a handwritten Ashford lineage chart in the victim's hand; Anchor component is a transaction log dominated by Aldridge & Co. as conduit destination
 - [ ] What the Instigator found in the office and what they missed

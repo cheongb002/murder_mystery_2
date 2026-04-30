@@ -4,6 +4,7 @@
 
 **Threads:** Family (Ashford sympathizer) / Timeline
 **Casting:** Ethan
+**Character name:** Owen Hargrove
 **Status:** Optional character (game works without them; their information redistributes to clue cards if absent)
 
 ---

@@ -4,6 +4,7 @@
 
 **Threads:** Connective tissue / Family
 **Casting:** Katrina
+**Character name:** Rachel Donovan
 
 ---
 
@@ -76,10 +77,10 @@ Opens conversation about her work without exposing her agenda. *"What story brin
 
 **Reporter-side trigger (in packet):**
 *"If asked about your work, your sources, or who you've been in contact with recently — you must reveal:*
-- *You had a source who contacted you several months ago — a whistleblower investigating something significant*
-- *They sent you materials, then went silent. They never came back*
+- *You had a source named James Pendle who contacted you several months ago — a whistleblower investigating something significant*
+- *He sent you materials, then went silent. He never came back*
 - *You've been sitting on those materials because you couldn't verify what they contained*
-- *The same source had also been in contact with other people in this room — specifically THE CHEMIST [and others — TBD during their deck audits]*
+- *James had also been in contact with other people in this room — specifically Adrian Pemberton (THE CHEMIST) and possibly others*
 - *You don't reveal what's IN the materials yet — only that they exist*
 
 *You're known not to invent or lie. But you can deflect on the contents until pressed further: 'I have what they sent. I'm not ready to talk about specifics.'"*

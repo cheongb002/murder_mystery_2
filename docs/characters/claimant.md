@@ -4,6 +4,7 @@
 
 **Threads:** Family
 **Casting:** Atharva
+**Character name:** Daniel Ashford
 
 ---
 

@@ -3,7 +3,8 @@
 *The museum researcher. The bridge between the institutional thread and the family thread.*
 
 **Threads:** Institutional / Family (bridge); Board (unwitting recipient)
-**Casting:** Morgan
+**Casting:** Morgan (he/him)
+**Character name:** Dr. Felix Bramwell
 
 ---
 

@@ -4,6 +4,7 @@
 
 **Threads:** Board conspiracy
 **Casting:** Samantha
+**Character name:** Cordelia Vance
 
 ---
 

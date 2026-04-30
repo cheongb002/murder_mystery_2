@@ -4,6 +4,7 @@
 
 **Threads:** Cipher / Board (unwitting recipient — physical asset)
 **Casting:** Shivani
+**Character name:** Beatrice Ellis
 **Status:** Optional character (game works without them; cipher component moves to clue deck if absent)
 **Background:** modest patron of the museum (small donor / friends-of-the-museum committee member). Plausible recipient of institutional thank-you gestures. Their puzzle-solving instinct is recreational, not professional.
 

@@ -6,24 +6,24 @@
 
 ## CAST TABLE (locked, 16 of 16 assigned)
 
-| Player | Working Name | Notes |
-|---|---|---|
-| Atharva | THE CLAIMANT | Serious, experienced — methodical, agenda-driven Ashford representative; the most visibly mobile in the room |
-| Simone | THE HEIR | Defensive surface, fragment investigation underneath |
-| Sydney | THE PARTNER | New player; quiet-watcher role suits a sustained-restraint arc with a single threshold reveal |
-| Chloe | THE PROTECTOR | First murder mystery but RPG-experienced; comfortable with deception. Hardest deck in the game. |
-| Michael C. | THE FRAUDSTER | Outgoing, gregarious — fits the celebrated guest-of-honor surface; the role asks him to surface a defensive arc beneath the social presence |
-| Eddie | THE CHEMIST | Flexible — kept away from romantic/central roles |
-| Morgan | THE RESEARCHER | Experienced gamer; fits active investigator with academic frame |
-| Michelle | THE STEWARD | Immersive player; willful-ignorance arc; **legally exposed via Aldridge & Co. ownership — heavier than original brief, flag in pre-game conversation** |
-| Samantha | THE INSTIGATOR | Some RPG experience; sustained controlled deception under cover of murder investigation |
-| Sam | THE SECOND BOARD MEMBER | New player; warmth-as-cover, internal fracture with Instigator |
-| Rose | THE PROTÉGÉ | Solver-preference confirmed; emotion-driven investigator, grief-fueled |
-| Katrina | THE REPORTER | Dislikes lying — character built on holding back rather than inventing |
-| Nikoo | THE THIEF | Greedy/thief archetype; cover = freelance auction-house specialist invited by a board member |
-| Anton | THE WITNESS | Memory gap, false self-suspicion; locksmith / fine-art-handling backstory baked into design |
-| Ethan | THE LATECOMER | Comfort with moral ambiguity that doesn't resolve cleanly; identity = friend of the previous whistleblower |
-| Shivani | THE ANCHOR | New player; logical focus, neutral-investigative; modest patron of the museum |
+| Player | Character | Working Name | Notes |
+|---|---|---|---|
+| Atharva | **Daniel Ashford** | THE CLAIMANT | Serious, experienced — methodical, agenda-driven Ashford representative; the most visibly mobile in the room |
+| Simone (he/him) | **Theodore Crestline** | THE HEIR | Defensive surface, fragment investigation underneath |
+| Sydney | **Margaret Holroyd** | THE PARTNER | New player; quiet-watcher role suits a sustained-restraint arc with a single threshold reveal |
+| Chloe | **Diana Marlowe** | THE PROTECTOR | First murder mystery but RPG-experienced; comfortable with deception. Hardest deck in the game. |
+| Michael C. | **Marcus Calder** | THE FRAUDSTER | Outgoing, gregarious — fits the celebrated guest-of-honor surface; the role asks him to surface a defensive arc beneath the social presence |
+| Eddie | **Adrian Pemberton** | THE CHEMIST | Flexible — kept away from romantic/central roles |
+| Morgan (he/him) | **Dr. Felix Bramwell** | THE RESEARCHER | Experienced gamer; fits active investigator with academic frame |
+| Michelle | **Helen Ashby** | THE STEWARD | Immersive player; willful-ignorance arc; **legally exposed via Aldridge & Co. ownership — heavier than original brief, flag in pre-game conversation** |
+| Samantha | **Cordelia Vance** | THE INSTIGATOR | Some RPG experience; sustained controlled deception under cover of murder investigation |
+| Sam | **Jonathan Holst** | THE SECOND BOARD MEMBER | New player; warmth-as-cover, internal fracture with Instigator |
+| Rose | **Olivia Tremaine** | THE PROTÉGÉ | Solver-preference confirmed; emotion-driven investigator, grief-fueled |
+| Katrina | **Rachel Donovan** | THE REPORTER | Dislikes lying — character built on holding back rather than inventing |
+| Nikoo (she/her) | **Margot Ridley** | THE THIEF | Greedy/thief archetype; cover = freelance auction-house specialist invited by a board member |
+| Anton | **Albie Finch** | THE WITNESS | Memory gap, false self-suspicion; locksmith / fine-art-handling backstory baked into design |
+| Ethan | **Owen Hargrove** | THE LATECOMER | Comfort with moral ambiguity that doesn't resolve cleanly; identity = friend of the previous whistleblower |
+| Shivani | **Beatrice Ellis** | THE ANCHOR | New player; logical focus, neutral-investigative; modest patron of the museum |
 
 **Total: 16 players, 16 roles.** All slots filled.
 

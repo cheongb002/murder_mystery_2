@@ -4,6 +4,7 @@
 
 **Threads:** Institutional (primary) / Killer's story (secondary, via prior murder)
 **Casting:** Eddie
+**Character name:** Adrian Pemberton
 
 ---
 

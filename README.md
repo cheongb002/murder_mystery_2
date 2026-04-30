@@ -189,8 +189,8 @@ Two simultaneous secret ballots:
 
 - [ ] Review pass over the 10 character decks drafted in this session (Partner, Fraudster, Researcher, Reporter, Protector, Protégé, Thief, Witness, Latecomer, Anchor) plus consistency check across all 16
 - [ ] All character names (victim, 16 solvers, ancestors — William is locked as Ashford first name; surname + everyone else placeholder)
-- [ ] **Placeholder-replacement pass for clue cards:** once character names are locked, all clue card text and packet content needs updating to use names instead of role titles (e.g., `THE PROTECTOR` → actual name)
-- [ ] Museum and foundation name
+- [ ] **Placeholder-replacement pass for clue cards:** character names are now locked (see [`docs/story_bible.md`](docs/story_bible.md) CHARACTER NAMES section). Clue card text and packet content still uses `THE PROTECTOR` style throughout the GM-side files; this needs to be replaced with actual names when generating player-facing packets.
+- [x] ~~Museum and foundation name~~ — locked: The Crestline Museum / The Crestline Foundation
 - [ ] Physical form of memorial artifact
 - [x] ~~Locket inscription year (Heir Card 3)~~ — locked: 1887 (William's actual death 1908; falsified death 1882)
 - [x] ~~Cipher design — business name encoded, owner identity discovered through play~~ — locked: Aldridge & Co., owner = THE STEWARD

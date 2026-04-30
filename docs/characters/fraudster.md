@@ -4,6 +4,7 @@
 
 **Threads:** Institutional (primary) / Killer's story (secondary)
 **Casting:** Michael C.
+**Character name:** Marcus Calder
 
 **Cast pairing:** Michael C. (Fraudster) and Chloe (Protector) are not IRL partners. The Protector-killed-for-Fraudster reveal is purely fictional. Standard safety tools apply. See [casting.md](../casting.md).
 

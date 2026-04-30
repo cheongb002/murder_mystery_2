@@ -4,6 +4,7 @@
 
 **Threads:** Board conspiracy / Timeline / Family (bridge via pocketed document)
 **Casting:** Anton
+**Character name:** Albie Finch
 
 ---
 
@@ -93,8 +94,8 @@ The document is a handwritten lineage chart in Edward Whitfield's hand — terse
 **The chart shows the Ashford line:**
 - Top entry: *"W.A. — d. 1908, Westhaven."*
 - Below: a sparse tree of descendants. Names, dates, locations. One-letter status codes in the margins ("a" / "d" / "?").
-- **THE CLAIMANT's full name** appears in the chart, with a margin annotation in the victim's hand: *"active — anniversary outreach planned."*
-- **The previous whistleblower's name** appears separately, with the annotation: *"silenced, complete."*
+- **Daniel Ashford** (THE CLAIMANT) appears in the chart, with a margin annotation in the victim's hand: *"active — anniversary outreach planned."*
+- **James Pendle** (the previous whistleblower) appears separately, with the annotation: *"silenced, complete."*
 - Bottom of the page: *"EW review"* — Edward Whitfield's internal shorthand for "my files."
 
 The chart reads as genealogical research at a glance. To anyone who knows the Ashford story (THE CLAIMANT, THE RESEARCHER, THE REPORTER, THE LATECOMER), it's a chilling document: the victim has been actively tracking the Ashford lineage, treating leverage management as an ongoing project. The Claimant's "active — anniversary outreach planned" annotation is the victim's preparation for the poisoned promise; the whistleblower's "silenced, complete" annotation is the previous murder logged as a finished task.

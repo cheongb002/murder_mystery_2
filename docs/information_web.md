@@ -394,7 +394,7 @@ Half-finished draft, clinical and oblique in tone.
 - **Minor link:** Reference to the Protégé by name or identifiable descriptor — the victim knew they had partial knowledge of the Fraudster situation. Ambiguous enough to read as threat, confidence, or affection.
 
 *The Witness's document:*
-Loose, slightly out of place. Filed among financial papers but genealogical in content — a handwritten Ashford lineage chart in the victim's hand, naming William Ashford (d. 1908, Westhaven), tracing descendants including THE CLAIMANT (annotated "active — anniversary outreach planned"), and the previous whistleblower (annotated "silenced, complete"). At a glance it reads as a financial-adjacent list of names and dates, which is why the Witness pocketed it. See [`witness.md`](characters/witness.md) Card 2 for full content.
+Loose, slightly out of place. Filed among financial papers but genealogical in content — a handwritten Ashford lineage chart in Edward Whitfield's hand, naming William Ashford (d. 1908, Westhaven), tracing descendants including Daniel Ashford (THE CLAIMANT, annotated "active — anniversary outreach planned"), and James Pendle (the previous whistleblower, annotated "silenced, complete"). At a glance it reads as a financial-adjacent list of names and dates, which is why the Witness pocketed it. See [`witness.md`](characters/witness.md) Card 2 for full content.
 
 *The forced lock:*
 Scratch marks and bent latch visible. The Witness's specific capability explains why they were recruited.

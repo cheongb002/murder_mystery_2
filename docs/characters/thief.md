@@ -3,7 +3,8 @@
 *The red herring. Guilty of something, just not murder.*
 
 **Threads:** Board (unwitting decoy)
-**Casting:** Nikoo
+**Casting:** Nikoo (she/her)
+**Character name:** Margot Ridley
 
 ---
 
