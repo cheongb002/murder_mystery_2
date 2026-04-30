@@ -62,9 +62,9 @@ The Thief stole the original (which carries the inscription) and replaced it wit
 
 ## Free Hook (Phase 1 public knowledge)
 
-> **THE THIEF** is at the ball as [cover TBD — peripheral guest, donor's plus-one, or professional contractor]. They are observably out of place at a formal black-tie event of this caliber — slightly too watchful, slightly less easy than the people around them. They wear gloves longer into the evening than is fashionable.
+> **THE THIEF** is at the ball as a freelance auction-house specialist / fine-art appraiser, invited by a board member as a professional contact — ostensibly here to consult on potential future deaccession opportunities for the museum's collection. They are observably out of place at a formal black-tie event — slightly too watchful, slightly less easy than the people around them. They wear gloves longer into the evening than is fashionable.
 
-Opens conversation as the awkward outsider — *"How do you know the host?"*, *"Have you been to one of these before?"* — without exposing the theft, the commission, or their inside connection. They are guilty of something but Phase 1 reveals nothing about what.
+Opens conversation as the working professional at a social event — *"What brings you here tonight?"*, *"What's your line of work?"* — without exposing the theft, the commission, or their inside connection. The cover justifies their familiarity with the artifacts and their fine-art-handling expertise (which is also what enables their other line of work). They are guilty of something but Phase 1 reveals nothing about what.
 
 ## Deck (locked)
 
@@ -132,4 +132,4 @@ This card also fires THE THIEF's first threshold pressure — they realize they'
 
 - The Thief's threshold is structurally critical for Thread Two: the inscription cannot be examined until they reveal where the original is. UV evidence surfacing is the trigger — three independent paths to UV evidence are designed (see `information_web.md`).
 - Their previous-payment connection to embezzled funds is the unwitting-implication layer that surfaces in the board thread resolution.
-- **TODO — design a moderate cover:** The Thief's primary plot point (the theft) is a secret from the start, so they need a plausible public reason to be at the ball. Not elaborate — just enough cover to walk in without raising questions. Possibilities to develop: a peripheral guest invited via a connection (donor, plus-one, professional contact), a vendor or contractor with legitimate access, etc. Keep it light enough that the cover doesn't become its own load-bearing thread.
+- **Cover (locked):** freelance auction-house specialist / fine-art appraiser, invited by a board member as a professional contact. Justifies their familiarity with the artifacts and their fine-art-handling expertise. Light enough that the cover does not become its own load-bearing thread.

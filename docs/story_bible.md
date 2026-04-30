@@ -47,7 +47,7 @@ Formal wear, black tie. Easy for players, thematically resonant — everyone dre
 ## THE VICTIM
 
 **Working name:** THE PHILANTHROPIST
-**Character name:** TBD
+**Character name:** Edward Whitfield
 
 A celebrated patron of the arts and cultural institutions. His public image: generous, visionary, beloved. His private reality: he used gifts and donations as instruments of control and manipulation. He identified vulnerabilities, confirmed them, then applied pressure. He had been running this operation for decades.
 
@@ -83,11 +83,11 @@ The funding dependency is background texture throughout: the museum's financial 
 
 **The historical backstory:**
 
-Two men — friends and collaborators — worked together under the patronage of a wealthy collector, referred to here as the Crestline Grandfather. The first man, the Ashford Ancestor, was the builder: the scholar, collector, and visionary whose talent and labor created what became significant. The second man, the Crestline Ancestor, was the facilitator: the family connection to the patron, the social capital that gave the work its platform.
+Two men — friends and collaborators — worked together under the patronage of a wealthy collector, referred to here as the Crestline Grandfather. The first man, William (Ashford Ancestor), was the builder: the scholar, collector, and visionary whose talent and labor created what became significant. The second man, the Crestline Ancestor, was the facilitator: the family connection to the patron, the social capital that gave the work its platform.
 
-The Crestline Grandfather, recognizing the Ashford Ancestor's genius, bequeathed his entire legacy to him — passing over his own grandson entirely. He chose the man who built something over the man who shared his blood.
+The Crestline Grandfather, recognizing William's genius, bequeathed his entire legacy to him — passing over his own grandson entirely. He chose the man who built something over the man who shared his blood. The bequest was finalized in the early 1880s.
 
-The Crestline Ancestor, motivated by entitlement and jealousy, faked the Ashford Ancestor's death before the bequest could be claimed. A death certificate was forged. Legal filings were falsified. With the rightful heir apparently dead, the estate passed to the Crestline family by default. The institution, the collection, the name — everything passed to the family that was never supposed to have it.
+The Crestline Ancestor, motivated by entitlement and jealousy, faked William's death in **1882**, before the bequest could be claimed. A death certificate was forged. Legal filings were falsified. With the rightful heir apparently dead, the estate passed to the Crestline family by default. The institution, the collection, the name — everything passed to the family that was never supposed to have it.
 
 The Ashford Ancestor survived. He rebuilt his life elsewhere under a different name — the Ashford name. He couldn't or wouldn't fight someone who had already demonstrated willingness to go to those lengths. Before he died, he commissioned a memorial object to record his survival and his claim. Not to mourn a person. To leave a record.
 
@@ -205,12 +205,12 @@ Each of the four unknowing characters has a different emotional register when th
 The Instigator and the Second Board Member are looking for the distribution trail — they need to find where the money went before an official investigation does. They cannot ask directly. Their cover is the murder investigation. Every conversation is actually a financial search running underneath a murder investigation. Characters who are unknowingly implicated are the ones the board members most need to find and manage tonight — though those characters don't know that yet.
 
 **The conduit business:**
-The funds did not flow directly from museum accounts to the four unwitting recipients — they were laundered through a vendor entity ("Helix Materials" — placeholder name pending naming pass). Helix Materials looks on its face like a routine museum supplier; in practice it was the vehicle the victim used to obscure the trail. Money entered the museum's general fund, was disbursed to Helix as legitimate-looking vendor payments, and Helix in turn made the disbursements to the four unwitting recipients (the Anchor's physical asset, the Thief's previous payment, the Claimant's promised generosity, the Researcher's grant funding).
+The funds did not flow directly from museum accounts to the four unwitting recipients — they were laundered through a vendor entity ("Aldridge & Co." — placeholder name pending naming pass). Aldridge & Co. looks on its face like a routine museum supplier; in practice it was the vehicle the victim used to obscure the trail. Money entered the museum's general fund, was disbursed to Aldridge as legitimate-looking vendor payments, and Aldridge in turn made the disbursements to the four unwitting recipients (the Anchor's physical asset, the Thief's previous payment, the Claimant's promised generosity, the Researcher's grant funding).
 
 **The conduit's registered owner — THE STEWARD:**
-Helix Materials is legally registered to THE STEWARD. She signed the formation paperwork as part of routine board administrative duties without reading it carefully — it looked like a vendor approval, which it nominally was. By the time it was clear what Helix was being used for, she was already legally implicated as the registered owner. Her willful ignorance has a paper trail; the paper trail is in her name. This is the specific piece of the embezzlement she has been most afraid will surface tonight. (Her culpability is greater than her current knowing-participant role suggests — but consistent with her arc of "you knew more than you admitted, and the legal record is harder than you let yourself remember.")
+Aldridge & Co. is legally registered to THE STEWARD. She signed the formation paperwork as part of routine board administrative duties without reading it carefully — it looked like a vendor approval, which it nominally was. By the time it was clear what Aldridge was being used for, she was already legally implicated as the registered owner. Her willful ignorance has a paper trail; the paper trail is in her name. This is the specific piece of the embezzlement she has been most afraid will surface tonight. (Her culpability is greater than her current knowing-participant role suggests — but consistent with her arc of "you knew more than you admitted, and the legal record is harder than you let yourself remember.")
 
-When the cipher resolves and Helix Materials surfaces with THE STEWARD as the registered owner, this is the most charged single revelation in the embezzlement thread.
+When the cipher resolves and Aldridge & Co. surfaces with THE STEWARD as the registered owner, this is the most charged single revelation in the embezzlement thread.
 
 ---
 
@@ -227,9 +227,9 @@ Cross-referenced with the falsified death record in the museum's archive, the do
 *In memory of what was taken, not lost.*
 *W. — chosen, rightful, erased.*
 *That the truth may outlast the teller.*
-*[Location — placeholder], [Year — placeholder]*
+*[Location — placeholder], 1887*
 
-"Chosen" records the patron's intent. "Rightful" records his claim. "Erased" records what was done to him. Reads as standard Victorian memorial language until players understand the context. Neither the inscription nor the death record is conclusive alone — both are required.
+"Chosen" records the patron's intent. "Rightful" records his claim. "Erased" records what was done to him. Reads as standard Victorian memorial language until players understand the context. The 1887 date is critical: the falsified Crestline death record places William's death at 1882. The memorial inscription dated 1887 directly contradicts the death record — proof that William was alive five years after his "official" death. Neither the inscription nor the death record is conclusive alone; cross-referenced, they prove the falsification.
 
 **Note on the Thief:** The Thief stole the centrepiece artifact and replaced it with a replica. They were tipped off by the Instigator — a character who knew what the provenance documentation contained and wanted it removed before the anniversary drew fresh scrutiny to the collection. The Thief was acting as an instrument, not an agent — they may not fully understand what they were stealing or why.
 

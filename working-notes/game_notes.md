@@ -265,7 +265,7 @@ The cipher is the only paper-and-pencil-style puzzle in the design. See [`docs/i
 
 **Independent corroboration:** [`docs/locations.md`](../docs/locations.md) Location 5 Card 7 (vendor registration records) provides the same reveal directly through Reception records investigation.
 
-**Resolution:** Helix Materials (placeholder name) is the embezzlement laundering conduit. THE STEWARD is the registered owner. The four unwitting recipients (Anchor, Thief, Claimant, Researcher) all received funds *through* Helix.
+**Resolution:** Aldridge & Co. (placeholder name) is the embezzlement laundering conduit. THE STEWARD is the registered owner. The four unwitting recipients (Anchor, Thief, Claimant, Researcher) all received funds *through* Aldridge.
 
 ---
 

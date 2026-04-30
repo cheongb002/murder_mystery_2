@@ -76,11 +76,11 @@ Opens conversation as the person who had a notable last interaction with the vic
 - THE ANCHOR produces a slim folder or envelope the victim handed them at approximately 7:45pm
 - The victim's instruction was specific: *"Keep this safe. Don't open it. If anyone asks, you don't have it."* The Anchor has been failing to follow that instruction successfully — they are not by nature a withholder
 - The file contains a transaction log spanning several years. Each entry shows date, amount, source (museum general fund, various other museum accounts), and destination
-- The destinations are several but unevenly weighted: **"Helix Materials"** appears in approximately 60% of the suspicious entries — a clear pattern of round-tripping. Other destinations ("MWS Trust," "K.E. Foundation," etc.) appear less frequently and may be decoys or ancillary
-- The file does NOT identify Helix Materials' owner or purpose — it is one fragment of three. Combining with THE REPORTER's whistleblower-list fragment (which pairs Helix Materials with its registered owner) makes the cipher legible
+- The destinations are several but unevenly weighted: **"Aldridge & Co."** appears in approximately 60% of the suspicious entries — a clear pattern of round-tripping. Other destinations ("MWS Trust," "K.E. Foundation," etc.) appear less frequently and may be decoys or ancillary
+- The file does NOT identify Aldridge & Co.' owner or purpose — it is one fragment of three. Combining with THE REPORTER's whistleblower-list fragment (which pairs Aldridge & Co. with its registered owner) makes the cipher legible
 - THE ANCHOR did not understand why the victim chose them, nor what the file is part of
 
-**Three-clue positioning:** Path 1 of three for "the cipher resolves and Helix Materials surfaces as the embezzlement conduit" (Thread Four Sub-conclusion D — distributed funds, cipher assembly). Other fragments: THE REPORTER's whistleblower list (paired-with-owner) and THE RESEARCHER's footnote (corroboration). Independent corroboration: [`Location 5`](../locations.md#location-5--the-entrance-and-reception-area) Card 7 (vendor registration records). Two of the four paths suffice for resolution.
+**Three-clue positioning:** Path 1 of three for "the cipher resolves and Aldridge & Co. surfaces as the embezzlement conduit" (Thread Four Sub-conclusion D — distributed funds, cipher assembly). Other fragments: THE REPORTER's whistleblower list (paired-with-owner) and THE RESEARCHER's footnote (corroboration). Independent corroboration: [`Location 5`](../locations.md#location-5--the-entrance-and-reception-area) Card 7 (vendor registration records). Two of the four paths suffice for resolution.
 
 ### Card 2 — The physical asset received from the victim (paper trail)
 **Type:** Observable (paper-trail investigation, requires board access OR persuasion)

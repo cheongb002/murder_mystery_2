@@ -96,7 +96,7 @@ Opens conversation about her work without exposing her agenda. *"What story brin
 - *The whistleblower was investigating the Crestline family for an old inheritance dispute — connected to the Ashford line*
 - *They had found enough to be concerned the family had been suppressing the truth via 'unusual means'*
 - *They sent you the materials shortly before they disappeared*
-- *The materials include a "names of interest" list the whistleblower compiled as part of their investigation — businesses paired with their registered owners. One entry: a vendor entity called **Helix Materials**, registered to **THE STEWARD**. You have not understood its significance until tonight*
+- *The materials include a "names of interest" list the whistleblower compiled as part of their investigation — businesses paired with their registered owners. One entry: a vendor entity called **Aldridge & Co.**, registered to **THE STEWARD**. You have not understood its significance until tonight*
 - *The most explosive piece — physical evidence placing THE PROTECTOR at the previous murder scene — needs corroboration from someone in the room before you'll release it (your professional standards)*
 - *You can describe the broad shape of the case without surfacing the Protector evidence yet (that's Card 3 territory)*
 

@@ -118,12 +118,12 @@ Opens conversation as the slightly off guest — *"Did you come alone? Are you h
 
 *Once your threshold has fired and you're pressed on intent — you must reveal:*
 - *You came tonight intending to kill the victim. You believed the legal and investigative paths were too slow or too compromised to deliver justice*
-- *Your motive is Ashford-aligned. You are a sympathizer or distant connection of the Ashford line — close enough to the family story to have formed a hard position, not close enough to be one of the people THE CLAIMANT knows by name*
+- *You were a friend / colleague of the previous whistleblower — the one who disappeared after getting close to the family secret. They confided in you about what they were finding. You took up their cause when they vanished. Your motive is both ideological (the Ashford story is real and unresolved) and personal (the victim is connected to your friend's disappearance, in a way you have never been able to prove)*
 - *You arrived to act and found him already dying. Someone else got there first. You are innocent of the act and guilty of the intention*
-- *You are willing to share the family-thread context you carry — your knowledge corroborates THE CLAIMANT's story from a different angle (Ashford community knowledge, not direct family knowledge)*
+- *You are willing to share what your friend the whistleblower told you — corroborates THE CLAIMANT's story and complements THE REPORTER's whistleblower materials (you and the Reporter were both confided in; you each got different pieces)*
 - *You did NOT see THE PROTECTOR or anyone else at the scene. You did not know there was a poisoning. You assumed natural causes*
 
-*Frame as the morally stranded confession of someone who came for blood and left with empty hands. Not relief — not regret either. The harder thing: you intended it, you didn't do it, and you have to live with the question of who you are when both of those are true."*
+*Frame as the morally stranded confession of someone who came for blood and left with empty hands. Not relief — not regret either. The harder thing: you intended it, you didn't do it, and you have to live with the question of who you are when both of those are true. Underneath: grief for your friend the whistleblower, never spoken aloud."*
 
 **Three-clue positioning:** corroborates Thread Two (family secret) from the Ashford-sympathizer angle. Surfaces the moral question at the game's center. Per `information_web.md` Part Four, this content is redistributable to clue cards if THE LATECOMER is absent (optional character).
 

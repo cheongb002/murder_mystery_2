@@ -86,7 +86,7 @@ If allowed to examine THE CLAIMANT's photograph closely, the investigator sees:
 *"If asked about your conversation with the victim at the ball — you must reveal:*
 - *He sought you out around 7:15pm*
 - *He delivered a warning about pursuing the family secret — oblique, but unmistakable in retrospect*
-- *Specific phrasing (TBD — a line that reads as solicitous concern but lands as threat once context is known): something like "people who've looked into this before haven't found it comfortable" or equivalent*
+- *His exact phrasing: "It's been good to see you. Please — be careful what you ask of whom tonight. Some of us have already learned that some questions cost more to answer than to leave alone."*
 - *He didn't name the threat, didn't explain. He looked at you the way someone does when they're already counting moves ahead*
 - *Tonight, he is dead. You don't know if his warning was meant to deter you, prepare you, or position you for something else*
 

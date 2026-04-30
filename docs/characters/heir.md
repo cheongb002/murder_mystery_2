@@ -86,7 +86,7 @@ The Heir has been observed carrying or wearing a small locket. It clearly belong
 - *Your grandmother spoke 'William' on her deathbed*
 - *The name didn't match any family record*
 - *The locket was hers — given to her, before you were born, by someone outside the family*
-- *It bears the inscription 'William, [year — TBD]'*
+- *It bears the inscription 'William, 1887'*
 - *You've been carrying it privately for years without knowing what to do with it*
 
 *Frame however feels right — reluctant admission, quiet aside, an emotional moment. But the content surfaces."*
