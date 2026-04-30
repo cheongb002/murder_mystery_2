@@ -17,10 +17,13 @@
 - The family secret and the victim's leverage over the Crestline family — she was paid to silence the whistleblower, which means she knows more about the Ashford/Crestline situation than almost anyone
 - The Crestline family's role in commissioning that previous murder
 - Her own buried past
+- During the years she worked for the senior Crestline relative who commissioned the previous murder, she attended Crestline family gatherings as part of that orbit. The Heir was younger then and was present at some of those events. The Heir may carry a fragment of recognition tonight that they cannot place.
 
 ## What they're hiding
 
 All of the above. Presented as wealthy, refined, and legitimate — the respectable surface that money purchased. The past before the money is buried so completely that even the Fraudster doesn't know.
+
+Specifically tonight: she is watching the Heir for any sign of placement. If the Heir surfaces vague recognition, her Crestline orbit becomes explicit and her connection to the family that commissioned the previous murder is one step closer to legible. She must manage this without acknowledging the recognition.
 
 ## Behavioral orientation
 
@@ -42,7 +45,7 @@ Everything she built — the money, the respectability, the clean history — is
 
 - **The Fraudster:** Her partner. Subject of her protection. Doesn't know about her buried past. The Fraudster's growing suspicion is one of the game's slow-burn tensions.
 - **The Chemist:** A loose end she didn't account for. The Chemist supplied the previous poison and recognizes the method — when implicated, the Chemist's self-preservation surfaces the connection.
-- **The Heir:** The Heir's parent (a senior Crestline) commissioned the previous murder she committed. She knows things about the Heir's family that the Heir doesn't.
+- **The Heir:** The Heir's parent (or aunt/uncle — a senior Crestline) commissioned the previous murder she committed. She knows things about the Heir's family that the Heir doesn't. The Heir was present at past Crestline family gatherings where she also attended; the Heir may surface a fragment of recognition tonight (see [`heir.md`](heir.md) Card 4). Her play tonight involves quietly monitoring the Heir for placement and deflecting if recognition surfaces.
 
 ## In the information web
 
@@ -68,4 +71,5 @@ Deepest card threshold-gated by UV evidence + assembled circumstantial case.
 ## Notes
 
 - The Protector's deck is one of the design's hardest. Cards must be evidential and surface-suspicion-worthy without giving the game away.
-- Pre-game conversation with Rose is required before packets are sent. Confirm she has thought about how Simone's mid-game discovery moment lands for both of them at the table.
+- Pre-game conversation with Rose is required before packets are sent. Confirm she has thought about how Simone's mid-game discovery moment lands for both of them at the table. (Subject to reshuffle — Rose has asked not to be the murderer; see [`casting.md`](../casting.md).)
+- Deck design will need to factor in the Heir-recognition risk: a card or behavioral note about the Protector's reaction if the Heir surfaces recognition (deflection, controlled non-answer, or moment of break).

@@ -61,23 +61,60 @@ Two-stage.
 - The Crestline family's position as the game's second threshold revelation
 - The Partner's disclosure (by being in enough danger that the Partner's calculation changes)
 
-## Deck (in progress)
+## Deck (locked)
 
 ### Card 1 — Founding photograph observation
-**Type:** Observable (surface card)
-Observed spending time at the founding photograph in the east corridor, troubled by something in it.
+**Type:** Observable (surface)
 
-**Roleplay hook:** Card 1 opens conversation naturally — "what's up with that photograph that's been troubling you?" — allowing the Heir to deliver exposition organically. Does NOT expose their agenda.
+The Heir has been observed spending unusual time at the founding photograph in the east corridor, troubled by something in it.
 
-### Card 2 — TBD
-Must be evidential not psychological. Should not yet expose the fragment investigation directly.
+**Roleplay hook:** opens conversation naturally — *"what's up with that photograph that's been troubling you?"* — allowing the Heir to deliver exposition organically. Does NOT expose their agenda.
 
-### Card 3 — TBD
+### Card 2 — The grandmother's locket
+**Type:** Observable (surface-mid)
 
-### Card 4 — TBD
-Threshold-gated; surfaces the fragment.
+The Heir has been observed carrying or wearing a small locket. It clearly belonged to someone older — doesn't quite match the formal attire — and they touch it absently, glance at it more than is casual. It was their grandmother's.
+
+### Card 3 — The grandmother's deathbed name and the inscription
+**Type:** Elicited (mid-deep)
+
+**Investigator prompt:** *"Ask THE HEIR about their grandmother, the locket they carry, or names that have been bothering them. They must answer truthfully."*
+
+**Heir-side trigger (in packet):**
+*"If asked about your grandmother, the locket, or names you've been turning over privately — you must reveal:*
+- *Your grandmother spoke 'William' on her deathbed*
+- *The name didn't match any family record*
+- *The locket was hers — given to her, before you were born, by someone outside the family*
+- *It bears the inscription 'William, [year — TBD]'*
+- *You've been carrying it privately for years without knowing what to do with it*
+
+*Frame however feels right — reluctant admission, quiet aside, an emotional moment. But the content surfaces."*
+
+**Three-clue positioning:** Path 1 of multiple for "the family had an erased member named William." Other paths: Claimant's family knowledge, Reporter's whistleblower materials, Researcher's provenance, founding photograph's secondary uncaptioned figure.
+
+The Heir presents the fragment without interpreting it. Other characters connect "William" to the Ashford ancestor through the photograph moment with the Claimant, the Reporter's materials, or the Researcher's provenance. The Heir does not exposit the Ashford connection — they offer evidence the room then assembles.
+
+### Card 4 — Vague recognition of THE PROTECTOR
+**Type:** Elicited (deep, selfless — advances another character's story)
+
+**Investigator prompt:** *"Ask THE HEIR if they recognize anyone in the room from prior Crestline family gatherings or social circles. They must answer truthfully."*
+
+**Heir-side trigger (in packet):**
+*"If asked whether you recognize anyone here from Crestline circles or past family events — you must reveal:*
+- *You have a sense of having seen THE PROTECTOR before*
+- *At a Crestline family gathering some years ago*
+- *She was in the orbit of a senior Crestline relative — a parent, aunt, or uncle of yours from the older generation*
+- *You can't remember specifics — just a fragment of recognition you can't quite place tonight*
+
+*Frame as a half-formed memory — 'I know you from somewhere' rather than a confident identification."*
+
+**Three-clue positioning:** corroborating path for "THE PROTECTOR has prior Crestline connections." Other paths: Reporter's whistleblower evidence (places her at the previous murder), Chemist's recognition (the woman who came for the poisoning), Partner's knowledge of family operational history.
+
+This is the selfless card — surfaces a fragment that helps expose THE PROTECTOR and connect Thread Three to the Crestline family. The Heir doesn't know what they're contributing; they're just noting a fragment of recognition. Other characters connect it to the previous murder.
 
 ## Notes
 
-- The specific fragment (locked room / name / date — which one?) is not yet decided.
-- Cards 2-4 are the active deck audit work.
+- The specific fragment is locked: a name spoken by the Heir's dying grandmother. The name is "William" (Ashford ancestor's first name).
+- Locket inscription year is TBD — placeholder until the Ashford-ancestor timeline is locked.
+- All `THE PROTECTOR`-style placeholder titles in this deck will need replacing with character names once those are locked (tracked in README).
+- Card 4's recognition is bidirectional knowledge — see [`protector.md`](protector.md) for the corresponding entry on her side.

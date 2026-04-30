@@ -263,7 +263,10 @@ The cipher reveals embezzlement distribution endpoints. The business name is in 
 
 **THIN SPOT 5: The Protector's previous murder connection to the Chemist**
 The Chemist knows a woman was involved in the previous poisoning but may not have a name. The connection between the Chemist's knowledge and the Protector's identity needs at least one bridging piece.
-**Remediation:** The Reporter's whistleblower materials include evidence (photographic or documentary) placing the Protector at the previous murder scene — captured by the whistleblower before they disappeared. Not a name — a visual or contextual identifier. When investigators share this with the Chemist, the Chemist recognizes the Protector as the woman they worked with on the previous poisoning.
+**Remediation:** Two corroborating bridges now exist.
+- The Reporter's whistleblower materials include evidence (photographic or documentary) placing the Protector at the previous murder scene — captured by the whistleblower before they disappeared. Not a name — a visual or contextual identifier. When investigators share this with the Chemist, the Chemist recognizes the Protector as the woman they worked with on the previous poisoning.
+- The Heir's Card 4 (elicited) surfaces a vague recognition of the Protector from prior Crestline family gatherings — independently confirming the Protector worked in the Crestline family's orbit. The Heir doesn't know about the previous murder; just contributes the recognition fragment.
+- Together: Reporter places her at the murder scene; Heir places her in the Crestline social circle; Chemist recognizes her as the woman from the poisoning. Three independent, mutually reinforcing fragments.
 
 ---
 

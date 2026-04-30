@@ -157,7 +157,7 @@ Two simultaneous secret ballots:
 - [Claimant](docs/characters/claimant.md): 4 cards locked at title/principle level (full evidential text TBD)
 
 **In progress:**
-- [Heir](docs/characters/heir.md): Card 1 locked (founding photograph observation, observable surface card). Cards 2-4 TBD.
+- [Heir](docs/characters/heir.md): all 4 cards locked (photograph, locket, grandmother + inscription, vague recognition of THE PROTECTOR). Year on locket inscription pending Ashford-ancestor timeline.
 
 **Remaining for deck audit:**
 Partner, Protector, Fraudster, Chemist, Researcher, Steward, Instigator, Second Board Member, Protégé, Reporter, Thief, Witness, Latecomer, Anchor.
@@ -166,11 +166,12 @@ Partner, Protector, Fraudster, Chemist, Researcher, Steward, Instigator, Second 
 
 ## WHAT STILL NEEDS TO BE DESIGNED
 
-- [ ] Deck audit — Cards 2-4 for all characters (full evidential text for Claimant Cards 1-4 too)
-- [ ] All character names (victim, 16 solvers, ancestors — Edmund/William are placeholders)
+- [ ] Deck audit — full deck for remaining characters (Claimant has 4 cards locked at title level; Heir has 4 fully locked; everyone else needs work)
+- [ ] All character names (victim, 16 solvers, ancestors — William is locked as Ashford first name; surname + everyone else placeholder)
+- [ ] **Placeholder-replacement pass for clue cards:** once character names are locked, all clue card text and packet content needs updating to use names instead of role titles (e.g., `THE PROTECTOR` → actual name)
 - [ ] Museum and foundation name
 - [ ] Physical form of memorial artifact
-- [ ] The specific fragment the Heir carries (locked room / name / date — not yet decided)
+- [ ] Locket inscription year (Heir Card 3) — pending Ashford-ancestor timeline lock
 - [ ] Cipher design — business name encoded, owner identity discovered through play
 - [ ] Precise action point counts per player
 - [ ] Thief's cover story — moderate, plausible reason to be at the ball (their primary plot point is secret from the start)

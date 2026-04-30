@@ -10,13 +10,13 @@
 |---|---|---|
 | Michael C. | THE CLAIMANT | Outgoing, gregarious — active investigator, agenda-driven |
 | Atharva | THE HEIR | Serious, experienced — defensive, proud, quietly afraid |
-| Rose | THE PROTECTOR | ⚠️ Talk privately after casting sent — see below |
-| Simone | THE FRAUDSTER | Rose's real-life partner |
+| Rose | THE PROTECTOR ⚠️ subject to reshuffle | Has asked specifically not to be the murderer; prefers a solver role. Hold position until reshuffle. |
+| Simone | THE FRAUDSTER | Rose's real-life partner — coupled to Protector slot, will move with Rose if reshuffled |
 | Nikoo | THE THIEF | Greedy/thief archetype — red herring |
 | Katrina | THE REPORTER | Dislikes lying — character built on holding back rather than inventing |
 | Anton | THE WITNESS | Memory gap, false self-suspicion — comic/dramatic red herring |
 | Shivani | THE ANCHOR | New player, dating Anton — logical focus, neutral-investigative |
-| Richard | THE PROTÉGÉ | Outgoing, charming, genuinely investigates out of grief |
+| ~~Richard~~ unavailable | THE PROTÉGÉ — open | Richard dropped out; slot vacant |
 | Michelle | THE STEWARD | Immersive player, made a deal, willful ignorance |
 | Ethan | THE LATECOMER | Intended to kill, found victim already dead — morally stranded |
 | Eddie | THE CHEMIST | Flexible — kept away from romantic/central roles |
@@ -25,7 +25,15 @@
 | TBD | THE INSTIGATOR | Open slot |
 | TBD | THE SECOND BOARD MEMBER | Open slot |
 
-**Target player count: 14 confirmed solvers + 2 optional (Anchor, Latecomer).** Find stand-ins if assumed players drop out.
+**Current player pool: 15 confirmed humans (Richard unavailable).** Solver slot count is 16 (14 core + 2 optional). With 15 people available, the structure needs to drop to either (a) 14 core + 1 optional, or (b) 14 core + 2 optional with no performers, or (c) keep both optional and find a 16th. Reshuffle decision deferred.
+
+### Pending reshuffle
+
+- **Richard's departure** opens the Protégé slot. Need a replacement or reassignment.
+- **Rose's request** to not play the murderer means the Protector role needs a new player. Simone (Fraudster) is structurally coupled to whoever plays Protector via the IRL relationship — if Rose moves, the Protector goes to a different player and the Rose/Simone IRL safety concern dissolves (for the better) but the design's emotional hook between Protector and Fraudster will need re-evaluation against the new pairing.
+- **Open slots remain:** Partner, Researcher, Instigator, Second Board Member.
+
+GM intends to revisit casting after story writing is further along.
 
 ---
 

@@ -34,14 +34,26 @@ Each character has a dedicated clue deck, ordered surface → deep. (See per-cha
 - Investigating a character draws the first card not yet publicly revealed or previously drawn by that player
 - Multiple players can hold the same card simultaneously
 - Cards are either **publicly revealed** (irrefutable, advances the deck for all players) OR **verbally repeated** (subject to lying or doubt)
-- The investigated character does NOT know what was drawn
+- For Observable cards, the investigated character may not know what was drawn. For Elicited cards, both sides know an elicited exchange is in progress (see card types below).
 - If the deck is exhausted, the investigating player is notified and no action point is spent
 
-**Card design rules** (see [`.claude/skills/clue-card-design/SKILL.md`](../.claude/skills/clue-card-design/SKILL.md) for full guidance):
+### Card types — locked
+
+- **Observable** — surfaces immediately upon investigation. The GM hands the investigator a card describing what they observe (object, behavior, document, environment detail). The investigated player may not be informed.
+
+- **Elicited** — surfaces through structured conversation. Both sides receive prompts:
+  - **Investigator** receives a prompt card naming the topic and confirming the investigatee must answer truthfully — e.g., *"Ask the Heir about their grandmother. They must answer truthfully and surface specific information."* The bullet content is *not* included on the investigator's prompt; the substance comes through actually having the conversation.
+  - **Investigatee** holds a parallel reveal-on-trigger entry in their packet listing the specific bullets they must surface when the topic comes up, with explicit framing latitude — e.g., *"If asked about your grandmother, you must reveal: [bullets]. Frame however you like — reluctant admission, emotional moment, sideways reference — but the information comes out."*
+
+  Both players know an elicited beat is firing. The investigatee chooses *how*, never *whether*. Investigators never spend an AP and learn nothing.
+
+### Card design rules
+
+(See [`.claude/skills/clue-card-design/SKILL.md`](../.claude/skills/clue-card-design/SKILL.md) for full guidance.)
 - Cards must be evidential (concrete observable things), not psychological (feelings, vague memories)
-- Card types: **Observable** (surfaces by examining person/possessions/behavior) or **Elicited** (surfaces through right questions in conversation)
 - Card 1 must not expose the character's agenda — it should open roleplay naturally
 - Deep cards are gated by the character's threshold
+- Performer-leaning characters (fragment-keepers like the Heir) should mix self-centered fragments with at least one card that moves another character's story forward
 
 ---
 
