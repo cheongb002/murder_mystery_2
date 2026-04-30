@@ -5,6 +5,7 @@
 **Threads:** Cipher / Board (unwitting recipient — physical asset)
 **Casting:** Shivani
 **Status:** Optional character (game works without them; cipher component moves to clue deck if absent)
+**Background:** modest patron of the museum (small donor / friends-of-the-museum committee member). Plausible recipient of institutional thank-you gestures. Their puzzle-solving instinct is recreational, not professional.
 
 ---
 
@@ -12,7 +13,7 @@
 
 - A piece of the puzzle that is legible on its own but uninterpretable without context — possibly given directly by the victim in the days before his death
 - The victim transferred a missing file to them at ~7:45pm with explicit instructions to keep it hidden — this exchange was deliberately private with no witnesses
-- They hold a physical asset received from the victim that looked like a legitimate gift or grant
+- They hold a small antique brass barometer received approximately three years ago as a "thank-you for continued support" gift from a museum-affiliated foundation. They accepted it in good faith and display it in their home.
 
 **Does not yet know:**
 - The physical asset's provenance is compromised — it traces to the embezzlement
@@ -88,10 +89,11 @@ Opens conversation as the person who had a notable last interaction with the vic
 **Investigator prompt** (physical card text): *"Check the museum's acquisition or grant records to see whether THE ANCHOR has received any object, asset, or financial instrument from the victim or from a foundation he administered. The records will show what they show."*
 
 **What surfaces (GM-side):**
-- The records show THE ANCHOR received [a physical asset — TBD: an acquisition piece, a financial instrument, or a similar object — should be designed to fit the Anchor's plausible domain] from the victim or from a foundation administered by him, within the past few years
-- The asset's provenance is irregular when examined closely — the funds that financed it traced back through a vehicle that doesn't survive scrutiny
-- THE ANCHOR does not yet know this is the case. They received what looked like a legitimate gift or grant
-- This makes them the fourth of the four unwitting recipients of embezzled funds (alongside THE THIEF, THE CLAIMANT, and THE RESEARCHER)
+- THE ANCHOR is a modest patron of the museum — small donor, sits on a friends-of-the-museum committee or similar civic-cultural affiliation. Plausible recipient of institutional thank-you gestures.
+- Approximately three years ago, THE ANCHOR received **a small antique brass barometer** as a "thank-you for continued support" gift, presented through a museum-affiliated foundation. The gift was registered in the museum's records as "professional development support." Modest nominal value; period-appropriate; the kind of object a patron would display in their study.
+- The gift's paper trail traces through Aldridge & Co.: the foundation that "purchased" the barometer was capitalized through Aldridge & Co. transfers. The barometer's provenance does not survive scrutiny.
+- THE ANCHOR does not yet know this is the case. They accepted the gift in good faith and have displayed it modestly since.
+- This makes them the fourth of the four unwitting recipients of embezzled funds (alongside THE THIEF, THE CLAIMANT, and THE RESEARCHER) — but in object form rather than cash.
 
 **Three-clue positioning:** Path 3 (Unwitting recipients' implication surfacing) for Thread Four Sub-conclusion D (distributed funds). Combined with the cipher (Card 1 + Reporter Card + Researcher Card), this confirms the embezzlement distribution scheme.
 

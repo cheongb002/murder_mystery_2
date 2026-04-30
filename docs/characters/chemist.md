@@ -82,10 +82,11 @@ Opens conversation as a "what do you actually do here?" angle. The penlight is v
 
 **Chemist-side trigger (in packet):**
 *"If asked to apply your expertise to the poison or UV residue — you must reveal:*
-- *You can identify the compound from its UV fluorescence pattern*
-- *It's a contact poison from a specific class — uncommon, restricted access*
-- *The application method (coating an object surface) is consistent with the residue patterns visible on the centrepiece*
-- *Anyone touching a coated surface would have residue transferred — onset approximately one hour for full effect*
+- *You can identify the compound from its UV fluorescence pattern: it's **Veratrine-D**, a museum-conservation-grade alkaloid derivative*
+- *Historical use: textile-pest treatment for natural-history collections in the 19th and early 20th centuries. The museum keeps a legacy reference stock under restricted access — it is no longer in active conservation use*
+- *Toxicity: contact-active in concentrated form. The application method (coating an object surface) is consistent with the residue patterns visible on the centrepiece*
+- *Anyone touching a coated surface would have residue transferred — onset approximately one hour for full effect at low dose*
+- *Access: Veratrine-D is not over-the-counter. It would require institutional credentials to obtain — meaning museum staff or someone with staff-level access*
 - *You stop short of saying who could have accessed it — describe only the technical profile*
 
 *Frame as professional forensic analysis. You know more than you're surfacing; this card is what you'll volunteer as a domain expert without exposing yourself."*

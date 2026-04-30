@@ -186,8 +186,8 @@ The Instigator and the Steward participated in the embezzlement. Their relations
 
 **The four unknowingly implicated:**
 
-**THE ANCHOR — physical asset**
-Received an object — an acquisition, a piece, or a financial instrument that looked like a legitimate gift or grant from the victim. The asset's provenance is compromised. The Anchor holds it without knowing its origin. When the board conspiracy surfaces, their neutral-investigative orientation gets complicated by unexpected personal exposure. The physical asset is itself a fragment of the embezzlement puzzle — its existence points toward the distribution scheme if examined correctly.
+**THE ANCHOR — physical asset (small antique brass barometer)**
+Received a small antique brass barometer as a "thank-you for continued support" gift from a museum-affiliated foundation approximately three years ago. The Anchor is a modest patron of the museum — small donor, committee member, plausible recipient of institutional thank-you gestures. The gift was registered as "professional development support"; its paper trail traces through Aldridge & Co. The Anchor displays the barometer in their home and accepted it in good faith. The asset's provenance does not survive scrutiny — when the board conspiracy surfaces, their neutral-investigative orientation gets complicated by unexpected personal exposure. The barometer is itself a fragment of the embezzlement puzzle.
 
 **THE THIEF — previous payment**
 Received payment for a previous job through funds that trace back to the embezzlement. Has money in their account that connects them to the scheme — a connection they didn't choose and don't know about. When the board conspiracy surfaces, they're implicated in something they never agreed to participate in, compounding their existing exposure from the theft and the UV evidence.

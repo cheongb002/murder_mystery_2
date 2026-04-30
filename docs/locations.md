@@ -22,7 +22,7 @@
 
 ### Card 1 — The missing vial
 **Access:** Staff
-A vial of [compound — TBD specifics] is missing from the chemical storage cabinet. The most recent inventory log entry before tonight shows it present; the cabinet is now short by one. The compound is uncommon, restricted access, with medical/forensic applications consistent with a contact poison.
+A vial of **Veratrine-D** is missing from the chemical storage cabinet. The most recent inventory log entry before tonight shows it present; the cabinet is now short by one. Veratrine-D is a fictionalized derivative of veratrine — historically used in textile-pest treatment for natural-history collections (taxidermy, herbarium specimens) in the 19th and early 20th centuries. The museum keeps a small reference stock under restricted access for conservation-reference purposes; it is no longer in active use but legacy stocks remain catalogued. Toxic on prolonged skin contact in concentrated form; symptoms delayed approximately one hour at low dose. UV-detectable due to fluorescent stabilizer additives in the conservation-grade variant.
 
 ### Card 2 — UV trace at the chemical storage cabinet
 **Access:** Staff (UV light required — borrow from THE CHEMIST or museum kit)
