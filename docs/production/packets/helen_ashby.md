@@ -47,13 +47,13 @@ You know, today, **Cordelia Vance** and **Jonathan Holst** as fellow board membe
 
 ## Tonight
 
-Tonight is the fifth anniversary of Edward Whitfield's celebrated donation to The Crestline Museum — the gift of the artifact collection that now occupies the museum's centrepiece exhibition. The Crestline Foundation has organized a black-tie anniversary ball to mark the occasion. The exhibition is on display, the catering is generous, and most of the museum's senior staff, board members, and major donors are present.
+Tonight is the fifth anniversary of Edward Whitfield's celebrated donation to The Crestline Museum — the gift of the artifact collection that occupies the museum's centrepiece exhibition. The Crestline Foundation has organized a black-tie anniversary ball to mark the occasion. The exhibition is on display, the catering is generous, and most of the museum's senior staff, board members, and major donors are present.
 
-The ball opens at seven. The first hour has the texture of a celebration — Edward circulates, accepts congratulations, performs the role of the evening's honored guest. Champagne is poured. Quiet conversations happen over canapés. People who haven't seen each other in a year find each other again. On the surface, this is no different from the last anniversary ball, or the one before.
+The ball opens at seven. The first hour has the texture of a celebration — Edward circulates, accepts congratulations, performs the role of the evening's honored guest. Champagne is poured. Quiet conversations happen over canapés. People who haven't seen each other in a year find each other again. On the surface, the evening is no different from the last anniversary ball, or the one before.
 
-Then, around 8:20pm, Felix Bramwell — the museum researcher, passing through the east corridor on his own business — will return to the main floor visibly shaken. He will announce that Edward Whitfield is dead in the small reading room at the corridor's far end. The cause of death will not yet be obvious. From that moment, the celebration becomes an investigation. The room you have been hosting becomes the room investigating you, and many others.
+At approximately 8:20pm, the celebration will end. Felix Bramwell — the museum researcher, passing through the east corridor on his own business — will return to the main floor visibly shaken. He will announce that Edward Whitfield has been found dead in the small reading room at the corridor's far end. The cause of death will not yet be obvious. From that moment, the room will become an investigation. The room you've been hosting will become the room investigating you, and many others.
 
-You came to host. You will host until the body is discovered. After that, you will need to manage what you knew before tonight, what you saw during it, and what you choose to share now.
+You came to host. You will host until the body is discovered. From that point on, you'll need to manage what you knew before tonight, what you saw during it, and what you choose to share now.
 
 ---
 

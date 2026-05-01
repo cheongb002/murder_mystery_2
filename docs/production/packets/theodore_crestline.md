@@ -51,13 +51,13 @@ You wear the locket. You have looked at the founding photograph in the east corr
 
 ## Tonight
 
-Tonight is the fifth anniversary of Edward Whitfield's celebrated donation to The Crestline Museum — the gift of the artifact collection that now occupies the museum's centrepiece exhibition. The Crestline Foundation has organized a black-tie anniversary ball to mark the occasion. The exhibition is on display, the catering is generous, and most of the museum's senior staff, board members, and major donors are present. As a Crestline, you are at the centre of the room by default — people seek you out to greet you, to acknowledge the family's legacy, to thank you for being there.
+Tonight is the fifth anniversary of Edward Whitfield's celebrated donation to The Crestline Museum — the gift of the artifact collection that occupies the museum's centrepiece exhibition. The Crestline Foundation has organized a black-tie anniversary ball to mark the occasion. The exhibition is on display, the catering is generous, and most of the museum's senior staff, board members, and major donors are present. As a Crestline, you are at the centre of the room by default — people seek you out to greet you, to acknowledge the family's legacy, to thank you for being there.
 
-The ball opens at seven. The first hour has the texture of a celebration — Edward Whitfield circulates as the evening's honored guest, accepting congratulations. Champagne is poured. Quiet conversations happen over canapés. On the surface, this is no different from the last anniversary ball, or the one before.
+The ball opens at seven. The first hour has the texture of a celebration — Edward Whitfield circulates as the evening's honored guest, accepting congratulations. Champagne is poured. Quiet conversations happen over canapés. On the surface, the evening is no different from the last anniversary ball, or the one before.
 
-Then, around 8:20pm, Felix Bramwell — the museum researcher, passing through the east corridor on his own business — will return to the main floor visibly shaken. He will announce that Edward is dead in the small reading room at the corridor's far end. The cause of death will not yet be obvious. From that moment, the celebration becomes an investigation.
+At approximately 8:20pm, the celebration will end. Felix Bramwell — the museum researcher, passing through the east corridor on his own business — will return to the main floor visibly shaken. He will announce that Edward Whitfield has been found dead in the small reading room at the corridor's far end. The cause of death will not yet be obvious. From that moment, the room will become an investigation.
 
-Your own evening so far has been the standard work of being a Crestline at a Crestline event: greetings, polite conversations with people who knew your parents, glances at the founding photograph each time you pass through the east corridor. You have not yet asked anyone the question you came to ask. The window for that may open or close in the hours after the body is discovered.
+Your own evening so far has been the standard work of being a Crestline at a Crestline event: greetings, polite conversations with people who knew your parents, glances at the founding photograph each time you pass through the east corridor. You haven't yet asked anyone the question you came to ask. The window for that may open or close in the hours after the body is discovered.
 
 ---
 

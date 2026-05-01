@@ -36,21 +36,30 @@ Includes:]
 ## Tonight
 [Shared narrative section, with per-character closing note. Sets the
 stage for the evening: the anniversary ball, the texture of the first
-hour, the body discovery moment, the phase transition. ~3 paragraphs
-of shared content, then a closing personal note for the character.]
+hour, the body discovery as an upcoming event, the phase transition.
+~3 paragraphs of shared content, then a closing personal note.]
+
+**Tense convention:** the present (the ball in progress, Edward
+circulating) is in present tense. The body discovery — which the player
+knows is coming, even if the character does not yet — is in future tense
+("at approximately 8:20pm, Felix Bramwell will return to the main
+floor visibly shaken"). It's fine for players to know what's coming;
+Phase 1's mingling is performed from the in-character "before
+discovery" perspective.
 
 The shared content covers:
 - The event: fifth anniversary ball at The Crestline Museum, organized
   by The Crestline Foundation, celebrating Edward Whitfield's donation
-- The texture of the first hour: champagne, canapés, performed warmth,
-  Edward circulating
-- The body discovery: ~8:20pm, Felix Bramwell finds the body in the
-  small reading room at the east corridor's far end, raises the alarm
-  publicly. The investigation phase begins from that moment.
+- The texture of the first hour (present tense): champagne, canapés,
+  performed warmth, Edward circulating
+- The body discovery (future tense): at approximately 8:20pm, Felix
+  Bramwell will return from the east corridor having found the body.
+  He will raise the alarm. From that moment, the room will become an
+  investigation.
 
 The per-character closing note adds 1-3 sentences specific to the
-character's experience of Phase 1 (what they've been doing during the
-ball before the body is discovered).
+character's experience of Phase 1 (what they have been doing during
+the ball before the body's discovery).
 
 ## Your timeline (if applicable)
 [For characters who participated in or witnessed pre-murder events,
