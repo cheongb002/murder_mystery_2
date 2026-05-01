@@ -13,6 +13,12 @@ Two phases:
 
 ---
 
+## Costume inspiration (optional)
+
+A senior board member at her institution's anniversary ball. Formal evening wear with a slight institutional polish — a dark gown, a tailored suit, or a long evening dress; pearls or modest jewelry; the kind of look that says *I belong at the head of the room* without trying. You have been to many of these events. Your composure is part of your costume.
+
+---
+
 ## Who you are
 
 You are Helen Ashby — senior board member of The Crestline Museum, longtime patron of the institution, and tonight the ranking museum representative on the floor. You are old-money British by family register, a fixture in the museum's social ecosystem, and a person whose name appears on the foundation's letterhead. You wear the role like a coat that has fitted you for thirty years. You greet guests by name. Several people in the room defer to you. The Crestline Foundation's anniversary ball is your event, in many of the ways that matter.
@@ -36,6 +42,18 @@ First: in the last weeks before tonight, Edward had been changing. He had begun 
 Second: during the pre-event setup tonight, you noticed a woman near the centrepiece display whom you did not recognize. She was wearing formal dress and moving with the unhurried purpose of someone who had a reason to be there. You assumed an early guest or a donor's plus-one. You did not follow up. Once the murder surfaced, the memory came back, and you have been wondering since whether it was nothing.
 
 You know, today, **Cordelia Vance** and **Jonathan Holst** as fellow board members. You know they were in the same arrangement as you. You did not know about any operational moves either of them was making tonight. You came to host the anniversary ball. You did not come to oversee anything else.
+
+---
+
+## Tonight
+
+Tonight is the fifth anniversary of Edward Whitfield's celebrated donation to The Crestline Museum — the gift of the artifact collection that now occupies the museum's centrepiece exhibition. The Crestline Foundation has organized a black-tie anniversary ball to mark the occasion. The exhibition is on display, the catering is generous, and most of the museum's senior staff, board members, and major donors are present.
+
+The ball opens at seven. The first hour has the texture of a celebration — Edward circulates, accepts congratulations, performs the role of the evening's honored guest. Champagne is poured. Quiet conversations happen over canapés. People who haven't seen each other in a year find each other again. On the surface, this is no different from the last anniversary ball, or the one before.
+
+Then, around 8:20pm, Felix Bramwell — the museum researcher, passing through the east corridor on his own business — will return to the main floor visibly shaken. He will announce that Edward Whitfield is dead in the small reading room at the corridor's far end. The cause of death will not yet be obvious. From that moment, the celebration becomes an investigation. The room you have been hosting becomes the room investigating you, and many others.
+
+You came to host. You will host until the body is discovered. After that, you will need to manage what you knew before tonight, what you saw during it, and what you choose to share now.
 
 ---
 
@@ -197,6 +215,8 @@ This is true. It surfaces the victim's leverage-building behavior — important 
 
 You'll vote on two questions:
 1. **Who is the murderer?**
-2. **What was the victim hiding?** (full credit requires identifying both threads — the embezzlement AND the family secret)
+2. **What was the victim hiding?**
+
+Question 2 may have multiple correct answers; full credit requires identifying everything substantive the room has uncovered. Partial credit for partial answers.
 
 Then a structured debrief, out of character.

@@ -13,6 +13,12 @@ Two phases:
 
 ---
 
+## Costume inspiration (optional)
+
+A third-generation Crestline at his family's anniversary ball. Black-tie formal — tuxedo, formal suit, or equivalent. Subtly traditional in your accessories: a small antique locket on a long chain (the prop), worn beneath your collar but visible on close attention. You look like a Crestline at a Crestline event. Confident, composed, not flashy.
+
+---
+
 ## Who you are
 
 You are a Crestline. Third-generation, present-day, the heir to a name that has weight. The museum tonight bears your family's name. The foundation that funds it is your family's foundation. The Crestline wing of the institution, the founding photograph in the east corridor, the philanthropic legacy that brought everyone to this room — all of it is your inheritance.
@@ -40,6 +46,18 @@ You came to find out who William was. And why your grandmother knew his name.
 You have a half-memory you cannot quite place: a woman, at a Crestline family gathering some years ago, in the orbit of your senior relative. You can almost see her face. You haven't been able to place where you saw her. If she's here tonight, you might know her — or you might not. The recognition is too soft to be sure.
 
 You wear the locket. You have looked at the founding photograph in the east corridor more than once already this evening. There is something about the secondary figure at the edge of the frame that bothers you. You have walked past that photograph your whole life. Tonight, for the first time, you are looking.
+
+---
+
+## Tonight
+
+Tonight is the fifth anniversary of Edward Whitfield's celebrated donation to The Crestline Museum — the gift of the artifact collection that now occupies the museum's centrepiece exhibition. The Crestline Foundation has organized a black-tie anniversary ball to mark the occasion. The exhibition is on display, the catering is generous, and most of the museum's senior staff, board members, and major donors are present. As a Crestline, you are at the centre of the room by default — people seek you out to greet you, to acknowledge the family's legacy, to thank you for being there.
+
+The ball opens at seven. The first hour has the texture of a celebration — Edward Whitfield circulates as the evening's honored guest, accepting congratulations. Champagne is poured. Quiet conversations happen over canapés. On the surface, this is no different from the last anniversary ball, or the one before.
+
+Then, around 8:20pm, Felix Bramwell — the museum researcher, passing through the east corridor on his own business — will return to the main floor visibly shaken. He will announce that Edward is dead in the small reading room at the corridor's far end. The cause of death will not yet be obvious. From that moment, the celebration becomes an investigation.
+
+Your own evening so far has been the standard work of being a Crestline at a Crestline event: greetings, polite conversations with people who knew your parents, glances at the founding photograph each time you pass through the east corridor. You have not yet asked anyone the question you came to ask. The window for that may open or close in the hours after the body is discovered.
 
 ---
 
@@ -155,6 +173,8 @@ This is true. It redirects attention toward the family thread without naming wha
 
 You'll vote on two questions:
 1. **Who is the murderer?**
-2. **What was the victim hiding?** (full credit requires identifying both threads — the embezzlement AND the family secret)
+2. **What was the victim hiding?**
+
+Question 2 may have multiple correct answers; full credit requires identifying everything substantive the room has uncovered. Partial credit for partial answers.
 
 Then a structured debrief, out of character.

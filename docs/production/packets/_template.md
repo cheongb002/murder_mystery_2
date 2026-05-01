@@ -15,6 +15,11 @@
 ## Welcome to The Unveiling
 [Brief frame: two-phase economy, AP allocation. ~3 sentences.]
 
+## Costume inspiration (optional)
+[2-3 sentences. The character's general look at a black-tie ball.
+Specific to the role and any prop they wear (locket, brooch, etc.).
+Marked as optional — the player can adapt freely.]
+
 ## Who you are
 [Long, immersive bio in second-person present-tense narrative voice.
 Includes:]
@@ -24,20 +29,38 @@ Includes:]
 - The card content woven into the bio narratively (so they enter the
   game knowing themselves fully, not learning about themselves from
   cards)
-- The pre-murder events they participated in or witnessed (if any)
-  woven into the bio context
 - Their intent for the evening — why they came, what they're hoping for
+- Pre-murder events EXPERIENCED can be referenced briefly in the bio,
+  but the chronological record goes in the Tonight / timeline section
+
+## Tonight
+[Shared narrative section, with per-character closing note. Sets the
+stage for the evening: the anniversary ball, the texture of the first
+hour, the body discovery moment, the phase transition. ~3 paragraphs
+of shared content, then a closing personal note for the character.]
+
+The shared content covers:
+- The event: fifth anniversary ball at The Crestline Museum, organized
+  by The Crestline Foundation, celebrating Edward Whitfield's donation
+- The texture of the first hour: champagne, canapés, performed warmth,
+  Edward circulating
+- The body discovery: ~8:20pm, Felix Bramwell finds the body in the
+  small reading room at the east corridor's far end, raises the alarm
+  publicly. The investigation phase begins from that moment.
+
+The per-character closing note adds 1-3 sentences specific to the
+character's experience of Phase 1 (what they've been doing during the
+ball before the body is discovered).
 
 ## Your timeline (if applicable)
 [For characters who participated in or witnessed pre-murder events,
-list their personal timeline from their perspective. e.g.:
-- 6:25pm — Arrived with [partner]; checked in at reception
-- 6:30pm — Briefly separated to [...] while [partner] spoke with a
-  colleague
-- ...
-This is what the player remembers; should align with what they could
-share if asked, and with the events documented in info_web.md PART
-SEVEN.]
+a bulleted personal timeline. Cross-checked against info_web.md PART
+SEVEN. Format:
+- ~6:25pm — Arrived...
+- ~6:30pm — ...
+This is the chronological record of what they did and what they
+remember. Distinct from the Tonight narrative section — that one is
+about framing; this one is about specifics.]
 
 ## What you're hiding
 [Brief: the psychological frame. What you protect, why you protect it,
@@ -118,7 +141,15 @@ Disclosure, vote.]
 - X-card, open door, content warnings.
 
 ## At the end of the evening
-- Vote on the two questions; debrief.
+[Redacted to avoid spoiling answers:]
+
+You'll vote on two questions:
+1. Who is the murderer?
+2. What was the victim hiding?
+
+Question 2 may have multiple correct answers; full credit requires
+identifying everything substantive the room uncovered. Partial credit
+for partial answers. A structured debrief follows, out of character.
 ```
 
 ## NOTES FOR THE PACKET-GENERATION PROCESS
