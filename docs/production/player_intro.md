@@ -14,15 +14,17 @@ This is a **Nordic-LARP-style game**: secrets are designed to be revealed over t
 
 ## How to read your packet
 
-Your packet contains everything you need to play your character: a character bio, your knowledge and history, a personal timeline of the evening, the cards you hold (your knowledge that surfaces under investigation), and your Voluntary Disclosure (a one-time-use surface-on-your-own-terms move).
+Your packet contains everything you need to play your character: a character bio, a personal timeline of the evening (where applicable), the cards you hold (your knowledge that surfaces under investigation), and your Voluntary Disclosure (a one-time-use surface-on-your-own-terms move).
 
-### The metagame separation
+### Reading ahead vs. surprise
 
-Your packet is written for **you, the player**. Some things in your packet describe what your character knows, has done, or has experienced. Other things describe **what is true about the world even though your character does not know it** — for example, that there is a UV signature on your hands, or that other characters are carrying evidence about you.
+Your character's deck is laid out in the packet, ordered surface to deep. The deeper cards (especially Card 3 or 4, where applicable) often contain reveals your character is *not aware of* at the start of the evening — things they will learn through the investigation, or things that are objectively true about the world even though they don't know yet.
 
-When the packet says *"You do not know that..."* or *"What you don't know:"* — that is metagame priming. It tells you, the player, what other people may discover about your character tonight, so you can play your character authentically *as though they didn't know it*. Don't reveal those things in roleplay; let them be discovered by the room. Your character's surprise (or denial, or breaking) when those things surface is part of what makes the game land.
+You have a choice: read your full deck before the game (so you know what your character will eventually surface), or stop after the early cards and let the deeper material be a surprise. Both are valid. Reading ahead helps you play the character's pre-discovery state with intention; stopping early lets you discover alongside the character.
 
-This convention is intentional: the packet gives you everything, including what others might find. You play the character as if you have the character's knowledge, not yours.
+If you read ahead, the convention is: don't reveal the deeper content in roleplay until the card is drawn or the trigger fires. Your character's surprise, denial, or breaking when those things surface is part of what makes the game land.
+
+There is no right choice. Pick what works for your style.
 
 ---
 

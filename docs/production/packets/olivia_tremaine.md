@@ -55,16 +55,6 @@ Your evening before that has been quiet, social, and warm. You have stayed near 
 
 ---
 
-### What you don't know (metagame priming — not your character's knowledge)
-
-- **Your career has been funded, in part, by embezzled museum money.** The grants Jonathan routed to you over the years came through a small foundation he administered, capitalized through a vendor entity called Aldridge & Co. — Edward's laundering vehicle. You did not know. Jonathan did. When this surfaces tonight, your understanding of your own career changes.
-- **Jonathan has been steering you tonight.** He has been gently redirecting your conversations away from topics that would surface the financial trail. The steering is consistent; observers comparing notes will see the pattern. You have not yet seen it.
-- **Edward's patronage was also corrupt.** The mentorship that built your career was genuine on Edward's side in some way, but it was always also leverage management. Your gratitude was real; the relationship was not what you thought.
-
-The realization that you were one of four unwitting recipients of stolen institutional money will land hard. The realization that Jonathan's mentorship was financially compromised will land harder. Both will arrive tonight, in some form, if the investigation proceeds well.
-
----
-
 ## Your timeline
 
 What you remember, in order:

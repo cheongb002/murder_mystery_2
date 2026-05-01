@@ -49,14 +49,6 @@ Your evening, since 7:30pm, has been the cheerful work of a drunkard at a free b
 
 ---
 
-### What you don't know (metagame priming — not your character's knowledge)
-
-- **You did not commit the murder.** Your memory gap (~6:30–7:30pm) covers the office break-in with Cordelia, not anything else. You did not poison anyone. You did not see the victim alone before he died. The timeline is: you were in the office during the poisoning window; the murder occurred elsewhere on a different timetable.
-- **The document in your pocket is significant.** It's a handwritten lineage chart in Edward Whitfield's hand — Ashford family genealogy, with annotations including "active — anniversary outreach planned" next to **Daniel Ashford**'s name and "silenced, complete" next to a name (James Pendle) you don't recognize. You don't know what any of it means. To anyone who knows the Ashford story, it's a chilling document.
-- **Your memory will eventually fill in.** Specific cues — reception logs placing you at arrival with Cordelia; the forced lock matching your tool marks; cross-referenced timing — will trigger the memory. When it fills in, the relief that you didn't kill anyone will hit at the same time as the realization you're still implicated in the break-in.
-
----
-
 ## Your timeline
 
 What you remember, in order (with gaps marked):

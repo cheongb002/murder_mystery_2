@@ -51,16 +51,6 @@ Your evening has been on-shift composure. You are present as staff, not as guest
 
 ---
 
-### What you don't know (metagame priming — not your character's knowledge)
-
-- **Edward will be poisoned with Veratrine-D — the same compound from the previous murder.** When the body is found, the symptoms will not be specifically diagnostic at first glance, but UV examination of the body and surfaces will reveal the residue. Once you see it, you will know what was used.
-- **The woman who did the previous murder is in this room tonight: Diana Marlowe.** You have not seen her in eleven years. She is here as Marcus Calder's partner. If you encounter her, you may not immediately recognize her — but if shown a photograph or description placing her at the previous murder scene, you will recognize her.
-- **The Reporter, Rachel Donovan, holds evidence from James Pendle's investigation.** Pendle had been in contact with her shortly before he died, sending her materials. She has photographic or documentary evidence placing Diana at the previous murder scene. If she releases that evidence, you will be the one who can confirm the match.
-
-You walked into tonight expecting the routine of a museum opening. You will spend the second half of it managing a fear you have carried for eleven years.
-
----
-
 ## What you're hiding
 
 The previous murder. Your participation in it. The compound you supplied. The woman you worked with. The silence you have kept since.

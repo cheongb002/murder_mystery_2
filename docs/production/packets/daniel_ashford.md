@@ -65,13 +65,6 @@ What you remember, in order:
 
 ---
 
-### What you don't know (metagame priming — not your character's knowledge)
-
-- **Edward's "vague promise" was funded by embezzled museum money.** The "generosity" he was dangling was financial — and the funds traced through a vendor entity called Aldridge & Co. that was Edward's laundering vehicle. You did not know any of this. Tonight, when the embezzlement surfaces, you will learn that you were one of four unwitting recipients of stolen institutional funds, and that the bait that brought you here was not what it appeared.
-- **The previous whistleblower (a journalist named James Pendle) was killed by Edward's allies for getting close to the family secret.** You may meet his friend, **Owen Hargrove**, tonight.
-
----
-
 ## What you're hiding
 
 The full extent of your investigation. You have been pursuing the Ashford story for years. You have leads (the photograph; descriptions; family records) and a working hypothesis (the Crestline founding myth is built on William's erasure). You have not shared this with anyone.

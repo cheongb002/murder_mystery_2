@@ -53,15 +53,6 @@ Your evening has been the comfortable work of a longtime patron at a familiar ev
 
 ---
 
-### What you don't know (metagame priming — not your character's knowledge)
-
-- **The folder is one piece of a cipher.** It contains a transaction log. Two other people in the room hold complementary fragments. When two of the three combine, the cipher resolves and the destination of the transactions becomes legible. You have no idea about any of this.
-- **The brooch's funding source.** The foundation that gave you the brooch was capitalized through compromised channels. You may discover this tonight. You did not know; it does not change what the gift was, but it does change what it was made of.
-
-These will land tonight if the investigation proceeds well. Your job before then is to be the cooperative, puzzle-curious patron you are — and to share the folder with the right person when the moment comes.
-
----
-
 ## Your timeline
 
 What you remember, in order:

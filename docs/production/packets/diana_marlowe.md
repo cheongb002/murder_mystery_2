@@ -47,16 +47,6 @@ You have done this before. You know how to read a room.
 
 There is one thing you are watching for that worries you. **Theodore Crestline** — Reginald's child, the present-day Heir to the family — was a child when you worked for the family eleven years ago. You were in the orbit of Reginald during that time and Theodore was occasionally present at family gatherings. Theodore would not have known what you were. But Theodore may carry a fragment of recognition they cannot quite place. If Theodore recognizes you tonight, even imperfectly, that fragment connects you to the Crestline family — and through the family to a story you do not want surfacing. You will watch Theodore. You will not approach. You will give the recognition no surface to land on.
 
-### What you don't know (metagame priming — not your character's knowledge)
-
-Some things in your packet describe what is true about the world even though Diana does not know it. Read these as the player; play the character as if she does not know them.
-
-- **There is UV residue on your hands and the inside of your cuffs.** Imperfect glove contact during application. Faint, not visible to the naked eye. Under UV light, examined by an investigator who knows what to look for, it is irrefutable.
-- **James Pendle's research includes evidence placing you at the previous murder scene.** Pendle compiled identifying information before he disappeared. Someone in the room is holding it.
-- **You may have been observed during your absence from Marcus's side.** The reception staff have a vague awareness of the timing. The Steward, Helen Ashby, may have noticed an unfamiliar woman near the centrepiece during pre-event setup.
-
-Diana, the character, walks into this evening confident. Diana, played, holds that confidence while you (the player) know which moments will be the breaking points.
-
 ---
 
 ## Tonight

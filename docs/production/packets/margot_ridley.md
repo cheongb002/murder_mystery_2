@@ -49,14 +49,6 @@ Your evening has been the work of someone playing a part: you have circulated li
 
 ---
 
-### What you don't know (metagame priming — not your character's knowledge)
-
-- **The centrepiece artifact you swapped was poisoned.** Diana Marlowe applied a contact poison to the display case surface during the pre-event setup. When you handled the case during your swap, residue transferred to your gloves. You do not know this. The residue is faint and not visible to the naked eye — but it will fluoresce under UV light.
-- **A previous payment you received from Cordelia traces back to embezzled museum money.** Cordelia paid you for an earlier job — months or years ago — through accounts that looked legitimate to you. Those funds were sourced through Edward's laundering vehicle, Aldridge & Co. You did not know. Tonight, when the embezzlement surfaces, you will be implicated as one of four unwitting recipients of stolen institutional funds — compounded with your existing exposure on the theft.
-- **You were a decoy.** Cordelia commissioned the centrepiece swap as cover for a different operation: a break-in to Edward's private office, executed by Cordelia and an accomplice during the time your swap was drawing attention to the exhibition floor. You were not the actual job. You did not know.
-
----
-
 ## Your timeline
 
 What you remember, in order:
@@ -102,7 +94,19 @@ If your deck runs out for an investigator, tell them — the AP is refunded.
 
 ---
 
-### Card 1 — UV residue on your gloves
+### Card 1 — Out-of-place at the ball
+**Type:** Observable
+
+If the investigator approaches you in conversation, or asks reception staff or other guests about you, they will notice:
+- You are at the ball as **Cordelia Vance**'s professional contact — invited as a freelance auction-house specialist Cordelia engaged for an appraisal-related consult earlier this year.
+- You don't quite settle into the social register of the other guests. Your formal wear is correct but unfamiliar to you. You don't drink. You keep your gloves on later into the evening than is fashionable.
+- You have stayed near Cordelia at intervals tonight — not consistently the way a casual professional contact would, but enough that an attentive observer might notice the pattern.
+
+You handle this card with mild affront if pushed: *"I'm here as a working professional. I appraise. Cordelia was generous to invite me; I'm not part of the institution's regular ecosystem."* The cover holds; the texture of unease underneath is what the investigator notices.
+
+---
+
+### Card 2 — UV residue on your gloves
 **Type:** Observable
 
 If the investigator borrows a UV light (Adrian Pemberton has one as part of his forensic kit) and examines your gloves and hands closely, they will see:
@@ -116,10 +120,10 @@ This card also fires your first threshold pressure — you realize you're implic
 
 ---
 
-### Card 2 — Theft confession and the original's location (threshold-gated)
+### Card 3 — Theft confession and the original's location (threshold-gated)
 **Type:** Elicited
 
-**Threshold:** when UV residue (Card 1, or the centrepiece display case at Location 3) has surfaced AND you realize you are being implicated in the murder rather than the theft. This typically arrives as a Hot Seat or direct accusation; it may also be triggered by the public surfacing of the centrepiece replica (when Marcus Calder identifies it as a fake).
+**Threshold:** when UV residue (Card 2, or the centrepiece display case at Location 3) has surfaced AND you realize you are being implicated in the murder rather than the theft. This typically arrives as a Hot Seat or direct accusation; it may also be triggered by the public surfacing of the centrepiece replica (when Marcus Calder identifies it as a fake).
 
 **Pre-threshold:** if drawn before the trigger fires, deflect with offended dignity. *"I have no idea what you mean by that residue. I have been a guest tonight, nothing more."* The investigator's AP is spent; the card is held until the trigger fires.
 

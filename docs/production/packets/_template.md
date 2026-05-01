@@ -33,15 +33,11 @@ Includes:]
 - Pre-murder events EXPERIENCED can be referenced briefly in the bio,
   but the chronological record goes in the Tonight / timeline section
 
-[Optional sub-section: "What you don't know (metagame priming — not
-your character's knowledge)". Used for characters whose packets need
-to surface what *other people* may discover about them tonight, so the
-player can play the character authentically as not knowing those
-things. The convention is established in the player intro handout
-(`player_intro.md`). Only include for characters where the metagame
-gap is meaningful — typically the killer (Diana), characters with
-hidden history, characters with physical evidence on their person they
-don't know about.]
+[Do NOT include "What you don't know" or metagame-priming sections in
+the bio. The cards already contain the deeper content; players choose
+whether to read ahead in their own deck. The player intro handout
+(`player_intro.md`) explains the convention. Keep the bio focused on
+what the character actually knows or experiences.]
 
 ## Tonight
 [Shared narrative section, with per-character closing note. Sets the

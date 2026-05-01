@@ -61,16 +61,6 @@ Your evening before that has been the careful work of a man preparing for a conf
 
 ---
 
-### What you don't know (metagame priming — not your character's knowledge)
-
-- **Your research grant was improperly sourced.** The funding for your work has traced back, at the institutional level, through Aldridge & Co. — the same vendor you cited in your paper's footnote. Aldridge is in fact the laundering vehicle for an embezzlement scheme run by Edward Whitfield. You did not know this. You will discover it tonight.
-- **Your paper was suppressed for TWO reasons.** The provenance findings about the family secret were one. The other was that scrutiny of your funding would have surfaced the embezzlement trail. Edward was protecting himself from two directions simultaneously.
-- **The cipher.** Your paper's Aldridge footnote is one of three pieces of a cipher that, when assembled, surfaces Aldridge as the laundering conduit and **Helen Ashby** as its registered owner. You don't yet know your footnote is that significant.
-
-When these surface tonight, your relationship to your own work changes. The paper's intellectual integrity is intact. Its funding provenance is not.
-
----
-
 ## Your timeline
 
 What you remember, in order:

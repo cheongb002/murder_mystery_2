@@ -70,13 +70,6 @@ What you remember, in order:
 
 ---
 
-### What you don't know (metagame priming — not your character's knowledge)
-
-- **Edward was poisoned by Diana Marlowe.** You did not see her. You did not know him to be poisoned; you assumed natural causes when you found him.
-- **The lineage chart.** James Pendle's research compiled identifying information about people the family was tracking — including a chart of the Ashford line. Edward kept his own version of that chart in his office. The version found in the office may name people you would recognize, including the senior Crestline (Reginald) you suspect commissioned James's killing. You may meet investigators tonight who have seen the chart.
-
----
-
 ## What you're hiding
 
 Your presence at the scene. Your intent. Your motive.
