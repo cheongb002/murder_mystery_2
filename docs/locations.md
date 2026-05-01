@@ -146,10 +146,11 @@ A handwritten staff note. Unfamiliar person observed near the centrepiece approx
 ### Card 3 — Restricted area access logs (critical window)
 **Access:** Staff/board
 A printed report of restricted area entries during the critical window (~6:00-7:30pm). Anomalous entries visible as raw data:
-- Storage room entry at ~6:30-6:50pm by an authorized staff member's badge — but the timing is non-routine
+- Back-corridor entry at ~6:30pm under THE FRAUDSTER's "spouse/partner courtesy access" — but THE FRAUDSTER's own credentials log him on the exhibition floor at the same timestamp, meaning the courtesy entry was used unaccompanied (i.e., by THE PROTECTOR, alone)
+- Storage room entry by the courtesy-access holder during the same window
 - Storage room entry at ~6:45-7:15pm by THE SECOND BOARD MEMBER — outside their normal duties
 - Office entry attempt at ~6:50-7:15pm — entry card declined, then unauthorized entry recorded by door sensor
-Cross-referencing this with other cards is required to interpret.
+Cross-referencing this with other cards is required to interpret. The courtesy-access misuse is technically irregular but not criminal; it places THE PROTECTOR in the back corridor and storage room during the pre-event window.
 
 ### Card 4 — Instigator's access revocation
 **Access:** Board / persuasion

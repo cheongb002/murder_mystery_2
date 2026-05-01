@@ -41,11 +41,21 @@ A few weeks ago, you saw Marcus approaching a breaking point. He had decided to 
 
 You came to The Crestline Museum's anniversary ball tonight with Marcus. You had access via him, because museum staff treat the partner of a celebrated archaeologist as a trusted figure during setup. You used that access. You poisoned the centrepiece artifact during pre-event setup — a contact poison you obtained from the museum's restricted-stock storage, the same compound you had administered eleven years ago. The application took three to five minutes. Edward handled the artifact when the ball began, as the donor would naturally handle the centrepiece on the anniversary of his gift. He had approximately one hour from contact to full effect. He died in the small reading room at the east corridor's far end.
 
-You do not know that anyone has seen anything they shouldn't have. You do not know that there is a UV signature on your hands and cuffs. You do not know that James Pendle's research compiled identifying information about you that one of the journalists in this room is holding. You expect to be questioned. You expect to be observed. You expect everyone in this room to investigate everyone else, and you expect, on your composure and your ability to read a room, to walk out of this evening as Marcus Calder's partner with your reputation and your life intact.
+You expect to be questioned. You expect to be observed. You expect everyone in this room to investigate everyone else, and you expect, on your composure and your ability to read a room, to walk out of this evening as Marcus Calder's partner with your reputation and your life intact.
 
 You have done this before. You know how to read a room.
 
-There is one thing you are watching for that worries you. **Theodore Crestline** — Reginald's child, the present-day Heir to the family — was a child when you worked for the family eleven years ago. You were in the orbit of Reginald during that time and Theodore was occasionally present at family gatherings. Theodore would not have known what you were. But Theodore may carry a fragment of recognition that they cannot quite place. If Theodore recognizes you tonight, even imperfectly, that fragment connects you to the Crestline family — and through the family to a story you do not want surfacing. You will watch Theodore. You will not approach. You will give the recognition no surface to land on.
+There is one thing you are watching for that worries you. **Theodore Crestline** — Reginald's child, the present-day Heir to the family — was a child when you worked for the family eleven years ago. You were in the orbit of Reginald during that time and Theodore was occasionally present at family gatherings. Theodore would not have known what you were. But Theodore may carry a fragment of recognition they cannot quite place. If Theodore recognizes you tonight, even imperfectly, that fragment connects you to the Crestline family — and through the family to a story you do not want surfacing. You will watch Theodore. You will not approach. You will give the recognition no surface to land on.
+
+### What you don't know (metagame priming — not your character's knowledge)
+
+Some things in your packet describe what is true about the world even though Diana does not know it. Read these as the player; play the character as if she does not know them.
+
+- **There is UV residue on your hands and the inside of your cuffs.** Imperfect glove contact during application. Faint, not visible to the naked eye. Under UV light, examined by an investigator who knows what to look for, it is irrefutable.
+- **James Pendle's research includes evidence placing you at the previous murder scene.** Pendle compiled identifying information before he disappeared. Someone in the room is holding it.
+- **You may have been observed during your absence from Marcus's side.** The reception staff have a vague awareness of the timing. The Steward, Helen Ashby, may have noticed an unfamiliar woman near the centrepiece during pre-event setup.
+
+Diana, the character, walks into this evening confident. Diana, played, holds that confidence while you (the player) know which moments will be the breaking points.
 
 ---
 
@@ -72,10 +82,6 @@ What you remember, in order:
 - **~7:00–7:55pm — The ball.** You drank little. You moved with Marcus. You were composed and pleasant. You exchanged a polite word with Edward at one point — the kind of brief social greeting that would be expected of you. He returned it. Neither of you indicated, in tone or word, that anything else was happening.
 - **~7:55pm — Edward withdrew.** You noticed him leaving the main floor. You did not follow. You did not need to.
 - **~8:20pm — The discovery.** Felix raised the alarm. You reacted appropriately.
-
-You may have been observed during your brief separation from Marcus. The reception staff have a vague awareness of the timing. Theodore Crestline may have caught a glimpse of you that triggers their fragment of recognition. The Steward, Helen Ashby, may have noticed an unfamiliar woman near the centrepiece during setup; if she did, she has not yet connected it to anyone.
-
-You also have UV residue on your hands and the inside of your cuffs from imperfect glove contact during application. The residue is faint and not visible to the naked eye. Under UV light, examined by an investigator who knows what to look for, it is irrefutable.
 
 ---
 
@@ -122,21 +128,10 @@ The investigator notices, on talking with reception staff or other early arrival
 
 ---
 
-### Card 2 — Anomalous staff access
-**Type:** Observable (paper trail)
-
-If the investigator has staff or board access, they can pull the museum's access log from tonight. They will find:
-- An entry under the "spouse/partner courtesy access" associated with Marcus Calder's institutional credentials, registered to the back corridor, ~6:30pm.
-- Marcus's own credentials are logged on the exhibition floor at the same timestamp — meaning the courtesy entry was unaccompanied.
-
-This is technically a misuse of courtesy access — irregular but not criminal. If they ask you about it, you answer with composure: *"Marcus and I were arriving together; I went to look at something in the back during setup. I didn't realize the badge tracked it that precisely."* The acknowledgment is real; the framing is benign.
-
----
-
-### Card 3 — UV residue on your person (threshold-gated)
+### Card 2 — UV residue on your person (threshold-gated)
 **Type:** Observable
 
-**Threshold:** an investigator must have UV light access (someone else's penlight, or a museum security source) AND grounds to examine you. Grounds might include: Cards 1-2 publicly surfaced; a Hot Seat directed at you with the assembled circumstantial case; an investigator tracing the UV evidence on the display case back through your access record.
+**Threshold:** an investigator must have UV light access (someone else's penlight, or a museum security source) AND grounds to examine you. Grounds might include: Card 1 publicly surfaced (your pre-event separation from Marcus); the access-log anomaly surfaced from museum records; a Hot Seat directed at you with the assembled circumstantial case.
 
 **Pre-threshold:** if drawn before the trigger fires, decline politely. *"I'm not sure why you'd need to do that. I haven't handled anything unusual tonight."* The investigator's AP is spent; the content is held until the trigger fires.
 
@@ -148,10 +143,10 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 
 ---
 
-### Card 4 — Confession (threshold-gated, deepest)
+### Card 3 — Confession (threshold-gated, deepest)
 **Type:** Elicited
 
-**Threshold:** Card 3 (UV residue) has surfaced AND at least two of the following are also in play in the room: Adrian Pemberton's previous-murder confession; the Reporter's whistleblower evidence placing you at the previous murder scene; assembled circumstantial case in a Hot Seat directed at you with multiple corroborating threads.
+**Threshold:** Card 2 (UV residue) has surfaced AND at least two of the following are also in play in the room: Adrian Pemberton's previous-murder confession; the Reporter's whistleblower evidence placing you at the previous murder scene; assembled circumstantial case in a Hot Seat directed at you with multiple corroborating threads.
 
 **Pre-threshold:** maintain composure. *"I don't have any of those answers. Whatever you've assembled, I'm not the woman you've decided I am."* The investigator's AP is spent; the content is held until the trigger fires. You may continue to deflect this way through the entire game if the trigger never fires. You are not required to confess unless the trigger fires.
 
@@ -188,7 +183,7 @@ This is partially true; you did notice Marcus's deterioration; you did not push.
 
 **Elicited cards:** when someone asks the right topic, you must surface the bullets you've been given. You choose *how* to surface them. The content comes out.
 
-**Threshold-gated cards (Cards 3 and 4):** if drawn before the trigger fires, the AP is spent and you give the pre-threshold deflection. The full content is held until the trigger fires (then surfaces, often publicly). For Card 4 specifically: the trigger may never fire; if it does not, you do not confess.
+**Threshold-gated cards (Cards 2 and 3):** if drawn before the trigger fires, the AP is spent and you give the pre-threshold deflection. The full content is held until the trigger fires (then surfaces, often publicly). For Card 3 specifically: the trigger may never fire; if it does not, you do not confess.
 
 **Voluntary Disclosure:** one-time use, on your own initiative.
 
