@@ -29,16 +29,29 @@
 /docs/
   story_bible.md          — World, plot, four threads, victim, murder, embezzlement scheme, memorial artifact
   information_web.md      — Cross-character views: thread resolution paths, key interactions, timeline narrative, locked design decisions
-  locations.md            — Formal location decks: 5 locations × 3-6 Observable clue cards each, with access tiers and cross-pointers
+  locations.md            — Formal location decks: 5 locations × 3-7 Observable clue cards each, with access tiers and cross-pointers
   gm_run_sheet.md         — Operational run sheet: chronological walkthrough of the evening, designed beats, threshold quick-reference, pacing diagnostics, safety protocols
   casting.md              — Player assignments, post-casting briefings, safety tools, real-life relationship considerations
-  characters/             — One file per character: entry, knowledge, threshold, deck cards, key relationships
-    claimant.md           heir.md                  partner.md
-    protector.md          fraudster.md             chemist.md
-    researcher.md         steward.md               instigator.md
-    second-board-member.md protege.md              reporter.md
-    thief.md              witness.md               latecomer.md
-    anchor.md
+  characters/             — One file per character (GM-side): entry, knowledge, threshold, deck cards, key relationships
+
+  production/             — Player-facing artifacts, ready for printing/distribution
+    packets/              — One per character, sealed for distribution (16 packets + _template.md)
+    props/                — 8 prop documents (cipher fragments, lineage chart, Edward's letter/notebook, registration, calendar release)
+    pdfs/                 — All player-facing + GM-side docs rendered to PDF
+      packets/  props/  cards/  reference/  gm/
+    player_intro.md             — Shared rules + safety handout
+    master_roleplay_prompts.md  — Phase 1 mingling reference (one page, all 16 character hooks)
+    cast_list.md                — Name-only player-to-character mapping
+    all_cards_reference.md      — Every clue card (character + location), scissor-friendly print format
+    pre_game_briefings.md       — GM scripts for private check-ins with emotionally-loaded roles
+    gm_timeline_cheatsheet.md   — Chronological one-page reference of all 16 character timelines
+    gm_cue_cards.md             — Exact phrasing for designed beats and phase transitions
+    prop_list.md                — Sourcing reference (largely superseded by printable props/)
+
+/scripts/                 — Build pipeline
+  md_to_pdf.py            — Convert all production markdown to styled PDFs via Edge headless
+  build_all_cards.py      — Extract character + location cards into the all-cards reference
+  substitute_working_titles.py — One-shot substitution of GM-side role labels with character names
 
 /working-notes/
   game_notes.md           — Locked mechanics, design guardrails, puzzle design principles, production constraints
@@ -148,60 +161,39 @@ Two simultaneous secret ballots:
 
 ---
 
-## CURRENT WORK IN PROGRESS
+## CURRENT STATE — production-ready
 
-**Deck audit — drafted for all 16 characters.** Per-character decks live in each file's `## Deck` section in [`docs/characters/`](docs/characters/). Pending review: full review pass over recently drafted decks (Partner, Fraudster, Researcher, Reporter, Protector, Protégé, Thief, Witness, Latecomer, Anchor), with revisions as needed.
+**Design frozen, packets distributed.** All 16 character packets generated, audited, and sent to players. The remaining work is GM-side preparation and venue logistics.
 
-**Free Hook + paid deck structure (locked).** Each character has a Free Hook (Phase 1 public knowledge — published on the master Roleplay Prompts table) plus 2-4 paid deck cards. Each location has its own deck of 3-6 Observable cards. See [`working-notes/game_notes.md`](working-notes/game_notes.md) for the two-phase economy and [`docs/locations.md`](docs/locations.md) for location decks.
+**Player-facing artifacts (all in `/docs/production/`):**
+- 16 character packets (`packets/*.md`) — sealed for distribution, names substituted throughout, metainfo leaks pruned, scissor-friendly card formatting
+- Player intro handout (`player_intro.md`) — rules, safety tools, two-phase economy
+- Master Roleplay Prompts table (`master_roleplay_prompts.md`) — Phase 1 mingling reference
+- Name-only cast list (`cast_list.md`)
+- All-cards reference (`all_cards_reference.md`) — every character + location card in one printable, scissor-cuttable document
+- 8 prop documents (`props/`) — Beatrice's transaction log, Rachel's whistleblower list, Felix's research paper, Albie's lineage chart, Edward's letter to Marcus, Edward's notebook, Aldridge registration, calendar/correspondence release
 
-**Card type balance (with locations counted):** roughly 57% Observable / 40% Elicited / 3% mixed across all character + location decks. Character decks lean Elicited (memories, expertise, confessions); location decks are entirely Observable (paper trails, physical evidence). Paper-trail content lives at locations where possible; characters carry the things only they can give.
+**GM-side artifacts:**
+- Pre-game briefing scripts (`production/pre_game_briefings.md`) — private check-in scripts for the 10 emotionally-loaded roles
+- Timeline cheat-sheet (`production/gm_timeline_cheatsheet.md`) — chronological reference for who is where when
+- Cue cards (`production/gm_cue_cards.md`) — exact phrasing for the designed beats and phase transitions
+- Run sheet (`docs/gm_run_sheet.md`) — operational walkthrough
+- Locations + character files + story bible + information web (all GM reference)
 
-**Completed (Free Hook + 4 paid cards):**
-- [Claimant](docs/characters/claimant.md): Hook = visible photograph; Cards 1-4 cover photograph contents/match, victim's oblique warning, prior correspondence, full Ashford story (threshold-gated).
-- [Steward](docs/characters/steward.md): Hook = senior host performing institutional welcome. Cards 1-4: eyewitness observation of THE PROTECTOR pre-event, institutional knowledge of funding/suppressed research, willful-ignorance admission (threshold 1), embezzlement-participation + leverage-building (threshold 2).
-
-**Completed (Free Hook + 3 paid cards):**
-- [Heir](docs/characters/heir.md): Hook = founding photograph behavior. Cards 1-3: locket, grandmother + inscription, vague recognition of THE PROTECTOR.
-- [Reporter](docs/characters/reporter.md): Hook = notebook. Cards 1-3: whistleblower connection, broad contents, threshold-gated release of evidence placing THE PROTECTOR at previous murder.
-- [Chemist](docs/characters/chemist.md): Hook = museum staff lanyard + UV penlight visible. Cards 1-3: quiet investigation of workplace anomaly, domain expertise, previous-murder participation (threshold-gated, pivotal Thread One reveal).
-- [Researcher](docs/characters/researcher.md): Hook = research folio + body discovery. Cards 1-3: finding the body, suppressed paper + provenance, compromised funding (threshold-gated).
-- [Fraudster](docs/characters/fraudster.md): Hook = celebrated guest visibly preoccupied. Cards 1-3: replica identification, suspicion of THE PROTECTOR's past, fraud + network confession (threshold-gated).
-- [Partner](docs/characters/partner.md): Hook = shadowing the Heir, formal old-guard demeanor. Cards 1-3: old service to Crestlines, knowledge of theft commission tonight, family history disclosure (threshold-gated).
-
-**Completed (Free Hook + 2 paid cards):**
-- [Instigator](docs/characters/instigator.md): Hook = concerned board member with oddly specific questions. Cards 1-2: distributed observation of paper-trail-style questioning, break-in/commission confession (threshold-gated). Paper trail moved to Location 5.
-- [Second Board Member](docs/characters/second-board-member.md): Hook = visibly close to Protégé, fatherly/maternal concern. Cards 1-2: distributed observation of steering Protégé, arrangement + burial confession (threshold-gated). Paper trail moved to Location 5.
-
-**Newly drafted (pending review):**
-- [Protector](docs/characters/protector.md): Hook = early arrival, composed self-contained presence. Cards 1-4: pre-event arrival gap (distributed observation), anomalous staff access (paper trail), UV residue on her person (threshold-gated, smoking gun), confession (threshold-gated, deepest).
-- [Protégé](docs/characters/protege.md): Hook = visibly grieving, often near SBM. Cards 1-3: last conversation with victim, victim's confidences, discovering SBM relationship was compromised (threshold-gated).
-- [Thief](docs/characters/thief.md): Hook = out-of-place at black-tie event, gloves on too long. Cards 1-3: UV residue on gloves (Observable), theft confession + original's location (threshold-gated), Instigator commission (deeper threshold).
-- [Witness](docs/characters/witness.md): Hook = visibly drunk, near Instigator. Cards 1-3: memory gap, pocketed document (Observable), break-in confession (threshold-gated).
-- [Latecomer](docs/characters/latecomer.md): Hook = unsocial, watchful, asking about victim. Cards 1-3: distributed observation of asking, time-of-death anchor (threshold-gated), intent + Ashford sympathy (threshold-gated).
-- [Anchor](docs/characters/anchor.md): Hook = observed in private last conversation with victim. Cards 1-3: the file the victim transferred (Observable), physical asset paper trail (Observable), choice between Reporter and Researcher (threshold-gated, player agency moment).
-
-**Locations:**
-- [`docs/locations.md`](docs/locations.md): 5 locations × 3-6 cards each. Locations 1-5 fully drafted with access tiers and cross-pointers. ~22 Observable cards.
+**PDF pipeline:** `python scripts/md_to_pdf.py` regenerates every PDF in `docs/production/pdfs/{packets,props,cards,reference,gm}/`. Re-run any time markdown sources change.
 
 ---
 
-## WHAT STILL NEEDS TO BE DESIGNED
+## WHAT REMAINS — operational only
 
-- [ ] Review pass over the 10 character decks drafted in this session (Partner, Fraudster, Researcher, Reporter, Protector, Protégé, Thief, Witness, Latecomer, Anchor) plus consistency check across all 16
-- [ ] All character names (victim, 16 solvers, ancestors — William is locked as Ashford first name; surname + everyone else placeholder)
-- [ ] **Placeholder-replacement pass for clue cards:** character names are now locked (see [`docs/story_bible.md`](docs/story_bible.md) CHARACTER NAMES section). Clue card text and packet content still uses `THE PROTECTOR` style throughout the GM-side files; this needs to be replaced with actual names when generating player-facing packets.
-- [x] ~~Museum and foundation name~~ — locked: The Crestline Museum / The Crestline Foundation
-- [ ] Physical form of memorial artifact
-- [x] ~~Locket inscription year (Heir Card 3)~~ — locked: 1887 (William's actual death 1908; falsified death 1882)
-- [x] ~~Cipher design — business name encoded, owner identity discovered through play~~ — locked: Aldridge & Co., owner = THE STEWARD
-- [x] ~~Precise action point counts per player~~ — locked: 4 APs per player, 1 per 30-min Phase 2 window, accumulating
-- [x] ~~Thief's cover story~~ — locked: freelance auction-house specialist / fine-art appraiser, board-member professional contact
-- [ ] Performer character designs (2 slots)
-- [ ] Safety tool specifics (see [`docs/casting.md`](docs/casting.md) for the safety framework)
-- [x] ~~Game run sheet / GM guide~~ — drafted: see [`docs/gm_run_sheet.md`](docs/gm_run_sheet.md)
-- [ ] Individual player-facing packets (distinct from the GM-side character files)
-- [ ] Prop list and production plan
-- [ ] Invitation and player briefing materials
+- [ ] Print all PDFs at appropriate quantities (one per player for packets, room copies for handouts)
+- [ ] Print test on one PDF first to verify margins/page-breaks/typography on your printer
+- [ ] Print and cut AP tokens, Hot Seat tokens, prop replacement cards (user is replacing physical props with printout cards)
+- [ ] Run pre-game briefing conversations with Chloe, Michelle, Rose (and the rest of the list per `pre_game_briefings.md`)
+- [ ] Stage the venue: forced-lock office door, chemical storage cabinet, framed founding photograph in east corridor, centrepiece display with replica, body in small reading room, sealed prop documents at their respective locations
+- [ ] Day-of: distribute packets, walk through rules + safety briefing, set the scene, cue the start of Phase 1
+
+**Design state (locked):** all character names, the museum + foundation names, the locket inscription year (1887), the cipher (Aldridge & Co. → Helen Ashby), AP economy (4 per player), the Thief's cover, the run sheet, all 16 packets, the prop documents, the cards reference. Nothing in the design layer requires further decision.
 
 ---
 

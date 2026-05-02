@@ -273,7 +273,13 @@ def main() -> int:
     # All-cards reference -> cards/  (uses scissor-friendly CSS)
     jobs.append((project_root / "docs" / "production" / "all_cards_reference.md", cards_out, CARDS_CSS))
 
-    # GM-side -> gm/
+    # GM-side production docs (briefings, timeline, cue cards) -> gm/
+    for fname in ("pre_game_briefings.md", "gm_timeline_cheatsheet.md", "gm_cue_cards.md"):
+        path = project_root / "docs" / "production" / fname
+        if path.exists():
+            jobs.append((path, gm_out, CSS))
+
+    # GM-side reference docs -> gm/
     for fname in ("story_bible.md", "information_web.md", "locations.md", "gm_run_sheet.md", "casting.md"):
         jobs.append((project_root / "docs" / fname, gm_out, CSS))
 

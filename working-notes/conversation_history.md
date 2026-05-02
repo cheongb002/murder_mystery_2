@@ -365,3 +365,37 @@ Deck cards should be evidential, not psychological. Concrete objects, observable
 - [ ] Individual character packets (the actual writing)
 - [ ] Prop list and production plan
 - [ ] Invitation and player briefing materials
+
+---
+
+## PHASE 13 — PRODUCTION LAYER
+
+*All design questions resolved. Production artifacts generated, audited, and distributed.*
+
+### Player-facing artifacts produced
+- **16 character packets** drafted, polished, and distributed to players. Each ~5–7 pages: bio, costume, Tonight, timeline (where applicable), cards, voluntary disclosure, rules, safety tools.
+- **Player intro handout** — rules, two-phase economy, safety tools, vote structure.
+- **Master Roleplay Prompts table** — Phase 1 mingling reference, every character + Free Hook in one page.
+- **Cast list** — name-only player-to-character mapping.
+- **All-cards reference** — every character + location card in one printable, scissor-cuttable document.
+- **8 prop documents** — cipher fragments (Beatrice's transaction log, Rachel's whistleblower list, Felix's research paper), Albie's pocketed lineage chart, Edward's half-finished letter to Marcus, Edward's notebook, Aldridge & Co. registration, calendar/correspondence release.
+
+### GM-side production artifacts
+- **Pre-game briefing scripts** for the 10 emotionally-loaded roles (Chloe, Michelle, Rose, Simone, Atharva, Michael C., Morgan, Samantha, Sam, Sydney).
+- **Timeline cheat-sheet** — chronological one-page reference of all 16 character timelines.
+- **GM cue cards** — exact phrasing for every designed beat (T=25 cue, T=30 body discovery, T=50 UV scan, T=75 calendar release, T=105 original artifact, T=130 confrontation pressure, vote, debrief).
+
+### Quality passes done
+- **Metainfo leak audit:** 12 fixes across 7 packets (poisoning/embezzlement/family-secret references in framing sections that pre-told card content).
+- **Working-title substitution:** all-caps and sentence-case role labels (THE PROTECTOR, the Chemist, etc.) replaced with character names across player-facing docs. Idempotent script at `scripts/substitute_working_titles.py`.
+- **Cross-character consistency check:** all 16 timelines audited for overlap conflicts. Clean.
+- **Card audit:** every threshold-gated card verified to add substantive new content (not just reactive confirmation). One card reworked: Olivia's Card 3, replaced reactive psychological closure with new content (Edward's last-weeks documentation pattern + observation of Beatrice/board recruitment).
+- **Margot's deck restructured** to 4 cards (added a non-UV-gated entry-point Card 1 so investigators get traction on her without needing UV first). Numbering and cross-references corrected throughout.
+
+### Tooling
+- `scripts/md_to_pdf.py` — convert all production markdown to styled PDFs via Edge headless. Uses `markdown` library + custom CSS. Output in `docs/production/pdfs/{packets,props,cards,reference,gm}/`.
+- `scripts/build_all_cards.py` — extract and reformat character + location cards into the all-cards reference. Handles the `md_in_html` quirks (markdown="1" attribute, blank-line-before-list rules) so bullets render properly inside card frames.
+- `scripts/substitute_working_titles.py` — one-shot substitution pass.
+
+### Remaining work
+Operational only — printing, prop assembly, pre-game briefings, venue staging. Design layer is sealed.
