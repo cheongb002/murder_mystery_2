@@ -270,8 +270,11 @@ def main() -> int:
     for fname in ("player_intro.md", "master_roleplay_prompts.md", "cast_list.md"):
         jobs.append((project_root / "docs" / "production" / fname, ref_out, CSS))
 
-    # All-cards reference -> cards/  (uses scissor-friendly CSS)
+    # All-cards reference + investigator handouts -> cards/  (use scissor-friendly CSS)
     jobs.append((project_root / "docs" / "production" / "all_cards_reference.md", cards_out, CARDS_CSS))
+    investigator_cards = project_root / "docs" / "production" / "investigator_cards.md"
+    if investigator_cards.exists():
+        jobs.append((investigator_cards, cards_out, CARDS_CSS))
 
     # GM-side production docs (briefings, timeline, cue cards) -> gm/
     for fname in ("pre_game_briefings.md", "gm_timeline_cheatsheet.md", "gm_cue_cards.md"):
