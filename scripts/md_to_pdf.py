@@ -279,7 +279,24 @@ p { margin: 0.5em 0; }
 </style>
 """
 
-def convert(md_path: Path, output_dir: Path, css: str = CSS) -> tuple[Path, int]:
+import time
+
+
+class PdfWriteError(RuntimeError):
+    """Raised when a PDF cannot be written reliably (file locked, Edge failed silently, etc.)."""
+
+
+def convert(md_path: Path, output_dir: Path, css: str = CSS) -> Path:
+    """Render a markdown file to PDF via Edge headless.
+
+    Hardened against silent failures:
+    1. The destination PDF is removed before invoking Edge. If the existing file
+       is held open by a viewer, the unlink fails with a clear error — better
+       than letting Edge appear to succeed while writing nothing.
+    2. After Edge returns, the script verifies the PDF actually exists, is non-
+       empty, and was written within the last few minutes (mtime check).
+    3. Any of those checks failing raises PdfWriteError with a specific message.
+    """
     md_text = md_path.read_text(encoding="utf-8")
     html_body = markdown.markdown(
         md_text,
@@ -294,8 +311,22 @@ def convert(md_path: Path, output_dir: Path, css: str = CSS) -> tuple[Path, int]
     html_tmp.write_text(html, encoding="utf-8")
 
     pdf_path = output_dir / (md_path.stem + ".pdf")
-    file_url = "file:///" + str(html_tmp.absolute()).replace("\\", "/").replace(" ", "%20")
 
+    # Pre-clean: try to unlink the existing PDF. If it's held open by a viewer,
+    # this raises PermissionError on Windows ('Device or resource busy') —
+    # surface it before invoking Edge.
+    if pdf_path.exists():
+        try:
+            pdf_path.unlink()
+        except OSError as e:
+            html_tmp.unlink(missing_ok=True)
+            raise PdfWriteError(
+                f"cannot remove existing {pdf_path.name} -- file is held open "
+                f"(close any PDF viewer that has it open and re-run): {e}"
+            ) from e
+
+    file_url = "file:///" + str(html_tmp.absolute()).replace("\\", "/").replace(" ", "%20")
+    invocation_time = time.time()
     cmd = [
         EDGE,
         "--headless=new",
@@ -306,7 +337,35 @@ def convert(md_path: Path, output_dir: Path, css: str = CSS) -> tuple[Path, int]
     ]
     result = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
     html_tmp.unlink(missing_ok=True)
-    return pdf_path, result.returncode
+
+    # Post-write verification: did Edge actually produce the PDF?
+    if not pdf_path.exists():
+        raise PdfWriteError(
+            f"{pdf_path.name} was not created (Edge exit {result.returncode}). "
+            f"stderr: {result.stderr.strip()[:300] or '(empty)'}"
+        )
+    size = pdf_path.stat().st_size
+    if size == 0:
+        raise PdfWriteError(
+            f"{pdf_path.name} is empty (0 bytes). Edge exit {result.returncode}."
+        )
+    mtime = pdf_path.stat().st_mtime
+    if mtime < invocation_time - 1:  # 1s tolerance for filesystem clock skew
+        raise PdfWriteError(
+            f"{pdf_path.name} was not actually overwritten -- mtime "
+            f"({time.ctime(mtime)}) predates the Edge invocation "
+            f"({time.ctime(invocation_time)}). The previous content may still "
+            "be on disk; close any viewer that has it open and re-run."
+        )
+    if result.returncode != 0:
+        # Edge sometimes succeeds at writing the PDF but exits non-zero due to
+        # benign issues (font warnings etc.). Note it but don't fail.
+        print(
+            f"    [warn] {pdf_path.name}: Edge exited {result.returncode} but "
+            f"the PDF was written ({size} bytes). stderr: "
+            f"{result.stderr.strip()[:200] or '(empty)'}"
+        )
+    return pdf_path
 
 
 def main() -> int:
@@ -359,7 +418,7 @@ def main() -> int:
     for fname in ("story_bible.md", "information_web.md", "locations.md", "gm_run_sheet.md", "casting.md"):
         jobs.append((project_root / "docs" / fname, gm_out, CSS))
 
-    failures: list[str] = []
+    failures: list[tuple[str, str]] = []
     last_dir: Path | None = None
     for md_path, out_dir, css in jobs:
         if not md_path.exists():
@@ -368,16 +427,20 @@ def main() -> int:
         if out_dir != last_dir:
             print(f"\n[{out_dir.relative_to(pdfs_root) if out_dir != pdfs_root else 'root'}]")
             last_dir = out_dir
-        pdf_path, code = convert(md_path, out_dir, css)
-        status = "ok" if code == 0 else f"FAIL exit={code}"
-        print(f"  {md_path.name:32s} -> {pdf_path.name:32s} [{status}]")
-        if code != 0:
-            failures.append(md_path.name)
+        try:
+            pdf_path = convert(md_path, out_dir, css)
+        except PdfWriteError as e:
+            print(f"  {md_path.name:32s} -> [FAIL] {e}", file=sys.stderr)
+            failures.append((md_path.name, str(e)))
+        else:
+            print(f"  {md_path.name:32s} -> {pdf_path.name:32s} [ok]")
 
     print()
     print(f"Generated {len(jobs) - len(failures)}/{len(jobs)} PDFs in {pdfs_root}")
     if failures:
-        print(f"Failures: {failures}")
+        print(f"\n{len(failures)} PDF(s) failed:", file=sys.stderr)
+        for name, err in failures:
+            print(f"  {name}: {err}", file=sys.stderr)
         return 1
     return 0
 
