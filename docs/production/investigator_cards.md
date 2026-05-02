@@ -815,7 +815,9 @@ The centrepiece artifact on display is a replica, not the original. The replicat
 
 *Observable · Access: Staff/board*
 
-The exhibition floor's staff incident log notes an unfamiliar person near the centrepiece approximately fifteen minutes before the floor opened to guests. Description: formal dress, unhurried, no obvious task. No action was taken. Timestamp: ~6:45-6:55pm.
+The exhibition floor's staff incident log includes two relevant entries from the evening:
+- **~6:45–6:55pm:** an unfamiliar person observed near the centrepiece approximately fifteen minutes before the floor opened to guests. Description: formal dress, unhurried, no obvious task. No action was taken.
+- **~7:05pm:** Edward Whitfield gave his customary brief remarks at the centrepiece display when the ball opened — hand resting on the case as he spoke. Recorded as standard donor-anniversary protocol. Multiple staff and guests were present and would have witnessed the moment.
 
 </div>
 
@@ -855,7 +857,7 @@ The small room's door was found ajar when Felix Bramwell arrived to find the bod
 
 *Observable · Access: Investigative (GM-controlled)*
 
-The victim's body is in the small room, positioned with care, no signs of struggle. Expression is not fearful — a man who declined rather than fell. Under UV light, his fingertips show contact-poison residue — same pattern as the centrepiece display case.
+The victim's body is in the small room, positioned with care, no signs of struggle. Expression is not fearful — a man who declined rather than fell. Under UV light, his right hand shows contact-poison residue — concentrated on the palm and the inside of the fingers, in a pattern consistent with resting his hand on a horizontal coated surface for a brief moment. The residue matches the application zone on the centrepiece display case (cross-reference Location 3 Card 1): the sources are linked. He touched the case where the poison had been applied; the contact transferred the compound to him.
 
 </div>
 
