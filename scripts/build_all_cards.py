@@ -86,7 +86,7 @@ def reformat_card_section(section: str, character_name: str) -> str:
         )
         # Strip trailing standalone '---' separator lines (they become ugly <hr> inside card frames)
         block = re.sub(r"\n\s*---\s*$", "", block.strip())
-        out_blocks.append(f'<div class="card">\n\n{block}\n\n</div>')
+        out_blocks.append(f'<div class="card" markdown="1">\n\n{block}\n\n</div>')
     return "\n\n".join(out_blocks)
 
 
@@ -103,7 +103,7 @@ def reformat_locations_section(section: str) -> str:
 
     def flush_card() -> None:
         if current_card_lines:
-            out_lines.append('<div class="card">')
+            out_lines.append('<div class="card" markdown="1">')
             out_lines.append("")
             out_lines.extend(current_card_lines)
             out_lines.append("")

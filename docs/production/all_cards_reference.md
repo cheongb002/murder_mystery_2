@@ -10,7 +10,7 @@
 
 ### Adrian Pemberton
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Adrian Pemberton — Card 1 — Quiet investigation of your own workplace
 **Type:** Elicited
@@ -27,7 +27,7 @@
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Adrian Pemberton — Card 2 — Domain expertise: identifying the compound
 **Type:** Elicited
@@ -46,7 +46,7 @@
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Adrian Pemberton — Card 3 — Previous murder participation (threshold-gated, deepest)
 **Type:** Elicited
@@ -71,7 +71,7 @@
 
 ### Albie Finch
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Albie Finch — Card 1 — Memory gap covering the critical window
 **Type:** Elicited
@@ -88,7 +88,7 @@
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Albie Finch — Card 2 — The pocketed document
 **Type:** Observable (the document is on your person)
@@ -105,7 +105,7 @@ If they ask you what it is, you can describe finding it without remembering when
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Albie Finch — Card 3 — The break-in confession (threshold-gated, deepest)
 **Type:** Elicited
@@ -129,7 +129,7 @@ If they ask you what it is, you can describe finding it without remembering when
 
 ### Beatrice Ellis
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Beatrice Ellis — Card 1 — The folder Edward transferred
 **Type:** Observable
@@ -144,7 +144,7 @@ Edward's instruction was specific: keep it safe, don't open it, deny having it i
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Beatrice Ellis — Card 2 — The antique brooch (paper trail; requires board access)
 **Type:** Observable
@@ -159,7 +159,7 @@ You did not know this. You wear the brooch tonight, pinned to your formal attire
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Beatrice Ellis — Card 3 — The choice between the Reporter and the Researcher (threshold-gated)
 **Type:** Elicited
@@ -183,7 +183,7 @@ You did not know this. You wear the brooch tonight, pinned to your formal attire
 
 ### Cordelia Vance
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Cordelia Vance — Card 1 — Asking the wrong questions
 **Type:** Observable (distributed)
@@ -194,7 +194,7 @@ The questions are not those of someone investigating a murder. They are those of
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Cordelia Vance — Card 2 — The break-in and the commission (threshold-gated)
 **Type:** Elicited
@@ -219,7 +219,7 @@ The questions are not those of someone investigating a murder. They are those of
 
 ### Daniel Ashford
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Daniel Ashford — Card 1 — Examining the family photograph
 **Type:** Observable
@@ -232,7 +232,7 @@ If allowed to examine the photograph you carry closely, the investigator sees:
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Daniel Ashford — Card 2 — Edward's oblique warning
 **Type:** Elicited
@@ -249,7 +249,7 @@ If allowed to examine the photograph you carry closely, the investigator sees:
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Daniel Ashford — Card 3 — Original correspondence from Edward
 **Type:** Elicited / Observable (you brought letters tonight)
@@ -267,7 +267,7 @@ If allowed to examine the photograph you carry closely, the investigator sees:
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Daniel Ashford — Card 4 — The full Ashford family history (threshold-gated, deepest)
 **Type:** Elicited
@@ -292,7 +292,7 @@ If allowed to examine the photograph you carry closely, the investigator sees:
 
 ### Diana Marlowe
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Diana Marlowe — Card 1 — Pre-event arrival
 **Type:** Observable
@@ -303,7 +303,7 @@ The investigator notices, on talking with reception staff or other early arrival
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Diana Marlowe — Card 2 — UV residue on your person (threshold-gated)
 **Type:** Observable
@@ -320,7 +320,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Diana Marlowe — Card 3 — Confession (threshold-gated, deepest)
 **Type:** Elicited
@@ -344,7 +344,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 
 ### Felix Bramwell
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Felix Bramwell — Card 1 — Finding the body
 **Type:** Elicited
@@ -363,7 +363,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Felix Bramwell — Card 2 — The suppressed paper and provenance findings
 **Type:** Elicited
@@ -382,7 +382,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Felix Bramwell — Card 3 — The compromised funding (threshold-gated, deepest)
 **Type:** Elicited
@@ -405,7 +405,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 
 ### Helen Ashby
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Helen Ashby — Card 1 — The unfamiliar woman near the centrepiece
 **Type:** Elicited
@@ -422,7 +422,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Helen Ashby — Card 2 — Institutional knowledge
 **Type:** Elicited
@@ -439,7 +439,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Helen Ashby — Card 3 — Willful ignorance (threshold-gated)
 **Type:** Elicited
@@ -460,7 +460,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Helen Ashby — Card 4 — Aldridge & Co. (threshold-gated)
 **Type:** Elicited
@@ -485,7 +485,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 
 ### Jonathan Holst
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Jonathan Holst — Card 1 — Steering Olivia
 **Type:** Observable (distributed)
@@ -496,7 +496,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Jonathan Holst — Card 2 — The arrangement and the burial (threshold-gated)
 **Type:** Elicited
@@ -521,7 +521,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 
 ### Marcus Calder
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Marcus Calder — Card 1 — Examining the centrepiece (replica identification)
 **Type:** Observable / Elicited
@@ -539,7 +539,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Marcus Calder — Card 2 — Suspicion of Diana's past
 **Type:** Elicited
@@ -557,7 +557,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Marcus Calder — Card 3 — The fraud (threshold-gated)
 **Type:** Elicited
@@ -581,7 +581,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 
 ### Margaret Holroyd
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Margaret Holroyd — Card 1 — Old service to the Crestlines
 **Type:** Elicited
@@ -599,7 +599,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Margaret Holroyd — Card 2 — A theft commissioned tonight
 **Type:** Elicited
@@ -617,7 +617,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Margaret Holroyd — Card 3 — The family history (threshold-gated, deepest)
 **Type:** Elicited
@@ -642,7 +642,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 
 ### Margot Ridley
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Margot Ridley — Card 1 — Out-of-place at the ball
 **Type:** Observable
@@ -656,7 +656,7 @@ You handle this card with mild affront if pushed: *"I'm here as a working profes
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Margot Ridley — Card 2 — UV residue on your gloves
 **Type:** Observable
@@ -672,7 +672,7 @@ This card also fires your first threshold pressure — you realize you're implic
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Margot Ridley — Card 3 — Theft confession and the original's location (threshold-gated)
 **Type:** Elicited
@@ -694,7 +694,7 @@ This card also fires your first threshold pressure — you realize you're implic
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Margot Ridley — Card 4 — The Instigator's commission (deeper threshold)
 **Type:** Elicited
@@ -717,7 +717,7 @@ This card also fires your first threshold pressure — you realize you're implic
 
 ### Olivia Tremaine
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Olivia Tremaine — Card 1 — Last conversation with Edward
 **Type:** Elicited
@@ -735,7 +735,7 @@ This card also fires your first threshold pressure — you realize you're implic
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Olivia Tremaine — Card 2 — Edward's confidences
 **Type:** Elicited
@@ -753,7 +753,7 @@ This card also fires your first threshold pressure — you realize you're implic
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Olivia Tremaine — Card 3 — What Edward was doing in his last weeks (threshold-gated, deepest)
 **Type:** Elicited
@@ -776,7 +776,7 @@ This card also fires your first threshold pressure — you realize you're implic
 
 ### Owen Hargrove
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Owen Hargrove — Card 1 — Asking about Edward earlier
 **Type:** Observable (distributed)
@@ -787,7 +787,7 @@ The pattern is observable to investigators who compare notes. You do not know th
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Owen Hargrove — Card 2 — Time of death anchor (threshold-gated)
 **Type:** Elicited
@@ -809,7 +809,7 @@ The pattern is observable to investigators who compare notes. You do not know th
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Owen Hargrove — Card 3 — Intent and James (threshold-gated, deepest)
 **Type:** Elicited
@@ -833,7 +833,7 @@ The pattern is observable to investigators who compare notes. You do not know th
 
 ### Rachel Donovan
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Rachel Donovan — Card 1 — Connection to the whistleblower
 **Type:** Elicited
@@ -851,7 +851,7 @@ The pattern is observable to investigators who compare notes. You do not know th
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Rachel Donovan — Card 2 — What the materials broadly contain
 **Type:** Elicited
@@ -870,7 +870,7 @@ The pattern is observable to investigators who compare notes. You do not know th
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Rachel Donovan — Card 3 — The whistleblower's evidence: Diana Marlowe at the previous murder (threshold-gated)
 **Type:** Elicited
@@ -900,7 +900,7 @@ You don't need every one — any combination that adds up to publishable verific
 
 ### Theodore Crestline
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Theodore Crestline — Card 1 — The locket
 **Type:** Observable
@@ -911,7 +911,7 @@ You wear a locket on a long chain. They notice it: small, period-Victorian, clea
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Theodore Crestline — Card 2 — Your grandmother's deathbed name
 **Type:** Elicited
@@ -929,7 +929,7 @@ You wear a locket on a long chain. They notice it: small, period-Victorian, clea
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### Theodore Crestline — Card 3 — A half-memory of a woman from years ago
 **Type:** Elicited
@@ -959,7 +959,7 @@ You don't know what your contribution means. Other people in the room may. That'
 
 *Staff access. Restricted. Two unrelated visits left distinct evidence.*
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 1 (THE STORAGE ROOM) — Card 1 — The missing vial
 
@@ -969,7 +969,7 @@ A vial of **Veratrine-D** is missing from the chemical storage cabinet. The most
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 1 (THE STORAGE ROOM) — Card 2 — UV trace at the chemical storage cabinet
 
@@ -979,7 +979,7 @@ Examined under UV light, the storage cabinet's exterior shows residue traces con
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 1 (THE STORAGE ROOM) — Card 3 — Disturbed filing area (separate disturbance)
 
@@ -989,7 +989,7 @@ The filing cabinets at the opposite end of the storage room have been recently a
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 1 (THE STORAGE ROOM) — Card 4 — Staff witness account
 
@@ -1009,7 +1009,7 @@ A junior staff member can describe seeing two separate visitors enter the storag
 *Administrative. Site of the break-in.*
 *Staff/board access; guests must negotiate persuasion to enter.*
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) — Card 1 — The forced lock
 
@@ -1019,7 +1019,7 @@ The office door's lock has been forced — scratch marks around the keyhole, a b
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) — Card 2 — Sequential gap in financial files
 
@@ -1029,7 +1029,7 @@ The victim kept numbered financial files in continuous sequence. A specific sect
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) — Card 3 — A remaining financial document
 
@@ -1039,7 +1039,7 @@ One financial document survived the search — confirms the victim was running a
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) — Card 4 — The half-finished letter
 
@@ -1051,7 +1051,7 @@ A draft letter on the desk, never sent, dated the morning of the ball. Clinical 
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) — Card 5 — The Witness's pocketed document (if recovered)
 
@@ -1070,7 +1070,7 @@ A loose document the Witness took during the break-in without understanding its 
 
 *Public, central, high visibility. Three operations overlapped here in the critical window.*
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 3 (THE EXHIBITION FLOOR) — Card 1 — UV residue patterns on the display case
 
@@ -1083,7 +1083,7 @@ The two patterns can be distinguished by anyone with forensic-chemistry expertis
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 3 (THE EXHIBITION FLOOR) — Card 2 — The replica centrepiece
 
@@ -1093,7 +1093,7 @@ The centrepiece artifact on display is a replica, not the original. The replicat
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 3 (THE EXHIBITION FLOOR) — Card 3 — Staff incident log note
 
@@ -1113,7 +1113,7 @@ The exhibition floor's staff incident log notes an unfamiliar person near the ce
 *Semi-public. The founding photograph hangs here. The victim died in the small room at the corridor's far end.*
 *The corridor is publicly accessible. The small room was sealed after body discovery; access is GM-controlled investigative access.*
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 4 (THE EAST CORRIDOR + SMALL ROOM) — Card 1 — The founding photograph (close examination)
 
@@ -1123,7 +1123,7 @@ The framed founding photograph in the corridor depicts the Crestline Grandfather
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 4 (THE EAST CORRIDOR + SMALL ROOM) — Card 2 — The hurry observation
 
@@ -1133,7 +1133,7 @@ A character (a guest, a staff member who was nearby) observed someone moving thr
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 4 (THE EAST CORRIDOR + SMALL ROOM) — Card 3 — The ajar door
 
@@ -1143,7 +1143,7 @@ The small room's door was found ajar when THE RESEARCHER arrived to find the bod
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 4 (THE EAST CORRIDOR + SMALL ROOM) — Card 4 — The body and UV residue
 
@@ -1153,7 +1153,7 @@ The victim's body is in the small room, positioned with care, no signs of strugg
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 4 (THE EAST CORRIDOR + SMALL ROOM) — Card 5 — The victim's notebook
 
@@ -1181,7 +1181,7 @@ The transfer to THE ANCHOR is absent from completed entries — final action nev
 *Public-facing. The paper trail lives here.*
 *Card-level access tiers vary; see each card.*
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 1 — Guest register
 
@@ -1194,7 +1194,7 @@ Arrival times for all guests. Notable entries:
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 2 — Staff incident log (pre-opening)
 
@@ -1204,7 +1204,7 @@ A handwritten staff note. Unfamiliar person observed near the centrepiece approx
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 3 — Restricted area access logs (critical window)
 
@@ -1219,7 +1219,7 @@ Cross-referencing this with other cards is required to interpret. The courtesy-a
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 4 — Instigator's access revocation
 
@@ -1229,7 +1229,7 @@ A formal administrative record. THE INSTIGATOR's authorized access to the victim
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 5 — Personal grants to THE PROTÉGÉ
 
@@ -1239,7 +1239,7 @@ Records of several modest grants and professional-development awards routed to T
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 6 — Reception desk staff observations
 
@@ -1252,7 +1252,7 @@ Three observations available to any investigator who specifically approaches and
 
 </div>
 
-<div class="card">
+<div class="card" markdown="1">
 
 #### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 7 — Vendor registration records (Aldridge & Co.)
 
