@@ -14,6 +14,78 @@ import markdown
 
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 
+HANDOUT_CARDS_CSS = """
+<style>
+@page { size: letter portrait; margin: 0.35in; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 8pt;
+  line-height: 1.28;
+  color: #111;
+  margin: 0;
+}
+h1 {
+  font-size: 18pt;
+  text-align: center;
+  margin: 0.4in 0 0.15in 0;
+  letter-spacing: 0.04em;
+}
+h1 + p {
+  text-align: center;
+  font-style: italic;
+  font-size: 9pt;
+  color: #555;
+  max-width: 5.5in;
+  margin: 0 auto 0.3in auto;
+}
+h2 {
+  font-size: 13pt;
+  text-align: center;
+  margin: 0.2in 0 0.15in 0;
+  padding: 0.15em 0;
+  border-top: 1.5px solid #222;
+  border-bottom: 1.5px solid #222;
+  letter-spacing: 0.05em;
+  page-break-before: always;
+  page-break-after: avoid;
+}
+h2:first-of-type { page-break-before: auto; }
+h2 + p { display: none; }
+h4 {
+  font-size: 8.5pt;
+  margin: 0 0 0.12em 0;
+  font-weight: bold;
+  border-bottom: 1px dotted #888;
+  padding-bottom: 0.1em;
+  line-height: 1.18;
+  color: #000;
+}
+strong { color: #000; }
+em { color: #444; font-size: 7.5pt; }
+ul, ol { margin: 0.1em 0 0.1em 0.85em; padding-left: 0.35em; }
+li { margin-bottom: 0.02em; line-height: 1.25; font-size: 7.5pt; }
+p { margin: 0.1em 0; }
+hr { display: none; }
+
+.card {
+  display: inline-block;
+  width: 3.75in;
+  height: 3.35in;
+  margin: 0 0.05in 0.07in 0;
+  padding: 0.13in 0.16in 0.1in 0.16in;
+  border: 1.2px solid #1a1a1a;
+  border-radius: 3px;
+  background: white;
+  vertical-align: top;
+  box-sizing: border-box;
+  overflow: hidden;
+  page-break-inside: avoid;
+}
+.card:nth-of-type(2n) { margin-right: 0; }
+.card:nth-of-type(6n) { page-break-after: always; }
+</style>
+"""
+
 CARDS_CSS = """
 <style>
 @page { size: letter; margin: 0.4in; }
@@ -270,11 +342,12 @@ def main() -> int:
     for fname in ("player_intro.md", "master_roleplay_prompts.md", "cast_list.md"):
         jobs.append((project_root / "docs" / "production" / fname, ref_out, CSS))
 
-    # All-cards reference + investigator handouts -> cards/  (use scissor-friendly CSS)
+    # All-cards reference -> cards/  (scissor-friendly, full content for GM)
     jobs.append((project_root / "docs" / "production" / "all_cards_reference.md", cards_out, CARDS_CSS))
+    # Investigator handout cards -> cards/  (6-per-page portrait, condensed)
     investigator_cards = project_root / "docs" / "production" / "investigator_cards.md"
     if investigator_cards.exists():
-        jobs.append((investigator_cards, cards_out, CARDS_CSS))
+        jobs.append((investigator_cards, cards_out, HANDOUT_CARDS_CSS))
 
     # GM-side production docs (briefings, timeline, cue cards) -> gm/
     for fname in ("pre_game_briefings.md", "gm_timeline_cheatsheet.md", "gm_cue_cards.md"):

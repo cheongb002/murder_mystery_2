@@ -411,49 +411,60 @@ def is_threshold(parsed: dict) -> bool:
     return parsed.get("threshold") is not None or "threshold-gated" in parsed.get("type", "").lower()
 
 
+def clean_title(title: str) -> str:
+    """Strip verbose qualifiers from card titles since the type line already shows them."""
+    title = re.sub(r"\s*\(threshold-gated[^)]*\)\s*$", "", title).strip()
+    title = re.sub(r"\s*\(deepest\)\s*$", "", title).strip()
+    title = re.sub(r"\s*\(deeper threshold\)\s*$", "", title).strip()
+    title = re.sub(r"\s*\(if applicable\)\s*$", "", title).strip()
+    return title
+
+
 def make_character_investigator_card(parsed: dict, character: str) -> str:
-    """Build the investigator-perspective card for a character-held clue."""
+    """Build the investigator-perspective card for a character-held clue.
+
+    Visually condensed (small font, tight padding via CSS) but content is preserved
+    in full — the goal is space efficiency, not information loss.
+    """
     out: list[str] = []
     type_label = "Elicited" if is_elicited(parsed["type"]) else "Observable"
     if is_threshold(parsed):
-        type_label += " · threshold-gated"
+        type_label += " · gated"
 
-    # Title: convert holder-second-person references in the card title.
-    title = substitute_holder_pronouns(parsed["title"], character)
+    title = substitute_holder_pronouns(clean_title(parsed["title"]), character)
 
-    out.append(f"#### {character} — Card {parsed['num']}: {title}")
+    out.append(f"#### {character} · Card {parsed['num']}: {title}")
     out.append("")
-    out.append(f"**{type_label}** · *spend 1 AP to investigate {character}*")
+    out.append(f"*{type_label}*")
     out.append("")
 
     if is_elicited(parsed["type"]):
-        # Elicited: prompt + framing direction; no content
         if parsed["trigger"]:
-            out.append(imperative_trigger(parsed["trigger"], character))
+            trigger_line = imperative_trigger(parsed["trigger"], character).replace(
+                "**Approach:** ", ""
+            )
+            out.append(trigger_line)
             out.append("")
         else:
-            out.append(f"**Approach:** open a conversation with {character} on the topic this card concerns.")
+            out.append(f"Open a conversation with {character} on the topic this card concerns.")
             out.append("")
 
         p = PRONOUNS.get(character, {"subj": "they", "obj": "them", "poss": "their"})
         if is_threshold(parsed):
             out.append(
-                f"If {character}'s threshold has fired, {p['subj']} will surface what {p['subj']} has been carrying. "
-                f"If not, {p['subj']} will deflect — and the deflection itself is information."
+                f"If {p['subj']}'s threshold has fired, {p['subj']} surfaces. Otherwise, {p['subj']} deflects."
             )
         else:
-            out.append(f"{character} will answer truthfully.")
+            out.append(f"{p['subj'].capitalize()} answers truthfully.")
 
         if parsed["framing"]:
             framing = substitute_holder_pronouns(parsed["framing"], character)
             out.append("")
-            out.append(f"*Watch for: {framing}*")
+            out.append(f"*Watch: {framing}*")
 
     else:
-        # Observable: include the observation; if there's a roleplay note, surface it as setup.
         body = extract_observable_body(parsed["body"])
         cleaned = body
-        # Strip threshold/trigger structure (private to holder)
         cleaned = re.sub(r"\*\*Threshold:\*\* .+?(?=\n\n\*\*|\Z)", "", cleaned, flags=re.DOTALL)
         cleaned = re.sub(r"\*\*Pre-threshold:\*\* .+?(?=\n\n\*\*|\Z)", "", cleaned, flags=re.DOTALL)
         cleaned = re.sub(
@@ -463,12 +474,10 @@ def make_character_investigator_card(parsed: dict, character: str) -> str:
             flags=re.DOTALL,
         )
         cleaned = re.sub(r"\*\*You must reveal:\*\* .+?(?=\n\n\*\*|\Z)", "", cleaned, flags=re.DOTALL)
-        # Convert holder-second-person references throughout
         cleaned = substitute_holder_pronouns(cleaned, character)
-        # Reframe the framing note as a "How they'll respond" line
         cleaned = re.sub(
             r"\*\*Framing:\*\* (.+?)(?=\n\n|\Z)",
-            lambda m: f"*If pushed, {character} will respond: {m.group(1).strip()}*",
+            lambda m: f"*If pushed: {m.group(1).strip()}*",
             cleaned,
             flags=re.DOTALL,
         )
@@ -477,20 +486,12 @@ def make_character_investigator_card(parsed: dict, character: str) -> str:
         p_obs = PRONOUNS.get(character, {"subj": "they", "obj": "them", "poss": "their"})
         if is_threshold(parsed):
             out.append(
-                f"*This card is threshold-gated. {character} surfaces its content only if {p_obs['poss']} "
-                f"threshold has fired; otherwise {p_obs['subj']} holds the content back and the AP is spent.*"
+                f"*Gated: surfaces only if {p_obs['poss']} threshold has fired.*"
             )
-            out.append("")
-            out.append("**If the threshold has fired, you observe:**")
-            out.append("")
-        else:
-            out.append("**You observe:**")
             out.append("")
 
         out.append(cleaned)
 
-    out.append("")
-    out.append(f"*[Return this card to {character} when the conversation is done.]*")
     return "\n".join(out)
 
 
@@ -547,21 +548,19 @@ def parse_location_cards(loc_text: str) -> list[dict]:
 
 
 def make_location_investigator_card(parsed: dict) -> str:
-    """Build the investigator-perspective card for a location-held clue."""
+    """Build the investigator-perspective card for a location-held clue.
+
+    Full content preserved; visual condensation comes from CSS.
+    """
     loc = parsed["location_label"]
     loc_name = parsed["location_name"]
 
     out: list[str] = []
-    out.append(f"#### {loc} ({loc_name}) — Card {parsed['num']}: {parsed['title']}")
+    out.append(f"#### {loc} ({loc_name}) · Card {parsed['num']}: {parsed['title']}")
     out.append("")
-    out.append(f"**Observable** · *spend 1 AP to investigate this location*")
-    out.append(f"**Access required:** {parsed['access']}")
-    out.append("")
-    out.append("**You find:**")
+    out.append(f"*Observable · Access: {parsed['access']}*")
     out.append("")
     out.append(parsed["body"])
-    out.append("")
-    out.append("*[Return this card to the GM when done.]*")
     return "\n".join(out)
 
 
@@ -582,29 +581,14 @@ def main() -> int:
     pieces.append("# Investigator Handout Cards")
     pieces.append("")
     pieces.append(
-        "*The handout deck. Each card represents one investigation an investigator can perform — "
-        "they spend an AP, take the relevant card from the holder (or the GM, for locations), play "
-        "out the scene, then return the card. Cards are designed so the **investigator** has the prompt "
-        "and what they perceive; the **holder** has the actual content in their character packet (for "
-        "Elicited cards) and surfaces it through roleplay.*"
+        "*Cards designed to be cut out and physically distributed. Each represents one "
+        "investigation: spend 1 AP, take the matching card, play the scene, return it. "
+        "Print at standard letter portrait, 6 cards per page.*"
     )
     pieces.append("")
-    pieces.append(
-        "*For threshold-gated cards: the holder decides whether their threshold has fired. If it has, "
-        "they surface the content; if not, they deflect. The investigator notices which response they "
-        "got and reads the room accordingly.*"
-    )
-    pieces.append("")
-    pieces.append("---")
-    pieces.append("")
-    pieces.append("## Part 1 — Character cards (held by characters)")
-    pieces.append("")
-    pieces.append(
-        "*Each character holds these cards in their packet. When investigated, the investigator takes the "
-        "matching handout card, the conversation plays out, and the investigator returns the card. For "
-        "Elicited cards the holder surfaces the content from their packet; for Observable cards the "
-        "investigator can read the content directly from the handout.*"
-    )
+    # PART 1 — Character cards. Cards are flat siblings (no per-character subheaders)
+    # so the 6-per-page grid layout flows continuously.
+    pieces.append("## Part 1 — Character cards")
     pieces.append("")
 
     for stem, character in sorted(CHARACTER_NAMES.items(), key=lambda x: x[1]):
@@ -614,15 +598,8 @@ def main() -> int:
         section = extract_packet_cards_section(packet_path)
         if not section:
             continue
-        # Substitute (defensive: packets should already be clean post-substitution pass)
         section = substitute_working_titles(section)
-
-        pieces.append(f"### {character}")
-        pieces.append("")
-
-        # Skip the boilerplate intro
         section = re.sub(r"^.*?(?=### Card \d+)", "", section, count=1, flags=re.DOTALL)
-        # Split into blocks
         for block in re.split(r"(?=### Card \d+ )", section):
             block = block.strip()
             if not block.startswith("### Card"):
@@ -631,34 +608,21 @@ def main() -> int:
             if not parsed:
                 continue
             card_md = make_character_investigator_card(parsed, character)
-            pieces.append(f'<div class="card" markdown="1">')
+            pieces.append('<div class="card" markdown="1">')
             pieces.append("")
             pieces.append(card_md)
             pieces.append("")
             pieces.append("</div>")
             pieces.append("")
 
-    pieces.append("---")
-    pieces.append("")
-    pieces.append("## Part 2 — Location cards (held by the GM)")
-    pieces.append("")
-    pieces.append(
-        "*The GM holds these cards. When an investigator spends an AP to investigate a location, the "
-        "GM hands them the next undrawn card; the investigator reads it, returns it. Locations do not "
-        "act; the cards are pure observation.*"
-    )
+    pieces.append("## Part 2 — Location cards")
     pieces.append("")
 
     loc_text = LOCATIONS.read_text(encoding="utf-8")
     loc_text = substitute_working_titles(loc_text)
     location_cards = parse_location_cards(loc_text)
 
-    current_loc_label: str | None = None
     for parsed in location_cards:
-        if parsed["location_label"] != current_loc_label:
-            pieces.append(f"### {parsed['location_label']} — {parsed['location_name']}")
-            pieces.append("")
-            current_loc_label = parsed["location_label"]
         card_md = make_location_investigator_card(parsed)
         pieces.append('<div class="card" markdown="1">')
         pieces.append("")
