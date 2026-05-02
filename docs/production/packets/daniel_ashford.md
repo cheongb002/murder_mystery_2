@@ -140,7 +140,7 @@ If allowed to examine the photograph you carry closely, the investigator sees:
 ### Card 4 — The full Ashford family history (threshold-gated, deepest)
 **Type:** Elicited
 
-**Threshold:** when you have proof of the family secret, not just leads. Triggers: examining the original artifact's inscription (which surfaces post-Margot's threshold); seeing Felix Bramwell's full provenance documentation; assembled evidence (photograph match + Reporter's whistleblower materials + the Heir's grandmother fragment) that closes the chain.
+**Threshold:** when you have proof of the family secret, not just leads. Triggers: examining the original artifact's inscription (which surfaces post-Margot's threshold); seeing Felix Bramwell's full provenance documentation; assembled evidence (photograph match + Reporter's whistleblower materials + Theodore Crestline's grandmother fragment) that closes the chain.
 
 **Pre-threshold:** if drawn before the trigger fires, share fragments. *"My family carried a story about an ancestor who was chosen, and then erased."* You don't go deeper without proof; you've been trained by your family's silences. The investigator's AP is spent; the deeper content is held until the threshold fires.
 

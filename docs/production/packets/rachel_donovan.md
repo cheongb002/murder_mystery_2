@@ -112,7 +112,7 @@ If your deck runs out for an investigator, tell them — the AP is refunded.
 - You had a source named James Pendle who contacted you eleven years ago — a whistleblower investigating something significant.
 - He sent you materials, then went silent. He never came back.
 - You've been sitting on those materials because you couldn't verify what they contained.
-- James had also been in contact with other people in this room — specifically Adrian Pemberton (the Chemist), and possibly Owen Hargrove, who was a friend of James's outside the journalism world.
+- James had also been in contact with other people in this room — specifically Adrian Pemberton, and possibly Owen Hargrove, who was a friend of James's outside the journalism world.
 - You don't reveal what's IN the materials yet — only that they exist.
 
 **Framing:** professional restraint. *"I have what they sent. I'm not ready to talk about specifics."* You're not lying; you're declining to publish unverified material.

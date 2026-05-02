@@ -124,7 +124,7 @@ If your deck runs out for an investigator, tell them — the AP is refunded.
 ### Card 3 — Previous murder participation (threshold-gated, deepest)
 **Type:** Elicited
 
-**Threshold:** when self-preservation flips — when staying quiet has become more dangerous than controlled disclosure. Triggers: the UV evidence on the body and surfaces has been publicly identified as Veratrine-D AND investigators are zeroing in on you as a person of access; OR explicit framing pressure (someone publicly suggests you did it); OR the Reporter releases evidence placing the woman from the previous murder in this room.
+**Threshold:** when self-preservation flips — when staying quiet has become more dangerous than controlled disclosure. Triggers: the UV evidence on the body and surfaces has been publicly identified as Veratrine-D AND investigators are zeroing in on you as a person of access; OR explicit framing pressure (someone publicly suggests you did it); OR Rachel Donovan releases evidence placing the woman from the previous murder in this room.
 
 **Pre-threshold:** if drawn before the trigger fires, deflect. *"I've worked with similar compounds in conservation contexts — that's not the same as having any connection to this murder."* The investigator's AP is spent; the card is held until the trigger fires.
 
@@ -136,7 +136,7 @@ If your deck runs out for an investigator, tell them — the AP is refunded.
 - That woman worked for a senior Crestline family member at the time — Reginald Crestline, who commissioned the killing of an Ashford-aligned whistleblower (James Pendle).
 - Edward Whitfield had leverage over you because of this — that's why you've stayed silent.
 - You did NOT participate in tonight's murder. The same method being used makes you a frame; you need protection more than silence now.
-- You can describe the woman from the previous poisoning — physical/behavioral details. If the Reporter's whistleblower evidence has surfaced (or surfaces after this), you confirm the match: the woman is Diana Marlowe.
+- You can describe the woman from the previous poisoning — physical/behavioral details. If Rachel Donovan's whistleblower evidence has surfaced (or surfaces after this), you confirm the match: the woman is Diana Marlowe.
 
 **Framing:** a controlled, calculated disclosure under pressure. Self-preservation, not catharsis. You're trading information for protection. The composure you have built around your professional role stays intact even as the substance comes out.
 

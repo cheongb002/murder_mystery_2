@@ -18,6 +18,7 @@
 **Trigger topic:** the investigator asks whether you've noticed anything unusual at work recently and what you've done about it.
 
 **You must reveal:**
+
 - You noticed a vial of Veratrine-D missing from the museum's chemical storage within the last few days.
 - You did NOT report it formally — you wanted to investigate quietly first, in case the explanation was mundane.
 - You have your own theories about who might have accessed the storage; you are not yet ready to name names.
@@ -35,6 +36,7 @@
 **Trigger topic:** the investigator asks you to apply your forensic chemistry expertise to whatever they can identify about the poison or the UV residue.
 
 **You must reveal:**
+
 - You can identify the compound from its UV fluorescence pattern: it's Veratrine-D, a museum-conservation-grade alkaloid derivative.
 - Historical use: textile-pest treatment for natural-history collections in the 19th and early 20th centuries. The museum keeps a legacy reference stock under restricted access — it is no longer in active conservation use.
 - Toxicity: contact-active in concentrated form. The application method (coating an object surface) is consistent with the residue patterns visible on the centrepiece display case.
@@ -51,19 +53,20 @@
 #### Adrian Pemberton — Card 3 — Previous murder participation (threshold-gated, deepest)
 **Type:** Elicited
 
-**Threshold:** when self-preservation flips — when staying quiet has become more dangerous than controlled disclosure. Triggers: the UV evidence on the body and surfaces has been publicly identified as Veratrine-D AND investigators are zeroing in on you as a person of access; OR explicit framing pressure (someone publicly suggests you did it); OR the Reporter releases evidence placing the woman from the previous murder in this room.
+**Threshold:** when self-preservation flips — when staying quiet has become more dangerous than controlled disclosure. Triggers: the UV evidence on the body and surfaces has been publicly identified as Veratrine-D AND investigators are zeroing in on you as a person of access; OR explicit framing pressure (someone publicly suggests you did it); OR Rachel Donovan releases evidence placing the woman from the previous murder in this room.
 
 **Pre-threshold:** if drawn before the trigger fires, deflect. *"I've worked with similar compounds in conservation contexts — that's not the same as having any connection to this murder."* The investigator's AP is spent; the card is held until the trigger fires.
 
 **Post-threshold reveal — Trigger topic:** the investigator presses you on whether you have any history with this method or this compound — past cases, prior incidents, anyone you've worked with on something similar.
 
 **You must reveal:**
+
 - You participated in a previous poisoning eleven years ago — supplied the compound and walked the operative through application.
 - You did NOT do it alone — a woman came for the work; she handled the actual administration; you provided the compound and the technical setup.
 - That woman worked for a senior Crestline family member at the time — Reginald Crestline, who commissioned the killing of an Ashford-aligned whistleblower (James Pendle).
 - Edward Whitfield had leverage over you because of this — that's why you've stayed silent.
 - You did NOT participate in tonight's murder. The same method being used makes you a frame; you need protection more than silence now.
-- You can describe the woman from the previous poisoning — physical/behavioral details. If the Reporter's whistleblower evidence has surfaced (or surfaces after this), you confirm the match: the woman is Diana Marlowe.
+- You can describe the woman from the previous poisoning — physical/behavioral details. If Rachel Donovan's whistleblower evidence has surfaced (or surfaces after this), you confirm the match: the woman is Diana Marlowe.
 
 **Framing:** a controlled, calculated disclosure under pressure. Self-preservation, not catharsis. You're trading information for protection. The composure you have built around your professional role stays intact even as the substance comes out.
 
@@ -79,6 +82,7 @@
 **Trigger topic:** the investigator asks you to walk through your evening — when you arrived, where you were, who you talked to, hour by hour.
 
 **You must reveal:**
+
 - You arrived around 6:30pm. After that, your memory is a mess until somewhere around 7:20–7:30pm when you recall being on the exhibition floor with a drink in your hand.
 - The intervening time — roughly forty-five minutes to an hour — is missing. You can't account for it.
 - You know you were drinking before you arrived (a decision you regret), and the alcohol is part of the explanation, but it doesn't account for all of it.
@@ -117,6 +121,7 @@ If they ask you what it is, you can describe finding it without remembering when
 **Post-threshold reveal — Trigger topic:** the investigator walks you back through what you now remember of the gap.
 
 **You must reveal:**
+
 - You were not on the exhibition floor during the gap. You were in the victim's private office, with Cordelia Vance.
 - Cordelia recruited you for the break-in because of a specific capability — your locksmith / fine-art-handling background. Forcing the lock was the work she wanted you for.
 - You forced the lock. You searched peripheral papers while Cordelia took financial files. You don't remember pocketing the document but you must have.
@@ -138,7 +143,7 @@ If asked what Edward gave you — or asked to produce what you're carrying — y
 
 The folder contains a transaction log spanning several years. Each entry shows date, amount, source (museum general fund, various other museum accounts), and destination. The destinations are several but unevenly weighted: **"Aldridge & Co."** appears in approximately 60% of the suspicious entries — a clear pattern of round-tripping. Other destinations ("MWS Trust," "K.E. Foundation," etc.) appear less frequently and may be decoys or ancillary.
 
-The folder does NOT identify Aldridge & Co.'s owner or purpose. It is one fragment of three. Combining with the Reporter's whistleblower-list fragment (which pairs Aldridge with its registered owner) makes the cipher legible.
+The folder does NOT identify Aldridge & Co.'s owner or purpose. It is one fragment of three. Combining with Rachel Donovan's whistleblower-list fragment (which pairs Aldridge with its registered owner) makes the cipher legible.
 
 Edward's instruction was specific: keep it safe, don't open it, deny having it if asked. You have not opened it. You are now sharing it because Edward is dead and the situation has changed.
 
@@ -161,7 +166,7 @@ You did not know this. You wear the brooch tonight, pinned to your formal attire
 
 <div class="card" markdown="1">
 
-#### Beatrice Ellis — Card 3 — The choice between the Reporter and the Researcher (threshold-gated)
+#### Beatrice Ellis — Card 3 — The choice between Rachel Donovan and Felix Bramwell (threshold-gated)
 **Type:** Elicited
 
 **Threshold:** when you understand what you are holding and recognize that you have a choice to make. Triggers: your physical asset (the brooch) is revealed as compromised (Card 2 surfaces); OR another character explains to you what your folder fragment is part of; OR you have heard enough of Rachel Donovan's and Felix Bramwell's investigations to recognize both as candidates for what Edward asked you to safeguard.
@@ -171,7 +176,8 @@ You did not know this. You wear the brooch tonight, pinned to your formal attire
 **Post-threshold reveal — Trigger topic:** the investigator asks what you intend to do with the folder Edward gave you, and whether you have decided who in this room you trust enough to hand it to.
 
 **You must reveal:**
-- You now understand the folder is one fragment of three. The Reporter and the Researcher each hold related fragments. The cipher only resolves with all three (or two of three).
+
+- You now understand the folder is one fragment of three. The Reporter and Felix Bramwell each hold related fragments. The cipher only resolves with all three (or two of three).
 - You face an exclusive choice: you can hand your fragment to ONE of them — Rachel Donovan or Felix Bramwell. The one you choose gets the cipher; the one you don't may become hostile when they learn they were not chosen.
 - Reasons to choose Rachel: she will publish, she has institutional reach, she has the whistleblower's evidence to integrate with. Risks: she may publish before the room is ready, she has a pre-existing fracture with Felix.
 - Reasons to choose Felix: his suppressed paper completes the institutional picture, his compromised funding makes him an ally rather than a threat, his academic standing gives the cipher legitimate weight. Risks: his compromised funding is itself the trail, he may not survive the embezzlement exposure professionally.
@@ -206,6 +212,7 @@ The questions are not those of someone investigating a murder. They are those of
 **Post-threshold reveal — Trigger topic:** the investigator confronts you with the assembled evidence (the access history, the forced lock, the diversion).
 
 **You must reveal:**
+
 - You commissioned the theft of the centrepiece. Margot Ridley was your decoy.
 - The actual operation was an office break-in. You and Albie Finch entered Edward's private office during the diversion.
 - You took a sequential section of his financial records — partial, not enough to neutralize the threat. The records were encoded; you couldn't read them without keys you didn't have.
@@ -225,6 +232,7 @@ The questions are not those of someone investigating a murder. They are those of
 **Type:** Observable
 
 If allowed to examine the photograph you carry closely, the investigator sees:
+
 - An old image, sepia or black-and-white, formal — period-appropriate to the museum's founding era.
 - A central figure: a man whose features match Augustus Crestline as captioned in the east corridor founding photograph.
 - A secondary figure at the edge of the frame, more clearly visible in your version than in the east corridor version — younger, beside the central figure, clearly important to the moment.
@@ -240,6 +248,7 @@ If allowed to examine the photograph you carry closely, the investigator sees:
 **Trigger topic:** the investigator asks about your conversation with Edward at the ball, anything he said that struck you, or any last words.
 
 **You must reveal:**
+
 - Edward sought you out around 7:15pm.
 - He delivered a warning about pursuing the family secret — oblique, but unmistakable in retrospect.
 - His exact phrasing: *"It's been good to see you. Please — be careful what you ask of whom tonight. Some of us have already learned that some questions cost more to answer than to leave alone."*
@@ -257,6 +266,7 @@ If allowed to examine the photograph you carry closely, the investigator sees:
 **Trigger topic:** the investigator asks whether Edward contacted you before the ball, in writing or otherwise. You brought the letters; you may produce them.
 
 **You must reveal and produce:**
+
 - Edward contacted you in the weeks before the ball.
 - His letters were carefully ambiguous — promises of "information" or "generosity" without specifics.
 - He hinted he might be willing to share something about your family's past.
@@ -272,13 +282,14 @@ If allowed to examine the photograph you carry closely, the investigator sees:
 #### Daniel Ashford — Card 4 — The full Ashford family history (threshold-gated, deepest)
 **Type:** Elicited
 
-**Threshold:** when you have proof of the family secret, not just leads. Triggers: examining the original artifact's inscription (which surfaces post-Margot's threshold); seeing Felix Bramwell's full provenance documentation; assembled evidence (photograph match + Reporter's whistleblower materials + the Heir's grandmother fragment) that closes the chain.
+**Threshold:** when you have proof of the family secret, not just leads. Triggers: examining the original artifact's inscription (which surfaces post-Margot's threshold); seeing Felix Bramwell's full provenance documentation; assembled evidence (photograph match + Reporter's whistleblower materials + Theodore Crestline's grandmother fragment) that closes the chain.
 
 **Pre-threshold:** if drawn before the trigger fires, share fragments. *"My family carried a story about an ancestor who was chosen, and then erased."* You don't go deeper without proof; you've been trained by your family's silences. The investigator's AP is spent; the deeper content is held until the threshold fires.
 
 **Post-threshold reveal — Trigger topic:** the investigator presses you on the full Ashford family story — what you came here knowing, what your family has carried across generations.
 
 **You must reveal:**
+
 - Your ancestor was named William Ashford. He was the builder, the visionary, the one chosen by Augustus Crestline to inherit.
 - Edmund Crestline (Augustus's grandson) faked his death to steal the inheritance.
 - William survived. He rebuilt elsewhere under the Ashford name. He commissioned the memorial object that bears his inscription.
@@ -312,7 +323,7 @@ The investigator notices, on talking with reception staff or other early arrival
 
 **Pre-threshold:** if drawn before the trigger fires, decline politely. *"I'm not sure why you'd need to do that. I haven't handled anything unusual tonight."* The investigator's AP is spent; the content is held until the trigger fires.
 
-**Post-threshold reveal:** the investigator examines your hands and the inside of your cuffs under UV light. They find faint residue — consistent with the application pattern on the centrepiece display case (Location 3) and the chemical storage cabinet (Location 1). The same compound the Chemist will identify (Adrian Pemberton, if the room has reached him). You are the only person in this room besides the Thief with residue, and your pattern is distinct from the Thief's: hers is single-contact transfer; yours is the application pattern.
+**Post-threshold reveal:** the investigator examines your hands and the inside of your cuffs under UV light. They find faint residue — consistent with the application pattern on the centrepiece display case (Location 3) and the chemical storage cabinet (Location 1). The same compound Adrian Pemberton will identify (Adrian Pemberton, if the room has reached him). You are the only person in this room besides Margot Ridley with residue, and your pattern is distinct from Margot Ridley's: hers is single-contact transfer; yours is the application pattern.
 
 This is irrefutable physical evidence. Once it surfaces, denial becomes much harder to hold.
 
@@ -325,13 +336,14 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 #### Diana Marlowe — Card 3 — Confession (threshold-gated, deepest)
 **Type:** Elicited
 
-**Threshold:** Card 2 (UV residue) has surfaced AND at least two of the following are also in play in the room: Adrian Pemberton's previous-murder confession; the Reporter's whistleblower evidence placing you at the previous murder scene; assembled circumstantial case in a Hot Seat directed at you with multiple corroborating threads.
+**Threshold:** Card 2 (UV residue) has surfaced AND at least two of the following are also in play in the room: Adrian Pemberton's previous-murder confession; Rachel Donovan's whistleblower evidence placing you at the previous murder scene; assembled circumstantial case in a Hot Seat directed at you with multiple corroborating threads.
 
 **Pre-threshold:** maintain composure. *"I don't have any of those answers. Whatever you've assembled, I'm not the woman you've decided I am."* The investigator's AP is spent; the content is held until the trigger fires. You may continue to deflect this way through the entire game if the trigger never fires. You are not required to confess unless the trigger fires.
 
 **Post-threshold reveal — Trigger topic:** the investigator confronts you with the assembled evidence and demands the truth.
 
 **You must reveal:**
+
 - Yes, you killed Edward Whitfield. You applied the poison to the centrepiece during your absence from Marcus's side at pre-event setup.
 - You did it because Edward was leveraging Marcus toward a confession that would have destroyed him — and because Edward's death freed multiple people from his control. You do not regret it.
 - Yes, you killed the previous whistleblower, James Pendle, eleven years ago. You were paid by Reginald Crestline (Theodore's parent) for that work. Adrian Pemberton supplied the compound and helped administer it; he was leverage-bound after that, which is what Edward used to keep him in line.
@@ -352,6 +364,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 **Trigger topic:** the investigator asks for your account of finding the victim — where, when, what you observed.
 
 **You must reveal:**
+
 - You found the body in the small reading room at the end of the east corridor at approximately 8:10pm.
 - The door was ajar — already open when you arrived.
 - The victim was alone, slumped, no signs of struggle, expression not fearful.
@@ -371,6 +384,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 **Trigger topic:** the investigator asks what you were working on, why you were in the corridor, or why you brought research materials to a ball.
 
 **You must reveal:**
+
 - You wrote a paper on the museum collection's provenance. It was blocked from publication. You were told various reasons — funding, board decision, academic dispute — none of which held up.
 - Your paper found provenance anomalies in several pieces, including the centrepiece. The documentation surrounding the pieces does not consistently support the official authentication.
 - Most damning: you were close to finding evidence of a falsified historical death record connected to the collection's origin. The Crestline family's founding bequest does not survive scrutiny.
@@ -394,6 +408,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 **Post-threshold reveal — Trigger topic:** the investigator presses you on your grant funding, where your research budget came from, and whether you have reason to believe Edward's reach extended into your work.
 
 **You must reveal:**
+
 - Your research grant was improperly sourced. The funding traces back to embezzled institutional money, routed through Aldridge & Co. — the same vendor entity you cited in your paper's footnote without recognizing what it was.
 - You did not know this until tonight. The footnote was a routine vendor citation in your view; in retrospect, the citation is part of the trail.
 - Your paper was suppressed for TWO reasons, not one: the family-secret threat AND the embezzlement-trail threat. Edward was protecting himself from two directions.
@@ -413,6 +428,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 **Trigger topic:** if they ask about the pre-event setup, the museum's arrangements, or anything you observed before the floor opened.
 
 **You must reveal:**
+
 - During pre-event setup (~6:30–6:50pm), you noticed an unfamiliar woman near the centrepiece artifact.
 - Formal dress, unhurried, moving with purpose but without obvious task.
 - You assumed an early guest or donor and did not follow up.
@@ -430,6 +446,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 **Trigger topic:** if they ask about the museum's operations, Edward Whitfield's relationship with the institution, or board decisions you've been part of.
 
 **You must reveal:**
+
 - The museum was heavily financially dependent on Edward Whitfield's donations.
 - Certain research papers were blocked at board level for reasons that didn't quite hold up — including Felix Bramwell's paper on the collection's provenance.
 - The collection's authentication arrangements were unusual; only certain people were ever permitted to study specific pieces.
@@ -451,6 +468,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 **Post-threshold reveal — Trigger topic:** if pressed on what you actually knew about the collection, what you suspected, and what you chose not to look at.
 
 **You must reveal:**
+
 - Yes, you suspected something was wrong with the collection.
 - You chose not to look closely enough to be certain.
 - You had a personal arrangement with Edward Whitfield that benefited you professionally — board appointments, speaking opportunities, institutional standing.
@@ -472,6 +490,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 **Post-threshold reveal — Trigger topic:** if asked about your financial arrangement with Edward, anything you received from him beyond a board appointment, or what specifically he was holding over you.
 
 **You must reveal:**
+
 - In Edward's last weeks, his behavior toward the board changed. He was accumulating leverage on the participants specifically — documenting things he hadn't documented before. You can describe a specific moment: a board meeting (or private conversation) where he referenced a record you hadn't known he was keeping. You realized he was building a case that protected himself and exposed the rest of you.
 - The recruitment pattern: Edward drew you in gradually, with small favors first, then larger arrangements that would have been costly to refuse.
 - ***Aldridge & Co.*** Years ago, as part of routine board administrative duties, you signed formation paperwork for a vendor entity called Aldridge & Co. You did not read it carefully — it looked like a standard vendor approval. By the time it was clear what Aldridge was being used for — that Edward had been routing embezzled museum funds through it as a laundering vehicle — you were already legally implicated as the registered owner. You have been afraid all night that this paperwork would surface.
@@ -508,6 +527,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 **Post-threshold reveal — Trigger topic:** the investigator presses you on your financial relationship with Olivia, what you actually wanted from this evening, and whether you have been making decisions about what Olivia should and shouldn't learn.
 
 **You must reveal:**
+
 - You participated in the embezzlement scheme alongside Cordelia Vance and Helen Ashby. You knew.
 - You routed funds to Olivia Tremaine over the years through a small foundation administered by you. The foundation was capitalized through Aldridge & Co. — the vendor entity registered to Helen, used by Edward as the laundering conduit. Olivia did not know any of this.
 - You did this because you believed you were investing in someone deserving — and the financial arrangement made you part of her career rather than just an admirer of it. The care is real; that's what made the manipulation possible.
@@ -529,6 +549,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 **Trigger topic:** the investigator brings you to the centrepiece display and asks your professional opinion on the piece — its condition, its provenance, anything that strikes you.
 
 **You must reveal:**
+
 - The piece on display is a replica, not the original.
 - You can name the specific tells: a small inconsistency in patina, a measurement off by a few millimetres against your published research notes, the wrong crackle pattern in the surface.
 - You are confident in this identification — you have handled the original repeatedly.
@@ -547,6 +568,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 **Trigger topic:** the investigator asks about Diana — how you met, what you know about her life before you were together, anything that has been bothering you.
 
 **You must reveal:**
+
 - You and Diana have been together for seven years.
 - You know almost nothing about her life before the two of you met. She has always been vague about it.
 - The vagueness has bothered you for some time but you have not pursued it.
@@ -562,16 +584,17 @@ The pattern is observable to investigators who compare notes. You are not aware 
 #### Marcus Calder — Card 3 — The fraud (threshold-gated)
 **Type:** Elicited
 
-**Threshold:** when you cross the breaking point. This may happen via convergent pressure: someone surfaces credible evidence about Diana's past (Adrian's testimony, the Reporter's evidence, Theodore's recognition of her) AND you realize what Diana did on your behalf; OR the institutional fraud is approaching public exposure (Felix's suppressed paper surfaces, Helen's institutional knowledge lands publicly); OR you confront the centrepiece replica together with the broader pattern and it tips you over.
+**Threshold:** when you cross the breaking point. This may happen via convergent pressure: someone surfaces credible evidence about Diana's past (Adrian's testimony, Rachel Donovan's evidence, Theodore's recognition of her) AND you realize what Diana did on your behalf; OR the institutional fraud is approaching public exposure (Felix's suppressed paper surfaces, Helen's institutional knowledge lands publicly); OR you confront the centrepiece replica together with the broader pattern and it tips you over.
 
 **Pre-threshold:** if drawn before the trigger fires, deflect with professional defensiveness. *"I am the authority on these pieces. I'd be careful with the implication."* The investigator's AP is spent; the content is held until the trigger fires.
 
 **Post-threshold reveal — Trigger topic:** the investigator presses you on the artifacts in the collection — which are genuine, which are not, and what Edward had over you.
 
 **You must reveal:**
+
 - Many of the pieces in the collection are not what you authenticated them to be. You can list categories: genuine, exaggerated, outright fabrications. You can name specific examples on request.
 - Your original fraud was small — one piece. Edward discovered it years ago and used it as leverage. Each subsequent fraud was forced — the cost of refusing kept rising.
-- You can name the people who authenticated your work under pressure or payment. Adrian Pemberton (the Chemist) is on that list — institutional pressure, not the same kind of leverage Edward had on others, but compromised.
+- You can name the people who authenticated your work under pressure or payment. Adrian Pemberton is on that list — institutional pressure, not the same kind of leverage Edward had on others, but compromised.
 - You were going to confess. You had decided. Then something changed — the pressure lifted — and you did not yet understand why. You now suspect Diana intervened. You do not yet know how.
 - If Diana's previous murder has surfaced before this card fires: you confirm. You understand now what she did for you. You did not ask her to.
 
@@ -589,6 +612,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 **Trigger topic:** the investigator asks how long you've served the Crestline family and what your role has been.
 
 **You must reveal:**
+
 - You have served the family for forty years — through at least two generations.
 - Your role has been part advisor, part keeper of family records, part private go-between.
 - You knew the senior Crestline relative who is Theodore Crestline's parent (Reginald) — well enough to have been in the room for decisions the current generation does not know were made.
@@ -607,6 +631,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 **Trigger topic:** the investigator asks whether anything unusual has been arranged on behalf of the Crestline family tonight, or whether you have concerns about anyone's actions in the room.
 
 **You must reveal:**
+
 - You know that Cordelia Vance commissioned a theft tonight — a centrepiece artifact taken and replaced with a replica.
 - You do NOT know the identity of the person who actually took it (you have not been told who Cordelia hired).
 - The commission was to remove a piece whose provenance documentation was becoming a problem for the family — fresh scrutiny was unwelcome.
@@ -629,6 +654,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 **Post-threshold reveal — Trigger topic:** the investigator presses you on what you actually know about the Crestline family's founding, the bequest, and the Ashford line.
 
 **You must reveal:**
+
 - Augustus Crestline's original intent: the legacy was to pass to William Ashford — not the Crestline ancestor, Edmund — because William was the builder.
 - William was reported dead before the bequest was executed. The death was falsified. You have known this — or strongly suspected it — for decades.
 - The previous Crestline generation (Theodore's parent, Reginald) acted to protect the legacy when a journalist (James Pendle) came close to surfacing the falsification eleven years ago. Reginald commissioned a killing through an intermediary — a woman whose name you know but will not yet say.
@@ -648,6 +674,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 **Type:** Observable
 
 If the investigator approaches you in conversation, or asks reception staff or other guests about you, they will notice:
+
 - You are at the ball as **Cordelia Vance**'s professional contact — invited as a freelance auction-house specialist Cordelia engaged for an appraisal-related consult earlier this year.
 - You don't quite settle into the social register of the other guests. Your formal wear is correct but unfamiliar to you. You don't drink. You keep your gloves on later into the evening than is fashionable.
 - You have stayed near Cordelia at intervals tonight — not consistently the way a casual professional contact would, but enough that an attentive observer might notice the pattern.
@@ -662,6 +689,7 @@ You handle this card with mild affront if pushed: *"I'm here as a working profes
 **Type:** Observable
 
 If the investigator borrows a UV light (Adrian Pemberton has one as part of his forensic kit) and examines your gloves and hands closely, they will see:
+
 - Faint UV residue is visible on the fingertips of your gloves and along the seams.
 - The pattern is consistent with single-contact transfer from a coated surface.
 - You will visibly tense when this is surfaced — you know you touched something you shouldn't have, even if you don't know what.
@@ -684,6 +712,7 @@ This card also fires your first threshold pressure — you realize you're implic
 **Post-threshold reveal — Trigger topic:** the investigator confronts you with the UV evidence on your hands. They ask whether you touched the centrepiece, what you did, and where the original is now.
 
 **You must reveal:**
+
 - Yes, you stole the original centrepiece artifact and replaced it with a replica during the pre-event setup window (~6:50–7:05pm).
 - You did NOT poison anyone. You did not know there was poison on the artifact when you handled it. The residue on your gloves is from contact with the case, nothing more.
 - You can describe where the original is currently held — a specific location off-site, retrievable by the right party.
@@ -699,13 +728,14 @@ This card also fires your first threshold pressure — you realize you're implic
 #### Margot Ridley — Card 4 — The Instigator's commission (deeper threshold)
 **Type:** Elicited
 
-**Threshold:** Card 3 has surfaced (theft confessed) AND additional pressure has been applied — the investigation is closing on the larger conspiracy (the Witness has surfaced the office break-in, OR the Instigator's questioning pattern has been observed via her Card 1, OR direct Hot Seat pressure). You will name your client only when staying silent costs more than naming.
+**Threshold:** Card 3 has surfaced (theft confessed) AND additional pressure has been applied — the investigation is closing on the larger conspiracy (Albie Finch has surfaced the office break-in, OR Cordelia Vance's questioning pattern has been observed via her Card 1, OR direct Hot Seat pressure). You will name your client only when staying silent costs more than naming.
 
 **Pre-threshold:** if drawn before the trigger fires, protect your client out of professional habit. *"I keep my contracts private. That's the work."* The investigator's AP is spent; the card is held until the trigger fires.
 
 **Post-threshold reveal — Trigger topic:** the investigator presses you on who hired you — the commission source, the contact, anything you know about why this specific artifact.
 
 **You must reveal:**
+
 - Cordelia Vance commissioned you. Direct contact, paid in advance through accounts that looked legitimate to you.
 - You were told the centrepiece needed to be removed before "fresh scrutiny" of the collection. You did not ask why; the fee was sufficient.
 - You did NOT know the theft was a diversion for something else. As far as you understood, the theft WAS the job.
@@ -725,6 +755,7 @@ This card also fires your first threshold pressure — you realize you're implic
 **Trigger topic:** the investigator asks when you last spoke with Edward and what was said.
 
 **You must reveal:**
+
 - You spoke with him at approximately 7:30pm on the exhibition floor.
 - He looked tired — paler than usual, slow on his feet, sweating slightly. You assumed it was the long day.
 - He spoke gently with you. He thanked you for everything. He said something about being proud of what you'd built.
@@ -743,6 +774,7 @@ This card also fires your first threshold pressure — you realize you're implic
 **Trigger topic:** the investigator asks what Edward trusted you with — what you knew about his work, his arrangements, the people in his orbit.
 
 **You must reveal:**
+
 - He shared fragments with you over the years — not full pictures, but pieces.
 - You knew Marcus Calder had been under significant pressure recently — Edward mentioned managing a difficult situation, never specified what.
 - You overheard part of a conversation between Edward and Cordelia Vance a few weeks ago that didn't sit right — accounting language, too tense for the topic.
@@ -765,6 +797,7 @@ This card also fires your first threshold pressure — you realize you're implic
 **Post-threshold reveal — Trigger topic:** the investigator asks what you now see in Edward's last weeks of behavior — meetings, requests, the texture of his work — that you didn't read at the time.
 
 **You must reveal:**
+
 - Yes, Jonathan was funding your career through compromised institutional money. You can name approximately how many grants, over how many years. You did not know.
 - In Edward's last weeks he had become unusually active in a way you noticed but did not interpret. He had begun making references — to you directly, sometimes overheard — to records he was preparing, accounts he was getting in order, paperwork he was finally addressing. You took it as administrative housekeeping. You now believe he was building documentation against the people he had been leveraging.
 - You attended at least two small donor receptions with him in those last weeks where you watched him seek out specific guests for private conversations — a friends-of-the-museum donor wearing a distinctive antique brooch (you can identify her in the room tonight), a member of the senior board, and at least one other guest. He did not explain afterward. You now suspect those meetings were part of the same effort — him quietly reaching the people who would eventually carry pieces of his case.
@@ -799,6 +832,7 @@ The pattern is observable to investigators who compare notes. You do not know th
 **Post-threshold reveal — Trigger topic:** the investigator asks what you know about the time of Edward's death — when, where, what you observed, and how you came to know any of it.
 
 **You must reveal:**
+
 - You were in the small reading room at the end of the east corridor between approximately 8:00pm and 8:10pm.
 - Edward was already alone in the small reading room when you arrived. He was alive but in clear distress — pale, sweating heavily, unsteady. He collapsed within a few minutes of your arrival.
 - You did not call for help. You left the door ajar and went back to the main floor.
@@ -821,6 +855,7 @@ The pattern is observable to investigators who compare notes. You do not know th
 **Post-threshold reveal — Trigger topic:** the investigator presses you on why you were in the small room with Edward — what you intended, who you came on behalf of, and what you would have done if you had arrived earlier.
 
 **You must reveal:**
+
 - You came tonight intending to kill Edward Whitfield. You believed the legal and investigative paths were too slow or too compromised to deliver justice.
 - You were a friend of James Pendle — the journalist who disappeared eleven years ago. James was investigating the Crestline family secret. He confided in you about what he was finding. You took up his cause when he vanished. Your motive is both ideological (the Ashford story is real and unresolved) and personal (Edward is connected to your friend's disappearance, in a way you have never been able to prove).
 - You arrived to act and found him already dying. Someone else got there first. You are innocent of the act and guilty of the intention.
@@ -841,10 +876,11 @@ The pattern is observable to investigators who compare notes. You do not know th
 **Trigger topic:** the investigator asks about your work, your sources, or who you've been in contact with recently.
 
 **You must reveal:**
+
 - You had a source named James Pendle who contacted you eleven years ago — a whistleblower investigating something significant.
 - He sent you materials, then went silent. He never came back.
 - You've been sitting on those materials because you couldn't verify what they contained.
-- James had also been in contact with other people in this room — specifically Adrian Pemberton (the Chemist), and possibly Owen Hargrove, who was a friend of James's outside the journalism world.
+- James had also been in contact with other people in this room — specifically Adrian Pemberton, and possibly Owen Hargrove, who was a friend of James's outside the journalism world.
 - You don't reveal what's IN the materials yet — only that they exist.
 
 **Framing:** professional restraint. *"I have what they sent. I'm not ready to talk about specifics."* You're not lying; you're declining to publish unverified material.
@@ -859,6 +895,7 @@ The pattern is observable to investigators who compare notes. You do not know th
 **Trigger topic:** the investigator presses you on what's in your materials, what James was investigating, or why you haven't published.
 
 **You must reveal:**
+
 - James was investigating the Crestline family for an old inheritance dispute — connected to the Ashford line.
 - He had found enough to be concerned the family had been suppressing the truth via "unusual means."
 - He sent you materials shortly before he disappeared.
@@ -876,6 +913,7 @@ The pattern is observable to investigators who compare notes. You do not know th
 **Type:** Elicited
 
 **Threshold:** when verification of the family-thread case arrives. Verification arrives via combinations of:
+
 - Adrian Pemberton's domain-expertise confirmation that the compound and method match the previous murder pattern (his Card 2)
 - Daniel Ashford's family knowledge surfacing publicly (his Cards 1-2; the photograph match + the warning conversation)
 - Theodore Crestline's grandmother fragment (his Card 2 — "William" name + the locket)
@@ -889,6 +927,7 @@ You don't need every one — any combination that adds up to publishable verific
 **Post-threshold reveal — Trigger topic:** the investigator asks if you're ready to release the whistleblower's evidence now that the case is coming together.
 
 **You must surface:**
+
 - A specific piece of physical evidence from James's materials — a photograph or document fragment.
 - It places **Diana Marlowe** at the scene of the previous murder.
 - It's not a name on the evidence — it's a visual or contextual identifier (a face, a posture, a setting that puts her there).
@@ -919,6 +958,7 @@ You wear a locket on a long chain. They notice it: small, period-Victorian, clea
 **Trigger topic:** if they ask about your grandmother, the locket, or names you've been turning over privately.
 
 **You must reveal:**
+
 - Your grandmother spoke the name *"William"* on her deathbed — three times, slowly.
 - The name has never matched any record in the Crestline family.
 - The locket was hers — given to her, before you were born, by someone outside the family.
@@ -937,6 +977,7 @@ You wear a locket on a long chain. They notice it: small, period-Victorian, clea
 **Trigger topic:** if they ask whether you recognize anyone here from past Crestline family events or social circles.
 
 **You must reveal:**
+
 - You have a half-memory of having seen one of the people in this room before.
 - At a Crestline family gathering some years ago.
 - She was in the orbit of a senior Crestline relative — a parent, aunt, or uncle from the older generation.
@@ -973,7 +1014,7 @@ A vial of **Veratrine-D** is missing from the chemical storage cabinet. The most
 
 #### LOCATION 1 (THE STORAGE ROOM) — Card 2 — UV trace at the chemical storage cabinet
 
-**Access:** Staff (UV light required — borrow from THE CHEMIST or museum kit)
+**Access:** Staff (UV light required — borrow from Adrian Pemberton or museum kit)
 Examined under UV light, the storage cabinet's exterior shows residue traces consistent with recent handling of the missing compound. The trace pattern is consistent with someone removing the vial, not with normal handling.
 
 
@@ -994,9 +1035,9 @@ The filing cabinets at the opposite end of the storage room have been recently a
 #### LOCATION 1 (THE STORAGE ROOM) — Card 4 — Staff witness account
 
 **Access:** Staff (the staff member is GM-held)
-A junior staff member can describe seeing two separate visitors enter the storage room during the pre-event window — one earlier (~6:30pm, accompanied by THE FRAUDSTER then briefly separated), one later (~6:45-7:15pm, alone). The witness can describe both by appearance but did not know either by name.
+A junior staff member can describe seeing two separate visitors enter the storage room during the pre-event window — one earlier (~6:30pm, accompanied by Marcus Calder then briefly separated), one later (~6:45-7:15pm, alone). The witness can describe both by appearance but did not know either by name.
 
-**Cross-references:** Location 5 access logs (Cards 3-4) corroborate timing. Card 1 (missing vial) is also surfaced by THE CHEMIST's deck (Card 1 — her professional concern about the discrepancy).
+**Cross-references:** Location 5 access logs (Cards 3-4) corroborate timing. Card 1 (missing vial) is also surfaced by Adrian Pemberton's deck (Card 1 — her professional concern about the discrepancy).
 
 ---
 
@@ -1045,8 +1086,9 @@ One financial document survived the search — confirms the victim was running a
 
 **Access:** Staff/board
 A draft letter on the desk, never sent, dated the morning of the ball. Clinical and oblique tone.
-- **Major link:** references THE FRAUDSTER's situation as becoming unstable — a decision approaching. Establishes the victim was actively managing this in his final days. Critical context for the Protector's motive.
-- **Minor link:** references THE PROTÉGÉ by name or identifiable descriptor. Ambiguous — could read as threat, confidence, or affection.
+
+- **Major link:** references Marcus Calder's situation as becoming unstable — a decision approaching. Establishes the victim was actively managing this in his final days. Critical context for Diana Marlowe's motive.
+- **Minor link:** references Olivia Tremaine by name or identifiable descriptor. Ambiguous — could read as threat, confidence, or affection.
 
 
 </div>
@@ -1055,10 +1097,10 @@ A draft letter on the desk, never sent, dated the morning of the ball. Clinical 
 
 #### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) — Card 5 — The Witness's pocketed document (if recovered)
 
-**Access:** Staff/board, plus THE WITNESS surfacing the document
-A loose document the Witness took during the break-in without understanding its significance. The document is a handwritten lineage chart of the Ashford line in Edward Whitfield's hand — terse, oblique, filed among financial papers but genealogical in content. Names William Ashford (d. 1908), traces descendants including Daniel Ashford (THE CLAIMANT, annotated "active — anniversary outreach planned"), and includes James Pendle (the previous whistleblower, annotated "silenced, complete"). Not surfaceable from the office investigation directly; the document left with the Witness during the break-in. See [`witness.md`](characters/witness.md) Card 2 for the full content.
+**Access:** Staff/board, plus Albie Finch surfacing the document
+A loose document Albie Finch took during the break-in without understanding its significance. The document is a handwritten lineage chart of the Ashford line in Edward Whitfield's hand — terse, oblique, filed among financial papers but genealogical in content. Names William Ashford (d. 1908), traces descendants including Daniel Ashford (Daniel Ashford, annotated "active — anniversary outreach planned"), and includes James Pendle (the previous whistleblower, annotated "silenced, complete"). Not surfaceable from the office investigation directly; the document left with Albie Finch during the break-in. See [`witness.md`](characters/witness.md) Card 2 for the full content.
 
-**Cross-references:** the forced lock corroborates THE WITNESS's role in the break-in (their Card 2/3 surfacing). Card 2 (sequential gap) corroborates THE INSTIGATOR's confession (their Card 2). Location 5 access logs explain who lost office access recently.
+**Cross-references:** the forced lock corroborates Albie Finch's role in the break-in (their Card 2/3 surfacing). Card 2 (sequential gap) corroborates Cordelia Vance's confession (their Card 2). Location 5 access logs explain who lost office access recently.
 
 ---
 
@@ -1076,9 +1118,10 @@ A loose document the Witness took during the break-in without understanding its 
 
 **Access:** Any (UV light required)
 Under UV light, the display case housing the centrepiece shows residue in two distinct patterns:
+
 - A first pattern consistent with someone applying a coating to the case surface
 - A second pattern consistent with subsequent contact (smear, transfer)
-The two patterns can be distinguished by anyone with forensic-chemistry expertise (THE CHEMIST). To a layperson they read as one zone of "something."
+The two patterns can be distinguished by anyone with forensic-chemistry expertise (Adrian Pemberton). To a layperson they read as one zone of "something."
 
 
 </div>
@@ -1088,7 +1131,7 @@ The two patterns can be distinguished by anyone with forensic-chemistry expertis
 #### LOCATION 3 (THE EXHIBITION FLOOR) — Card 2 — The replica centrepiece
 
 **Access:** Any
-The centrepiece artifact on display is a replica, not the original. The replication is competent but imperfect — small inconsistency in patina, measurement off by a few millimetres against published research notes, wrong crackle pattern in the surface. Identification requires expertise (THE FRAUDSTER's domain) or close comparison against archival photographs in the museum's catalog.
+The centrepiece artifact on display is a replica, not the original. The replication is competent but imperfect — small inconsistency in patina, measurement off by a few millimetres against published research notes, wrong crackle pattern in the surface. Identification requires expertise (Marcus Calder's domain) or close comparison against archival photographs in the museum's catalog.
 
 
 </div>
@@ -1100,7 +1143,7 @@ The centrepiece artifact on display is a replica, not the original. The replicat
 **Access:** Staff/board
 The exhibition floor's staff incident log notes an unfamiliar person near the centrepiece approximately fifteen minutes before the floor opened to guests. Description: formal dress, unhurried, no obvious task. No action was taken. Timestamp: ~6:45-6:55pm.
 
-**Cross-references:** Card 1 + THE CHEMIST's Card 2 (domain expertise) reveals the two distinct UV patterns. Card 2 + THE FRAUDSTER's Card 1 confirms the replica. Card 3 corroborates THE STEWARD's Card 1 eyewitness recall and THE PROTECTOR's pre-ball presence (Location 5 reception observations).
+**Cross-references:** Card 1 + Adrian Pemberton's Card 2 (domain expertise) reveals the two distinct UV patterns. Card 2 + Marcus Calder's Card 1 confirms the replica. Card 3 corroborates Helen Ashby's Card 1 eyewitness recall and Diana Marlowe's pre-ball presence (Location 5 reception observations).
 
 ---
 
@@ -1128,7 +1171,7 @@ The framed founding photograph in the corridor depicts the Crestline Grandfather
 #### LOCATION 4 (THE EAST CORRIDOR + SMALL ROOM) — Card 2 — The hurry observation
 
 **Access:** Any
-A character (a guest, a staff member who was nearby) observed someone moving through the east corridor in a hurry at approximately 8:10pm, heading toward the main floor from the direction of the small room. The witness can describe the figure but did not see their face clearly. Points toward THE LATECOMER without naming them.
+A character (a guest, a staff member who was nearby) observed someone moving through the east corridor in a hurry at approximately 8:10pm, heading toward the main floor from the direction of the small room. The witness can describe the figure but did not see their face clearly. Points toward Owen Hargrove without naming them.
 
 
 </div>
@@ -1138,7 +1181,7 @@ A character (a guest, a staff member who was nearby) observed someone moving thr
 #### LOCATION 4 (THE EAST CORRIDOR + SMALL ROOM) — Card 3 — The ajar door
 
 **Access:** Any (visible from the corridor) until the small room is sealed; GM-controlled after
-The small room's door was found ajar when THE RESEARCHER arrived to find the body. The door does not self-close; whoever was last to leave did not close it behind them. If the victim had closed himself in, someone opened it from the inside on departure.
+The small room's door was found ajar when Felix Bramwell arrived to find the body. The door does not self-close; whoever was last to leave did not close it behind them. If the victim had closed himself in, someone opened it from the inside on departure.
 
 
 </div>
@@ -1166,9 +1209,9 @@ The victim's small leather notebook is on his person, found when investigators e
 5. Fraudster — dash (decision made, release pending)
 6. Protector — atypical response, resistance elevated, source unclear, monitor, caution
 7. Day before ball: "Remaining: F. — release pending. C. — account to be settled. Planned: A. — file transfer, ball. Board — their problem now. Last night."
-The transfer to THE ANCHOR is absent from completed entries — final action never recorded.
+The transfer to Beatrice Ellis is absent from completed entries — final action never recorded.
 
-**Cross-references:** Card 4 (body UV) corroborates Location 3 Card 1. Card 5 (notebook) seeds multiple character investigations — THE FRAUDSTER, THE CLAIMANT, THE RESEARCHER, THE PROTECTOR all appear in entries. Card 1 (founding photograph) pairs with THE CLAIMANT's Card 1 (their family photograph).
+**Cross-references:** Card 4 (body UV) corroborates Location 3 Card 1. Card 5 (notebook) seeds multiple character investigations — Marcus Calder, Daniel Ashford, Felix Bramwell, Diana Marlowe all appear in entries. Card 1 (founding photograph) pairs with Daniel Ashford's Card 1 (their family photograph).
 
 ---
 
@@ -1187,9 +1230,10 @@ The transfer to THE ANCHOR is absent from completed entries — final action nev
 
 **Access:** Any
 Arrival times for all guests. Notable entries:
-- THE LATECOMER arrived significantly earlier than most guests
-- THE INSTIGATOR and THE WITNESS arrived together
-- THE PROTECTOR arrived with THE FRAUDSTER during setup hours, before the official guest arrival window
+
+- Owen Hargrove arrived significantly earlier than most guests
+- Cordelia Vance and Albie Finch arrived together
+- Diana Marlowe arrived with Marcus Calder during setup hours, before the official guest arrival window
 
 
 </div>
@@ -1210,11 +1254,12 @@ A handwritten staff note. Unfamiliar person observed near the centrepiece approx
 
 **Access:** Staff/board
 A printed report of restricted area entries during the critical window (~6:00-7:30pm). Anomalous entries visible as raw data:
-- Back-corridor entry at ~6:30pm under THE FRAUDSTER's "spouse/partner courtesy access" — but THE FRAUDSTER's own credentials log him on the exhibition floor at the same timestamp, meaning the courtesy entry was used unaccompanied (i.e., by THE PROTECTOR, alone)
+
+- Back-corridor entry at ~6:30pm under Marcus Calder's "spouse/partner courtesy access" — but Marcus Calder's own credentials log him on the exhibition floor at the same timestamp, meaning the courtesy entry was used unaccompanied (i.e., by Diana Marlowe, alone)
 - Storage room entry by the courtesy-access holder during the same window
-- Storage room entry at ~6:45-7:15pm by THE SECOND BOARD MEMBER — outside their normal duties
+- Storage room entry at ~6:45-7:15pm by Jonathan Holst — outside their normal duties
 - Office entry attempt at ~6:50-7:15pm — entry card declined, then unauthorized entry recorded by door sensor
-Cross-referencing this with other cards is required to interpret. The courtesy-access misuse is technically irregular but not criminal; it places THE PROTECTOR in the back corridor and storage room during the pre-event window.
+Cross-referencing this with other cards is required to interpret. The courtesy-access misuse is technically irregular but not criminal; it places Diana Marlowe in the back corridor and storage room during the pre-event window.
 
 
 </div>
@@ -1224,17 +1269,17 @@ Cross-referencing this with other cards is required to interpret. The courtesy-a
 #### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 4 — Instigator's access revocation
 
 **Access:** Board / persuasion
-A formal administrative record. THE INSTIGATOR's authorized access to the victim's private office was revoked recently — within the last few weeks. Reference number, terse procedural note. Reason for revocation is not in the paper trail. Timing suspicious relative to the office break-in.
+A formal administrative record. Cordelia Vance's authorized access to the victim's private office was revoked recently — within the last few weeks. Reference number, terse procedural note. Reason for revocation is not in the paper trail. Timing suspicious relative to the office break-in.
 
 
 </div>
 
 <div class="card" markdown="1">
 
-#### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 5 — Personal grants to THE PROTÉGÉ
+#### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 5 — Personal grants to Olivia Tremaine
 
 **Access:** Board / persuasion
-Records of several modest grants and professional-development awards routed to THE PROTÉGÉ over the years through a small foundation administered by THE SECOND BOARD MEMBER. The funds appear legitimate on their face. Cross-referencing the source of those funds against the embezzlement trail (when the cipher is solved or other board faction characters confess) shows the foundation was sourced through compromised channels.
+Records of several modest grants and professional-development awards routed to Olivia Tremaine over the years through a small foundation administered by Jonathan Holst. The funds appear legitimate on their face. Cross-referencing the source of those funds against the embezzlement trail (when the cipher is solved or other board faction characters confess) shows the foundation was sourced through compromised channels.
 
 
 </div>
@@ -1245,9 +1290,9 @@ Records of several modest grants and professional-development awards routed to T
 
 **Access:** Any (the staff are GM-held; investigator must approach)
 Three observations available to any investigator who specifically approaches and asks:
-1. THE PROTECTOR and THE FRAUDSTER arriving together during setup hours — THE PROTECTOR briefly separated while THE FRAUDSTER spoke with a colleague
-2. THE LATECOMER's early arrival — purposeful, scanning the room, not the manner of a social guest
-3. THE SECOND BOARD MEMBER moving toward the restricted corridor during the early ball when most guests were on the exhibition floor
+1. Diana Marlowe and Marcus Calder arriving together during setup hours — Diana Marlowe briefly separated while Marcus Calder spoke with a colleague
+2. Owen Hargrove's early arrival — purposeful, scanning the room, not the manner of a social guest
+3. Jonathan Holst moving toward the restricted corridor during the early ball when most guests were on the exhibition floor
 
 
 </div>
@@ -1257,11 +1302,11 @@ Three observations available to any investigator who specifically approaches and
 #### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 7 — Vendor registration records (Aldridge & Co.)
 
 **Access:** Board / persuasion
-Museum vendor due-diligence records show the formation paperwork and ongoing payment history for **Aldridge & Co.** — a vendor entity that received a substantial volume of museum disbursements over the past several years for "supplementary materials" and "consulting services." The registration paperwork is signed by **THE STEWARD** as the entity's registered owner. Cross-referencing Aldridge's payment history with the museum's general fund disbursements shows a pattern of round-tripping consistent with a laundering vehicle — money goes in as a vendor payment, comes out to several disbursements that don't align with documented services.
+Museum vendor due-diligence records show the formation paperwork and ongoing payment history for **Aldridge & Co.** — a vendor entity that received a substantial volume of museum disbursements over the past several years for "supplementary materials" and "consulting services." The registration paperwork is signed by **Helen Ashby** as the entity's registered owner. Cross-referencing Aldridge's payment history with the museum's general fund disbursements shows a pattern of round-tripping consistent with a laundering vehicle — money goes in as a vendor payment, comes out to several disbursements that don't align with documented services.
 
-This is the independent corroboration path for the cipher: a board-access investigator can find Aldridge & Co. and the Steward's ownership directly through Reception records, without needing to combine the Anchor / Reporter / Researcher fragments. Solves the embezzlement-conduit reveal whether or not the cipher fragments come together.
+This is the independent corroboration path for the cipher: a board-access investigator can find Aldridge & Co. and Helen Ashby's ownership directly through Reception records, without needing to combine Beatrice Ellis / Reporter / Researcher fragments. Solves the embezzlement-conduit reveal whether or not the cipher fragments come together.
 
-**Cross-references:** Cards 3-4 corroborate THE INSTIGATOR's Card 2 (break-in confession) and THE SECOND BOARD MEMBER's Card 2 (deep arrangement). Card 5 corroborates THE PROTÉGÉ's Card 3 (compromised relationship) — Aldridge is the foundation's ultimate source. Card 6 reception observations are corroborating evidence for multiple characters' decks. Card 7 is the cipher's location-side resolution — pairs with the Anchor + Reporter + Researcher cipher fragments.
+**Cross-references:** Cards 3-4 corroborate Cordelia Vance's Card 2 (break-in confession) and Jonathan Holst's Card 2 (deep arrangement). Card 5 corroborates Olivia Tremaine's Card 3 (compromised relationship) — Aldridge is the foundation's ultimate source. Card 6 reception observations are corroborating evidence for multiple characters' decks. Card 7 is the cipher's location-side resolution — pairs with Beatrice Ellis + Rachel Donovan + Felix Bramwell cipher fragments.
 
 ---
 

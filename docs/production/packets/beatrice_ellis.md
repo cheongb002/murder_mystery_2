@@ -29,7 +29,7 @@ A few days ago, **Edward Whitfield** approached you at a small donor reception a
 
 He never asked for it back.
 
-You spoke with Edward briefly tonight at approximately 7:45pm — a private exchange in a quiet corner. He thanked you for keeping the folder. He said it would matter to him that you had been the one to hold it. He did not explain. The conversation was unusual for its tone — too valedictory for a routine social moment — but you let it pass. He said something else that you did not understand at the time: *"If anything happens, the Reporter or the Researcher would be the right hands."* Then he moved on.
+You spoke with Edward briefly tonight at approximately 7:45pm — a private exchange in a quiet corner. He thanked you for keeping the folder. He said it would matter to him that you had been the one to hold it. He did not explain. The conversation was unusual for its tone — too valedictory for a routine social moment — but you let it pass. He said something else that you did not understand at the time: *"If anything happens, Rachel Donovan or Felix Bramwell would be the right hands."* Then he moved on.
 
 Edward did not ask for the folder back because he died approximately half an hour after that conversation.
 
@@ -59,7 +59,7 @@ What you remember, in order:
 
 - **~7:00pm — Arrival.** You arrived at the museum at the official guest hour. Reception staff greeted you warmly.
 - **~7:00–7:45pm — Mingling.** You moved through the public spaces, greeted longtime acquaintances, sipped champagne, looked at the exhibition.
-- **~7:45pm — The conversation with Edward.** Edward sought you out for a quiet exchange in a corner. He thanked you for keeping the folder. He said it would matter to him that you had been the one to hold it. He referenced the Reporter or the Researcher as the right hands "if anything happens." You did not understand. He was warm; the conversation was brief. You can describe it accurately if asked.
+- **~7:45pm — The conversation with Edward.** Edward sought you out for a quiet exchange in a corner. He thanked you for keeping the folder. He said it would matter to him that you had been the one to hold it. He referenced Rachel Donovan or Felix Bramwell as the right hands "if anything happens." You did not understand. He was warm; the conversation was brief. You can describe it accurately if asked.
 - **~7:45–8:20pm — The rest of the ball.** You returned to the public floor. You continued mingling. The folder was on your person throughout.
 - **~8:20pm — The discovery.** Felix raised the alarm.
 
@@ -79,7 +79,7 @@ Edward's instruction was specific: don't say you have it unless asked. You will 
 
 There may be a moment tonight when you realize the folder is significant in a way Edward never explained. When that happens, you face a decision: who do you give it to?
 
-Edward's parting comment named the Reporter or the Researcher as the right hands. Both are in the room. You do not know either one well. Each has a story. The choice may matter — the one you give the folder to becomes the public voice of what the folder reveals; the one you do not may, when they learn they were not chosen, react in ways you cannot predict.
+Edward's parting comment named Rachel Donovan or Felix Bramwell as the right hands. Both are in the room. You do not know either one well. Each has a story. The choice may matter — the one you give the folder to becomes the public voice of what the folder reveals; the one you do not may, when they learn they were not chosen, react in ways you cannot predict.
 
 You may also discover, at some point in the evening, that one of the small institutional kindnesses you accepted across the years had a substrate you didn't see. That recognition lands quietly — your character file is not built around dramatic exposure, but a slow rebalancing of what some of the gifts you accepted in good faith were actually made of.
 
@@ -106,7 +106,7 @@ If asked what Edward gave you — or asked to produce what you're carrying — y
 
 The folder contains a transaction log spanning several years. Each entry shows date, amount, source (museum general fund, various other museum accounts), and destination. The destinations are several but unevenly weighted: **"Aldridge & Co."** appears in approximately 60% of the suspicious entries — a clear pattern of round-tripping. Other destinations ("MWS Trust," "K.E. Foundation," etc.) appear less frequently and may be decoys or ancillary.
 
-The folder does NOT identify Aldridge & Co.'s owner or purpose. It is one fragment of three. Combining with the Reporter's whistleblower-list fragment (which pairs Aldridge with its registered owner) makes the cipher legible.
+The folder does NOT identify Aldridge & Co.'s owner or purpose. It is one fragment of three. Combining with Rachel Donovan's whistleblower-list fragment (which pairs Aldridge with its registered owner) makes the cipher legible.
 
 Edward's instruction was specific: keep it safe, don't open it, deny having it if asked. You have not opened it. You are now sharing it because Edward is dead and the situation has changed.
 
@@ -125,7 +125,7 @@ You did not know this. You wear the brooch tonight, pinned to your formal attire
 
 ---
 
-### Card 3 — The choice between the Reporter and the Researcher (threshold-gated)
+### Card 3 — The choice between Rachel Donovan and Felix Bramwell (threshold-gated)
 **Type:** Elicited
 
 **Threshold:** when you understand what you are holding and recognize that you have a choice to make. Triggers: your physical asset (the brooch) is revealed as compromised (Card 2 surfaces); OR another character explains to you what your folder fragment is part of; OR you have heard enough of Rachel Donovan's and Felix Bramwell's investigations to recognize both as candidates for what Edward asked you to safeguard.
@@ -135,7 +135,7 @@ You did not know this. You wear the brooch tonight, pinned to your formal attire
 **Post-threshold reveal — Trigger topic:** the investigator asks what you intend to do with the folder Edward gave you, and whether you have decided who in this room you trust enough to hand it to.
 
 **You must reveal:**
-- You now understand the folder is one fragment of three. The Reporter and the Researcher each hold related fragments. The cipher only resolves with all three (or two of three).
+- You now understand the folder is one fragment of three. The Reporter and Felix Bramwell each hold related fragments. The cipher only resolves with all three (or two of three).
 - You face an exclusive choice: you can hand your fragment to ONE of them — Rachel Donovan or Felix Bramwell. The one you choose gets the cipher; the one you don't may become hostile when they learn they were not chosen.
 - Reasons to choose Rachel: she will publish, she has institutional reach, she has the whistleblower's evidence to integrate with. Risks: she may publish before the room is ready, she has a pre-existing fracture with Felix.
 - Reasons to choose Felix: his suppressed paper completes the institutional picture, his compromised funding makes him an ally rather than a threat, his academic standing gives the cipher legitimate weight. Risks: his compromised funding is itself the trail, he may not survive the embezzlement exposure professionally.
@@ -151,9 +151,9 @@ You did not know this. You wear the brooch tonight, pinned to your formal attire
 
 > **Edward gave me something.**
 >
-> *"Edward gave me a folder a few days ago and told me to keep it safe and not open it. We spoke briefly tonight at 7:45pm — he thanked me for holding it. He said something I didn't understand at the time about 'the Reporter or the Researcher being the right hands if anything happens.' He's now dead. I have the folder still."*
+> *"Edward gave me a folder a few days ago and told me to keep it safe and not open it. We spoke briefly tonight at 7:45pm — he thanked me for holding it. He said something I didn't understand at the time about 'Rachel Donovan or Felix Bramwell being the right hands if anything happens.' He's now dead. I have the folder still."*
 
-This surfaces the existence of the folder and the line about the Reporter/Researcher as Edward's intended recipients. It does not yet open the folder or reveal its contents — you maintain the choice — but it puts your role into the room's awareness early. Useful when the room is starting to look for what Edward was managing in his last days.
+This surfaces the existence of the folder and the line about Rachel Donovan/Researcher as Edward's intended recipients. It does not yet open the folder or reveal its contents — you maintain the choice — but it puts your role into the room's awareness early. Useful when the room is starting to look for what Edward was managing in his last days.
 
 ---
 

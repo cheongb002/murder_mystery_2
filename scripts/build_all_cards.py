@@ -33,6 +33,82 @@ CHARACTER_NAMES = {
     "theodore_crestline": "Theodore Crestline",
 }
 
+# GM-side working titles used in locations.md and other internal docs.
+# Substituted with character names for player-facing output. Order matters:
+# multi-word phrases come before single-word ones; the "the X" form is handled
+# separately from the all-caps "THE X" form.
+ROLE_TO_NAME: dict[str, str] = {
+    "PROTECTOR": "Diana Marlowe",
+    "FRAUDSTER": "Marcus Calder",
+    "INSTIGATOR": "Cordelia Vance",
+    "RESEARCHER": "Felix Bramwell",
+    "STEWARD": "Helen Ashby",
+    "CHEMIST": "Adrian Pemberton",
+    "WITNESS": "Albie Finch",
+    "LATECOMER": "Owen Hargrove",
+    "REPORTER": "Rachel Donovan",
+    "CLAIMANT": "Daniel Ashford",
+    "PARTNER": "Margaret Holroyd",
+    "THIEF": "Margot Ridley",
+    "HEIR": "Theodore Crestline",
+    "ANCHOR": "Beatrice Ellis",
+}
+
+
+def substitute_working_titles(text: str) -> str:
+    """Replace GM-side working titles with player-facing character names.
+
+    Handles four forms:
+      1. THE X (all-caps, e.g. "THE PROTECTOR") — definitive role label.
+      2. the X (sentence-case, e.g. "the Protector's motive") — possessive/role form.
+      3. THE SECOND BOARD MEMBER / the Second Board Member — multi-word special case.
+      4. Bare "X" appearing in cipher-reference list patterns ("+ Anchor + Reporter +").
+
+    Bare single capitalised role words outside list patterns are NOT substituted —
+    that's too risky (could match unrelated capitalised English).
+    """
+    # Multi-word: handle Second Board Member explicitly
+    text = text.replace("THE SECOND BOARD MEMBER", "Jonathan Holst")
+    text = text.replace("the Second Board Member", "Jonathan Holst")
+
+    # All-caps and sentence-case "the X" forms
+    for role, name in ROLE_TO_NAME.items():
+        # "THE PROTECTOR"
+        text = re.sub(rf"THE {role}\b", name, text)
+        # "the Protector"
+        text = re.sub(
+            rf"\bthe {role.title()}\b",
+            name,
+            text,
+        )
+        # Special-case the role with é for Protégé
+        if role == "PROTEGE":
+            continue
+
+    # Protégé special-case (lowercase "Protege" needs "Protégé" + "Protege" forms)
+    text = re.sub(r"\bthe Protégé\b", "Olivia Tremaine", text)
+    text = re.sub(r"\bthe Protege\b", "Olivia Tremaine", text)
+    text = re.sub(r"THE PROTÉGÉ\b", "Olivia Tremaine", text)
+    text = re.sub(r"THE PROTEGE\b", "Olivia Tremaine", text)
+
+    # Bare-role list patterns: "X + Y + Z" or "X, Y, Z" sequences in cross-references.
+    # Only substitute if surrounded by ' + ' or ', ' separators (cipher-fragment lists).
+    bare_pattern = re.compile(
+        r"(?<=[\s+,])(" + "|".join(re.escape(r.title()) for r in ROLE_TO_NAME) + r")(?=\s*[+,])"
+    )
+    text = bare_pattern.sub(lambda m: ROLE_TO_NAME[m.group(1).upper()], text)
+
+    # Also handle "Anchor + Reporter +" where the leading word follows "the":
+    # we substituted "the Anchor" -> "Beatrice Ellis" first, leaving "Beatrice Ellis + Reporter + Researcher".
+    # The bare pattern above catches "+ Reporter +" but the trailing word ("Researcher") needs a final pass
+    # for ", Y" or "+ Y" at end-of-list.
+    end_pattern = re.compile(
+        r"(?<=[\s+,]\s)(" + "|".join(re.escape(r.title()) for r in ROLE_TO_NAME) + r")(?=\b)"
+    )
+    text = end_pattern.sub(lambda m: ROLE_TO_NAME[m.group(1).upper()], text)
+
+    return text
+
 
 def extract_packet_cards_section(packet_path: Path) -> str | None:
     """Return the cards section text from a packet (between '## Your cards' and '## Your Voluntary Disclosure')."""
@@ -55,12 +131,37 @@ def extract_location_section(text: str) -> str | None:
     return match.group(1).strip()
 
 
+def ensure_blank_lines_before_lists(text: str) -> str:
+    """Insert a blank line before any list item if the prior line is non-empty non-list content.
+
+    The Python-markdown ``md_in_html`` extension is stricter than the top-level parser:
+    inside a ``<div markdown="1">`` block, a list immediately following a paragraph
+    (no blank-line separator) is parsed as part of the paragraph, with the dashes
+    surviving as literal text. The packets render correctly without this fix because
+    they are not wrapped in HTML; the all-cards reference needs it.
+    """
+    lines = text.split("\n")
+    out: list[str] = []
+    for line in lines:
+        stripped = line.lstrip()
+        is_list = stripped.startswith("- ") or stripped.startswith("* ")
+        if is_list and out:
+            prev = out[-1]
+            prev_stripped = prev.lstrip()
+            prev_is_list = prev_stripped.startswith("- ") or prev_stripped.startswith("* ")
+            if prev.strip() != "" and not prev_is_list:
+                out.append("")
+        out.append(line)
+    return "\n".join(out)
+
+
 def reformat_card_section(section: str, character_name: str) -> str:
     """Reformat a packet's cards section.
 
     - Strip the player-prefatory sentences (the 'You hold the cards...' boilerplate).
     - Wrap each card in a class='card' div and downgrade '### Card N — Title' to bold so card boundaries print cleanly.
     - Strip trailing '---' horizontal-rule separators inside cards (otherwise they render as ugly inner hr lines).
+    - Insert blank lines before lists so md_in_html renders bullets correctly inside the div.
     """
     # Strip the standard boilerplate paragraphs (everything before the first card heading).
     section = re.sub(
@@ -86,6 +187,8 @@ def reformat_card_section(section: str, character_name: str) -> str:
         )
         # Strip trailing standalone '---' separator lines (they become ugly <hr> inside card frames)
         block = re.sub(r"\n\s*---\s*$", "", block.strip())
+        # Ensure lists are properly preceded by blank lines (for md_in_html inside divs)
+        block = ensure_blank_lines_before_lists(block)
         out_blocks.append(f'<div class="card" markdown="1">\n\n{block}\n\n</div>')
     return "\n\n".join(out_blocks)
 
@@ -103,9 +206,10 @@ def reformat_locations_section(section: str) -> str:
 
     def flush_card() -> None:
         if current_card_lines:
+            body = ensure_blank_lines_before_lists("\n".join(current_card_lines))
             out_lines.append('<div class="card" markdown="1">')
             out_lines.append("")
-            out_lines.extend(current_card_lines)
+            out_lines.extend(body.split("\n"))
             out_lines.append("")
             out_lines.append("</div>")
             out_lines.append("")
@@ -204,6 +308,7 @@ def main() -> int:
     loc_text = LOCATIONS.read_text(encoding="utf-8")
     loc_section = extract_location_section(loc_text)
     if loc_section:
+        loc_section = substitute_working_titles(loc_section)
         pieces.append(reformat_locations_section(loc_section))
 
     OUTPUT.write_text("\n".join(pieces) + "\n", encoding="utf-8")

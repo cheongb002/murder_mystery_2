@@ -79,7 +79,7 @@ What you remember, in order:
 
 Everything. The murder, the previous murder, your work history, your knowledge of the Crestline family secret, the specific timeline of your absence from Marcus's side, the residue on your hands.
 
-You will deflect with composure. You will not be visibly nervous. You will not make obvious mistakes. The threats to you tonight come from physical evidence (the residue), from someone connecting you to the previous murder (the Chemist, or the Reporter's whistleblower materials), and from Theodore's fragment of recognition surfacing publicly. You will manage all three.
+You will deflect with composure. You will not be visibly nervous. You will not make obvious mistakes. The threats to you tonight come from physical evidence (the residue), from someone connecting you to the previous murder (Adrian Pemberton, or Rachel Donovan's whistleblower materials), and from Theodore's fragment of recognition surfacing publicly. You will manage all three.
 
 You will not voluntarily surface anything. You will deny under pressure. You may deny through to the final ballot.
 
@@ -125,7 +125,7 @@ The investigator notices, on talking with reception staff or other early arrival
 
 **Pre-threshold:** if drawn before the trigger fires, decline politely. *"I'm not sure why you'd need to do that. I haven't handled anything unusual tonight."* The investigator's AP is spent; the content is held until the trigger fires.
 
-**Post-threshold reveal:** the investigator examines your hands and the inside of your cuffs under UV light. They find faint residue — consistent with the application pattern on the centrepiece display case (Location 3) and the chemical storage cabinet (Location 1). The same compound the Chemist will identify (Adrian Pemberton, if the room has reached him). You are the only person in this room besides the Thief with residue, and your pattern is distinct from the Thief's: hers is single-contact transfer; yours is the application pattern.
+**Post-threshold reveal:** the investigator examines your hands and the inside of your cuffs under UV light. They find faint residue — consistent with the application pattern on the centrepiece display case (Location 3) and the chemical storage cabinet (Location 1). The same compound Adrian Pemberton will identify (Adrian Pemberton, if the room has reached him). You are the only person in this room besides Margot Ridley with residue, and your pattern is distinct from Margot Ridley's: hers is single-contact transfer; yours is the application pattern.
 
 This is irrefutable physical evidence. Once it surfaces, denial becomes much harder to hold.
 
@@ -136,7 +136,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 ### Card 3 — Confession (threshold-gated, deepest)
 **Type:** Elicited
 
-**Threshold:** Card 2 (UV residue) has surfaced AND at least two of the following are also in play in the room: Adrian Pemberton's previous-murder confession; the Reporter's whistleblower evidence placing you at the previous murder scene; assembled circumstantial case in a Hot Seat directed at you with multiple corroborating threads.
+**Threshold:** Card 2 (UV residue) has surfaced AND at least two of the following are also in play in the room: Adrian Pemberton's previous-murder confession; Rachel Donovan's whistleblower evidence placing you at the previous murder scene; assembled circumstantial case in a Hot Seat directed at you with multiple corroborating threads.
 
 **Pre-threshold:** maintain composure. *"I don't have any of those answers. Whatever you've assembled, I'm not the woman you've decided I am."* The investigator's AP is spent; the content is held until the trigger fires. You may continue to deflect this way through the entire game if the trigger never fires. You are not required to confess unless the trigger fires.
 
@@ -161,7 +161,7 @@ You frame: composure begins to fray. You do not panic. You consider your next mo
 >
 > *"In the last weeks before tonight, Marcus had been more frayed than I have ever seen him. He didn't tell me what was happening. I don't know what Edward had said to him, but Marcus had not slept properly in some time. I should have asked harder questions. I noticed and I let it pass."*
 
-This is partially true; you did notice Marcus's deterioration; you did not push. The framing presents you as a concerned partner who let her partner slip past her notice. It surfaces real context for the Fraudster's situation without exposing your own work. Useful early in the evening to establish you as a sympathetic-partner type.
+This is partially true; you did notice Marcus's deterioration; you did not push. The framing presents you as a concerned partner who let her partner slip past her notice. It surfaces real context for Marcus Calder's situation without exposing your own work. Useful early in the evening to establish you as a sympathetic-partner type.
 
 ---
 

@@ -134,7 +134,7 @@ If your deck runs out for an investigator, tell them — the AP is refunded.
 ### Card 3 — The fraud (threshold-gated)
 **Type:** Elicited
 
-**Threshold:** when you cross the breaking point. This may happen via convergent pressure: someone surfaces credible evidence about Diana's past (Adrian's testimony, the Reporter's evidence, Theodore's recognition of her) AND you realize what Diana did on your behalf; OR the institutional fraud is approaching public exposure (Felix's suppressed paper surfaces, Helen's institutional knowledge lands publicly); OR you confront the centrepiece replica together with the broader pattern and it tips you over.
+**Threshold:** when you cross the breaking point. This may happen via convergent pressure: someone surfaces credible evidence about Diana's past (Adrian's testimony, Rachel Donovan's evidence, Theodore's recognition of her) AND you realize what Diana did on your behalf; OR the institutional fraud is approaching public exposure (Felix's suppressed paper surfaces, Helen's institutional knowledge lands publicly); OR you confront the centrepiece replica together with the broader pattern and it tips you over.
 
 **Pre-threshold:** if drawn before the trigger fires, deflect with professional defensiveness. *"I am the authority on these pieces. I'd be careful with the implication."* The investigator's AP is spent; the content is held until the trigger fires.
 
@@ -143,7 +143,7 @@ If your deck runs out for an investigator, tell them — the AP is refunded.
 **You must reveal:**
 - Many of the pieces in the collection are not what you authenticated them to be. You can list categories: genuine, exaggerated, outright fabrications. You can name specific examples on request.
 - Your original fraud was small — one piece. Edward discovered it years ago and used it as leverage. Each subsequent fraud was forced — the cost of refusing kept rising.
-- You can name the people who authenticated your work under pressure or payment. Adrian Pemberton (the Chemist) is on that list — institutional pressure, not the same kind of leverage Edward had on others, but compromised.
+- You can name the people who authenticated your work under pressure or payment. Adrian Pemberton is on that list — institutional pressure, not the same kind of leverage Edward had on others, but compromised.
 - You were going to confess. You had decided. Then something changed — the pressure lifted — and you did not yet understand why. You now suspect Diana intervened. You do not yet know how.
 - If Diana's previous murder has surfaced before this card fires: you confirm. You understand now what she did for you. You did not ask her to.
 
