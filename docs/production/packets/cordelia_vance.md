@@ -39,7 +39,7 @@ The actual operation was a break-in to Edward's private office during the chaos 
 
 You and Albie entered Edward's office at approximately 6:50pm. You searched methodically; you took a numbered sequential section of his financial records — the section you believed contained the documentation building against you. You did not find everything. The records were encoded; what you took will need to be decrypted, and the cipher key is distributed across pieces you do not yet hold. Albie pocketed a loose document from a peripheral drawer that did not look financial; you barely noticed at the time. You both exited before the ball began, separated, and were back on the public floor before 7:15pm.
 
-Edward died approximately an hour after the ball opened. You had nothing to do with that. You did not know it was coming. You had been moving against him through information; someone else had been moving against him through poison, on the same night, without your knowledge. You and that other person are not allies, and you do not know who they are. The discovery that someone else acted will, when it surfaces, be one of the more unsettling moments of your evening.
+Edward died approximately an hour after the ball opened. You had nothing to do with that. You did not know it was coming. You had been moving against him through information; someone else had been moving against him by other means, on the same night, without your knowledge. You and that other person are not allies, and you do not know who they are.
 
 Your concerns tonight, in order of priority:
 1. The records you took. They are encoded. You need to find the cipher fragments before anyone else does, or destroy what you have if it cannot be made readable in time.
@@ -94,7 +94,7 @@ You will deflect with operational composure. You are a board member managing a d
 
 There may be a moment tonight when the cover collapses — when Margot reveals the commission, or Albie surfaces the break-in, or someone assembles enough of the access-log evidence with the office's forced lock to confront you directly. When that moment lands, you face a choice: control the narrative by getting ahead of the revelation, or accelerate your own search and hope to find what you need before exposure arrives.
 
-You may also discover, during the evening, that someone else moved against Edward on the same night you did — and that they got there with poison. That recognition arrives without warning. It is not a moment you can rehearse for.
+You may also discover, during the evening, that someone else moved against Edward on the same night you did — and that they got there first. That recognition arrives without warning. It is not a moment you can rehearse for.
 
 ---
 

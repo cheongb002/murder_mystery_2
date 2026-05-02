@@ -82,25 +82,14 @@ Opens conversation as the partner of the celebrated archaeologist — *"You must
 
 **Cross-pointer:** the unexplained gap pairs with [`Location 5`](../locations.md#location-5--the-entrance-and-reception-area) Card 6 (reception desk observations) and Location 1 Cards 1-2 (storage room evidence) — she was the woman who accessed the chemical storage during her absence.
 
-### Card 2 — Anomalous staff access (paper trail)
-**Type:** Observable (paper-trail investigation, requires staff/board access)
+*Note: the prior "Anomalous staff access (paper trail)" card has been moved out of THE PROTECTOR's deck and now lives in Location 5 (the entrance/reception area) as a location-investigated card. The access-log anomaly is still surfaceable, but as Observable location evidence rather than a deck card on her — investigators discover it by examining the location, not by drawing on her.*
 
-**Investigator prompt** (physical card text): *"Check the museum staff access logs to see whether THE PROTECTOR has any record of restricted-area entries tonight, and what plausible justification was on file. The records will show what they show."*
-
-**What surfaces (GM-side):**
-- THE PROTECTOR is not museum staff — she has no badge of her own
-- However, she holds a "spouse/partner" courtesy access via THE FRAUDSTER's institutional position. That access permits accompanied entry to staff-only spaces during setup periods
-- Tonight's access log shows her courtesy access registered an unaccompanied entry to the back corridor at ~6:30pm — THE FRAUDSTER's badge is logged on the exhibition floor at the same timestamp. She used the courtesy access without her partner being physically present
-- Strictly speaking, this is a misuse of courtesy access — not a crime, but irregular, and the kind of thing that would be flagged in an audit
-
-**Three-clue positioning:** Path 1 (Documentary) for Thread One Sub-conclusion B (Protector's access to the artifact). Combined with Card 1 (the gap) and Location 1 (storage evidence), establishes she had means and presence to access the poison and apply it.
-
-### Card 3 — UV residue on her person (threshold-gated)
+### Card 2 — UV residue on her person (threshold-gated)
 **Type:** Observable (requires UV light + investigator confronting her with examination)
 
-**Trigger condition:** investigator must have UV light access (THE CHEMIST's penlight, borrowed; or an in-game museum security check) AND grounds to examine her — Cards 1-2 surfaced, OR direct accusation in a Hot Seat, OR Location 3 Card 1 (UV residue on display case) traced back through Card 2 (her access). She will not voluntarily submit to examination; investigators must escalate to formal questioning to compel it.
+**Trigger condition:** investigator must have UV light access (THE CHEMIST's penlight, borrowed; or an in-game museum security check) AND grounds to examine her — Card 1 surfaced (the pre-event gap), OR Location 5 has surfaced the access-log anomaly tying her courtesy access to the back corridor at ~6:30pm, OR Location 3 Card 1 (UV residue on display case) traced back to her presence, OR direct accusation in a Hot Seat. She will not voluntarily submit to examination; investigators must escalate to formal questioning to compel it.
 
-**Threshold parity check:** all triggers are Card 1-2 from her own deck or Location cards (Observable). Compliant.
+**Threshold parity check:** all triggers are Card 1 from her own deck or Location cards (Observable). Compliant.
 
 **Investigator prompt** (physical card text): *"With UV light in hand (borrow THE CHEMIST's penlight or use a museum security light), examine THE PROTECTOR's person — her hands, her cuffs, her jewelry. Press for examination if she refuses. The light will show what it shows."*
 
@@ -112,12 +101,12 @@ Opens conversation as the partner of the celebrated archaeologist — *"You must
 
 **Three-clue positioning:** the smoking-gun physical evidence. Pairs with the assembled circumstantial case (Cards 1-2 + Chemist Card 3 + Reporter Card 3 + Heir Card 3) to make denial untenable. Per her threshold note ("never voluntarily; UV residue + assembled case forces it"), this is the moment.
 
-### Card 4 — Confession (threshold-gated, deepest)
+### Card 3 — Confession (threshold-gated, deepest)
 **Type:** Elicited (deep, threshold-gated)
 
-**Trigger condition:** Card 3 has surfaced (UV residue on her person) AND at least two of the following: THE CHEMIST's Card 3 (previous murder confession naming the woman), THE REPORTER's Card 3 (whistleblower evidence), assembled circumstantial case in Hot Seat. She will deny until the final moment; she may even deny through the vote and concede only in debrief if she chooses.
+**Trigger condition:** Card 2 has surfaced (UV residue on her person) AND at least two of the following: THE CHEMIST's Card 3 (previous murder confession naming the woman), THE REPORTER's Card 3 (whistleblower evidence), assembled circumstantial case in Hot Seat. She will deny until the final moment; she may even deny through the vote and concede only in debrief if she chooses.
 
-**Threshold parity check:** Chemist Card 3 and Reporter Card 3 are both Card 3 — same depth as this card. Per parity rule, Card 4 thresholds may include Card 3 from others. Compliant.
+**Threshold parity check:** Chemist Card 3 and Reporter Card 3 are both Card 3 — same depth as this card. Compliant.
 
 **Investigator prompt** (physical card text): *"Confront THE PROTECTOR with the assembled evidence — the UV residue on her person, the previous murder testimony, the whistleblower's evidence. Demand the truth. She must answer truthfully if her threshold has fired."*
 
@@ -137,7 +126,7 @@ Opens conversation as the partner of the celebrated archaeologist — *"You must
 
 ## Notes
 
-- The Protector's deck has 4 cards — the deepest in the game, structured around her being the hardest to break.
-- Cards 1-2 surface her means/access without naming her as suspect. Card 3 is the smoking gun. Card 4 is the confession (which she may deny through to the vote).
-- Pre-game conversation with Chloe required before packets are sent. Walk through the role's demands: sustained controlled deception, the hardest deck in the game (Cards 1-2 surface means/access circumstantially; Card 3 is the smoking-gun UV evidence; Card 4 is the threshold-gated confession that may be denied through the vote). Confirm she is comfortable with playing a character who may deny truthfully through to the final ballot.
+- The Protector's deck has 3 cards — the deepest in the game, structured around her being the hardest to break. (The access-log paper-trail card was relocated to Location 5; she is no longer the deck-holder for that piece of evidence.)
+- Card 1 surfaces her means/access circumstantially without naming her as suspect. Card 2 is the smoking gun (UV residue on her person). Card 3 is the confession (which she may deny through to the vote).
+- Pre-game conversation with Chloe required before packets are sent. Walk through the role's demands: sustained controlled deception, the hardest deck in the game. Confirm she is comfortable with playing a character who may deny truthfully through to the final ballot.
 - The Heir-recognition risk (Heir Card 3) is handled in roleplay, not as a Protector deck card — when the Heir surfaces recognition, the Protector deflects in the moment. Her packet should include explicit guidance on how to handle that beat without breaking cover.

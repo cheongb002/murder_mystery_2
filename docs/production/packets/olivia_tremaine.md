@@ -35,7 +35,6 @@ You also have, scattered across the years, fragments of conversations and overhe
 - You knew **Marcus Calder** had been under significant pressure recently. Edward mentioned, in passing, "managing a difficult situation" with Marcus. You did not ask follow-up questions.
 - You overheard part of a conversation between Edward and **Cordelia Vance** a few weeks ago that didn't sit right — accounting language, too tense for the topic.
 - Edward occasionally referenced a "long-standing arrangement" with **Helen Ashby** that you understood not to ask about.
-- Edward's final letter on his desk (you may not see it tonight, depending on whether the office is investigated) was to Marcus, but referenced you.
 
 You did not ask follow-up questions on any of these. You believed in him. You assumed the people he mentioned were colleagues with the kind of complicated histories every senior figure has.
 
@@ -77,13 +76,9 @@ You are not hiding the fragments you noticed (Marcus's pressure, Cordelia's tens
 
 ## What might change tonight
 
-There may be a moment tonight when you understand that the relationships that built your career were not what you thought they were. Two thresholds, at least:
+There may be a moment tonight when you understand that the relationships that built your career were not what you thought they were. The mentor you trusted, the steady presence at your side — neither may have been what they appeared, and the grief driving you forward will become entangled with that recognition at exactly the moment you are closest to the truth.
 
-The first: Edward's philanthropy was systematically weaponized — your mentor used you, in some fashion, the way he used everyone else. Can you absorb this and continue investigating, or does it break you?
-
-The second, harder: Jonathan's role in the financial side of your career. The person you have been leaning on tonight, the one who came to your side at the moment of the body's discovery, is also compromised. The grief driving you forward becomes entangled with a fresh betrayal at exactly the moment you're closest to the truth.
-
-Neither threshold is yours alone to fire. Both will land if the investigation proceeds well.
+When that lands, you face a choice about what to do with the knowledge. Can you absorb it and continue investigating, or does it break you? You don't have to know in advance — you'll know it when it arrives.
 
 ---
 
@@ -133,23 +128,22 @@ If your deck runs out for an investigator, tell them — the AP is refunded.
 
 ---
 
-### Card 3 — Discovering the Jonathan relationship is compromised (threshold-gated, deepest)
+### Card 3 — What Edward was doing in his last weeks (threshold-gated, deepest)
 **Type:** Elicited
 
 **Threshold:** when you have learned that the grants Jonathan routed to you were sourced through embezzlement. Triggers: Jonathan's threshold has fired (his Card 2 has surfaced); OR the museum's vendor records / personal grants paper trail has been presented to you; OR a board-faction character explicitly tells you the funding was compromised; OR the cipher resolution surfaces you as one of the four unwitting recipients.
 
 **Pre-threshold:** if drawn before the trigger fires, defend the relationship. *"He believed in me. That was real."* The investigator's AP is spent; the card is held until the trigger fires.
 
-**Post-threshold reveal — Trigger topic:** the investigator asks what you now believe about the people who supported your career — Edward, Jonathan, the institution.
+**Post-threshold reveal — Trigger topic:** the investigator asks what you now see in Edward's last weeks of behavior — meetings, requests, the texture of his work — that you didn't read at the time.
 
 **You must reveal:**
-- You have realized that Jonathan was funding your career through compromised institutional money.
-- The grants you received — you can name approximately how many, over how many years — were not what you understood them to be.
-- Jonathan has been steering you tonight away from the people who would surface this. You can identify specific moments where the steering happened in retrospect.
-- Your gratitude for Edward was given to a man who weaponized generosity. Your gratitude for Jonathan was given to someone who used real care as cover for using you.
-- Both relationships were real. Both were also corrupted. You do not yet know what to do with that.
+- Yes, Jonathan was funding your career through compromised institutional money. You can name approximately how many grants, over how many years. You did not know.
+- In Edward's last weeks he had become unusually active in a way you noticed but did not interpret. He had begun making references — to you directly, sometimes overheard — to records he was preparing, accounts he was getting in order, paperwork he was finally addressing. You took it as administrative housekeeping. You now believe he was building documentation against the people he had been leveraging.
+- You attended at least two small donor receptions with him in those last weeks where you watched him seek out specific guests for private conversations — a friends-of-the-museum donor wearing a distinctive antique brooch (you can identify her in the room tonight), a member of the senior board, and at least one other guest. He did not explain afterward. You now suspect those meetings were part of the same effort — him quietly reaching the people who would eventually carry pieces of his case.
+- Jonathan has been steering you tonight away from the people who would surface any of this. You can identify three or four specific moments — when, who was approaching, what topic was about to surface. The pattern is visible once you look for it.
 
-**Framing:** the moment a person realizes the foundation of her professional life has been compromised. Not catharsis. Not anger yet. The slower recognition that you cannot trust the story you've been telling yourself.
+**Framing:** the analytical break, not the emotional one. The picture of the last weeks becomes legible all at once. You can name what Edward was doing — and what was being done to you — without yet knowing what to do with the knowledge.
 
 ---
 

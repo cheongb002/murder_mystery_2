@@ -81,7 +81,7 @@ There may be a moment tonight when you realize the folder is significant in a wa
 
 Edward's parting comment named the Reporter or the Researcher as the right hands. Both are in the room. You do not know either one well. Each has a story. The choice may matter — the one you give the folder to becomes the public voice of what the folder reveals; the one you do not may, when they learn they were not chosen, react in ways you cannot predict.
 
-You may also discover, at some point in the evening, that the brooch's foundation was compromised. The discovery does not change what the gift was to you, but it changes what the gift was made of. That recognition lands quietly — your character file is not built around dramatic exposure, but a slow recognition that even the small institutional kindnesses you accepted across the years had a substrate you didn't see.
+You may also discover, at some point in the evening, that one of the small institutional kindnesses you accepted across the years had a substrate you didn't see. That recognition lands quietly — your character file is not built around dramatic exposure, but a slow rebalancing of what some of the gifts you accepted in good faith were actually made of.
 
 ---
 

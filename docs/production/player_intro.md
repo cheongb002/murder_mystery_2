@@ -83,7 +83,7 @@ Your packet contains one **Voluntary Disclosure** card. You can use it once, at 
 
 ### The Master Roleplay Prompts table
 
-You'll receive a one-page table at the start of the evening listing every character (working role + actual name) alongside a one-line **Free Hook** — a publicly-visible detail about that character. During Phase 1, anyone can approach anyone and ask about their hook. The hook is a free-roleplay invitation; it doesn't cost an AP.
+You'll receive a one-page table at the start of the evening listing every character — name, brief role, and a one-line **Free Hook** describing a publicly-visible detail about them. During Phase 1, anyone can approach anyone and ask about their hook. The hook is a free-roleplay invitation; it doesn't cost an AP.
 
 ---
 

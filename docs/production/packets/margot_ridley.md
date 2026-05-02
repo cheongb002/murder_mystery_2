@@ -31,9 +31,9 @@ You commissioned the replica weeks ago and finished it in time. You arrived at t
 
 The original is in your possession. You will not surface its location voluntarily.
 
-You did not poison anyone. You did not know there was poison on the artifact when you handled it. You wore gloves for the swap (your standard practice), but the gloves picked up residue from the display case surface — residue you were not aware of and did not understand at the time. You will only realize there's a problem with the gloves if someone shines a UV light on them.
+You wore gloves throughout the swap — standard practice for handling display artifacts. The work went smoothly. Three to five minutes at the case, the original off-site, the replica in place, and you walked back onto the public floor on your own timeline.
 
-You are not, by reputation or self-image, a murderer. You are guilty of theft. The distinction matters to you. It will matter more when the room gets involved.
+You are not, by reputation or self-image, a violent person. You are guilty of theft, nothing more, and you have always been careful about the kind of work you take.
 
 ---
 
@@ -72,17 +72,17 @@ You will deflect with offended professional dignity. *"I have no idea what you m
 
 ## What might change tonight
 
-There may be a moment tonight when the residue on your gloves surfaces under UV light, and the room realizes you handled the centrepiece. At that moment, the conversation shifts — from theft to murder, in the room's eyes. You will need to distinguish between what you actually did and what you're being accused of.
+There may be a moment tonight when the cover collapses — when something physical, a piece of evidence you didn't anticipate, ties you to the centrepiece display. When that arrives, the room's frame for what you might have done shifts wider than you expected. You will need to distinguish between what you actually did and what you're being accused of.
 
-When that moment comes, your best play may be to confess the theft to clear yourself of the murder. The original's location becomes your bargaining chip; Cordelia's identity becomes the trade.
+When that moment comes, your best play may be to confess the theft to keep clear of any larger accusation. The original's location becomes your bargaining chip; Cordelia's identity becomes the trade.
 
-There is also, separately, a moment that may arrive when you discover that a previous payment you took traces back to embezzled funds. That recognition compounds your exposure further.
+There is also, separately, a moment that may arrive when you discover that work you did in the past has implications you did not understand at the time. That recognition compounds your exposure further.
 
 ---
 
 ## Behavioral orientation
 
-Defensive — greed-driven rather than shame-driven. You will act suspiciously under questioning because you are guilty of something — but the something is not what they're investigating. Use the difference. You can be confident on the things you know are true (you didn't poison anyone) while deflecting on the things that would expose your other work.
+Defensive — greed-driven rather than shame-driven. You will act suspiciously under questioning because you are guilty of something — but the something is not what they're investigating. Use the difference. You can be confident on the things you know are true (you did not kill anyone) while deflecting on the things that would expose your other work.
 
 ---
 
@@ -134,16 +134,16 @@ This card also fires your first threshold pressure — you realize you're implic
 - You did NOT poison anyone. You did not know there was poison on the artifact when you handled it. The residue on your gloves is from contact with the case, nothing more.
 - You can describe where the original is currently held — a specific location off-site, retrievable by the right party.
 - You will trade the original's location and your full account for distance from the murder charge — you are guilty of theft, not murder, and the distinction matters to you now.
-- You do NOT yet name the person who commissioned the theft (Card 3 territory).
+- You do NOT yet name the person who commissioned the theft (Card 4 territory).
 
 **Framing:** fast pivot under pressure. You came tonight expecting one set of consequences; you are now negotiating against another.
 
 ---
 
-### Card 3 — The Instigator's commission (deeper threshold)
+### Card 4 — The Instigator's commission (deeper threshold)
 **Type:** Elicited
 
-**Threshold:** Card 2 has surfaced (theft confessed) AND additional pressure has been applied — the investigation is closing on the larger conspiracy (the Witness has surfaced the office break-in, OR the Instigator's questioning pattern has been observed via her Card 1, OR direct Hot Seat pressure). You will name your client only when staying silent costs more than naming.
+**Threshold:** Card 3 has surfaced (theft confessed) AND additional pressure has been applied — the investigation is closing on the larger conspiracy (the Witness has surfaced the office break-in, OR the Instigator's questioning pattern has been observed via her Card 1, OR direct Hot Seat pressure). You will name your client only when staying silent costs more than naming.
 
 **Pre-threshold:** if drawn before the trigger fires, protect your client out of professional habit. *"I keep my contracts private. That's the work."* The investigator's AP is spent; the card is held until the trigger fires.
 
@@ -179,7 +179,7 @@ This is true on the surface. It establishes your cover early without exposing th
 
 **Elicited cards:** must answer truthfully on the trigger topic, with framing latitude.
 
-**Threshold-gated cards (Cards 2 and 3):** if drawn before trigger fires, AP is spent; deflect; content is held until trigger fires.
+**Threshold-gated cards (Cards 3 and 4):** if drawn before trigger fires, AP is spent; deflect; content is held until trigger fires.
 
 **Voluntary Disclosure:** one-time use, on your own initiative.
 

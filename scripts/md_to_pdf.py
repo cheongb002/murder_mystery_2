@@ -1,0 +1,304 @@
+#!/usr/bin/env python
+"""Convert markdown files to PDFs via Edge headless.
+
+Usage: python scripts/md_to_pdf.py
+Outputs to docs/production/pdfs/
+"""
+from __future__ import annotations
+
+import subprocess
+import sys
+from pathlib import Path
+
+import markdown
+
+EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+
+CARDS_CSS = """
+<style>
+@page { size: letter; margin: 0.4in; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 10.5pt;
+  line-height: 1.45;
+  color: #1a1a1a;
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  font-size: 22pt;
+  text-align: center;
+  margin: 0.5in 0 0.2in 0;
+  letter-spacing: 0.04em;
+}
+h1 + p { /* doc-level intro */
+  text-align: center;
+  font-style: italic;
+  font-size: 10pt;
+  color: #555;
+  max-width: 6in;
+  margin: 0 auto 0.4in auto;
+}
+h2 { /* section: 'Part 1 — Character Cards' etc. */
+  font-size: 18pt;
+  text-align: center;
+  margin-top: 0.6in;
+  margin-bottom: 0.25in;
+  padding: 0.25em 0;
+  border-top: 2px solid #222;
+  border-bottom: 2px solid #222;
+  letter-spacing: 0.05em;
+  page-break-before: always;
+  page-break-after: avoid;
+}
+h2:first-of-type {
+  page-break-before: auto;
+}
+h3 { /* per-character or per-location header */
+  font-size: 14pt;
+  margin: 0.4in 0 0.15in 0;
+  padding-bottom: 0.1em;
+  border-bottom: 1.5px solid #333;
+  page-break-after: avoid;
+  page-break-inside: avoid;
+}
+h4 { /* card title — inside .card */
+  font-size: 12pt;
+  margin: 0 0 0.5em 0;
+  padding-bottom: 0.3em;
+  border-bottom: 1px dotted #aaa;
+  font-weight: bold;
+  color: #000;
+}
+strong { color: #000; }
+em { color: #444; }
+ul, ol { margin: 0.3em 0 0.3em 0.8em; padding-left: 0.6em; }
+li { margin-bottom: 0.18em; line-height: 1.4; }
+p { margin: 0.4em 0; }
+hr { display: none; }
+blockquote {
+  border-left: 3px solid #888;
+  margin: 0.5em 0;
+  padding: 0.1em 0 0.1em 0.8em;
+  font-style: italic;
+  color: #333;
+}
+.card {
+  border: 1.8px solid #1a1a1a;
+  border-radius: 3px;
+  padding: 0.32in 0.4in 0.28in 0.4in;
+  margin: 0.15in 0;
+  background: white;
+  page-break-inside: avoid;
+}
+.card + .card { margin-top: 0.2in; }
+/* Section intros — italic paragraphs after h2 */
+h2 + p {
+  text-align: center;
+  font-style: italic;
+  font-size: 10pt;
+  color: #555;
+  max-width: 6.2in;
+  margin: 0 auto 0.3in auto;
+}
+</style>
+"""
+
+CSS = """
+<style>
+@page { size: letter; margin: 0.75in; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  color: #1d1d1d;
+  max-width: 7in;
+  margin: 0 auto;
+}
+h1 {
+  font-size: 22pt;
+  border-bottom: 2px solid #333;
+  padding-bottom: 0.3em;
+  margin-top: 0;
+  letter-spacing: 0.02em;
+}
+h2 {
+  font-size: 15pt;
+  margin-top: 1.6em;
+  border-bottom: 1px solid #999;
+  padding-bottom: 0.15em;
+}
+h3 {
+  font-size: 12.5pt;
+  margin-top: 1.2em;
+  color: #2a2a2a;
+}
+h4 {
+  font-size: 11.5pt;
+  margin-top: 0.4em;
+  margin-bottom: 0.4em;
+  color: #1a1a1a;
+}
+em { color: #555; }
+strong { color: #111; }
+blockquote {
+  border-left: 3px solid #888;
+  margin: 0.8em 0 0.8em 0.2em;
+  padding: 0.2em 0 0.2em 1em;
+  color: #333;
+  font-style: italic;
+}
+blockquote em { font-style: normal; }
+code {
+  font-family: Consolas, "SF Mono", monospace;
+  background: #f3f3f3;
+  padding: 0 4px;
+  border-radius: 3px;
+  font-size: 0.92em;
+}
+pre {
+  font-family: Consolas, "SF Mono", monospace;
+  background: #f7f7f7;
+  border-left: 3px solid #888;
+  padding: 0.7em 1em;
+  font-size: 9.5pt;
+  line-height: 1.35;
+  white-space: pre-wrap;
+  page-break-inside: avoid;
+}
+hr {
+  border: none;
+  border-top: 1px solid #bbb;
+  margin: 1.5em 0;
+}
+ul, ol { margin-left: 1.2em; padding-left: 0.5em; }
+li { margin-bottom: 0.35em; }
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+  font-size: 10.5pt;
+}
+th, td {
+  border: 1px solid #bbb;
+  padding: 0.45em 0.7em;
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background: #ececec;
+  font-weight: bold;
+}
+p { margin: 0.5em 0; }
+.card {
+  border: 1.5px solid #333;
+  border-radius: 4px;
+  padding: 0.8em 1.1em 0.5em 1.1em;
+  margin: 0.9em 0;
+  background: #fcfcfa;
+  page-break-inside: avoid;
+}
+.card h4 {
+  margin-top: 0;
+  border-bottom: 1px dotted #aaa;
+  padding-bottom: 0.25em;
+}
+.card hr { display: none; }
+</style>
+"""
+
+def convert(md_path: Path, output_dir: Path, css: str = CSS) -> tuple[Path, int]:
+    md_text = md_path.read_text(encoding="utf-8")
+    html_body = markdown.markdown(
+        md_text,
+        extensions=["extra", "sane_lists", "smarty"],
+    )
+    html = (
+        "<!DOCTYPE html>\n<html><head><meta charset=\"utf-8\">"
+        f"<title>{md_path.stem}</title>{css}</head>"
+        f"<body>\n{html_body}\n</body></html>"
+    )
+    html_tmp = output_dir / (md_path.stem + ".html")
+    html_tmp.write_text(html, encoding="utf-8")
+
+    pdf_path = output_dir / (md_path.stem + ".pdf")
+    file_url = "file:///" + str(html_tmp.absolute()).replace("\\", "/").replace(" ", "%20")
+
+    cmd = [
+        EDGE,
+        "--headless=new",
+        "--disable-gpu",
+        "--no-pdf-header-footer",
+        f"--print-to-pdf={pdf_path}",
+        file_url,
+    ]
+    result = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+    html_tmp.unlink(missing_ok=True)
+    return pdf_path, result.returncode
+
+
+def main() -> int:
+    project_root = Path(__file__).resolve().parent.parent
+    pdfs_root = project_root / "docs" / "production" / "pdfs"
+
+    # Subdirectory layout
+    packets_out = pdfs_root / "packets"
+    props_out = pdfs_root / "props"
+    cards_out = pdfs_root / "cards"
+    ref_out = pdfs_root / "reference"
+    gm_out = pdfs_root / "gm"
+    for d in (packets_out, props_out, cards_out, ref_out, gm_out):
+        d.mkdir(parents=True, exist_ok=True)
+
+    packets_dir = project_root / "docs" / "production" / "packets"
+    props_dir = project_root / "docs" / "production" / "props"
+
+    # (source_md, output_dir, css) tuples
+    jobs: list[tuple[Path, Path, str]] = []
+
+    # Character packets -> packets/
+    for f in sorted(packets_dir.glob("*.md")):
+        if f.name != "_template.md":
+            jobs.append((f, packets_out, CSS))
+
+    # Prop documents -> props/
+    if props_dir.exists():
+        for f in sorted(props_dir.glob("*.md")):
+            jobs.append((f, props_out, CSS))
+
+    # Shared player-facing reference docs -> reference/
+    for fname in ("player_intro.md", "master_roleplay_prompts.md", "cast_list.md"):
+        jobs.append((project_root / "docs" / "production" / fname, ref_out, CSS))
+
+    # All-cards reference -> cards/  (uses scissor-friendly CSS)
+    jobs.append((project_root / "docs" / "production" / "all_cards_reference.md", cards_out, CARDS_CSS))
+
+    # GM-side -> gm/
+    for fname in ("story_bible.md", "information_web.md", "locations.md", "gm_run_sheet.md", "casting.md"):
+        jobs.append((project_root / "docs" / fname, gm_out, CSS))
+
+    failures: list[str] = []
+    last_dir: Path | None = None
+    for md_path, out_dir, css in jobs:
+        if not md_path.exists():
+            print(f"  [skip] missing: {md_path}", file=sys.stderr)
+            continue
+        if out_dir != last_dir:
+            print(f"\n[{out_dir.relative_to(pdfs_root) if out_dir != pdfs_root else 'root'}]")
+            last_dir = out_dir
+        pdf_path, code = convert(md_path, out_dir, css)
+        status = "ok" if code == 0 else f"FAIL exit={code}"
+        print(f"  {md_path.name:32s} -> {pdf_path.name:32s} [{status}]")
+        if code != 0:
+            failures.append(md_path.name)
+
+    print()
+    print(f"Generated {len(jobs) - len(failures)}/{len(jobs)} PDFs in {pdfs_root}")
+    if failures:
+        print(f"Failures: {failures}")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

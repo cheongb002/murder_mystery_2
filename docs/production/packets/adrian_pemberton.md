@@ -35,8 +35,6 @@ Tonight, you are working. The museum's staff lanyard is visible. You carry a UV 
 
 A few days ago, on a routine inventory check, you noticed that a vial of **Veratrine-D** — the same restricted-stock compound from eleven years ago — was missing from the museum's chemical storage. The cabinet had been short by one since at least Wednesday. You did not file a formal report. You wanted to investigate quietly first, in case the explanation was mundane. You have your own theories about who might have accessed the storage; you are not yet ready to name names. You are uneasy. You have been watching the room more carefully than usual tonight.
 
-You do not know that Edward Whitfield is dead. You do not yet know what method was used. You will know, before the evening is over, that the same compound from eleven years ago has been used again — and you will know, sooner or later, that the woman who did it the first time is somewhere in this room.
-
 ---
 
 ## Tonight
@@ -61,7 +59,7 @@ You are not hiding the missing Veratrine-D vial — you will tell people about i
 
 ## What might change tonight
 
-There may be a moment tonight when staying silent stops protecting you and starts endangering you. The current murder will use the same method as the previous one. The institutional position you have built around eleven years of silence may become untenable when the room realizes — through UV evidence, through Pendle's surviving materials, through the assembled circumstantial case — that you were the one who supplied the compound the first time.
+There may be a moment tonight when staying silent stops protecting you and starts endangering you. The institutional position you have built around eleven years of silence may become untenable when assembled evidence brings the past back into view. When that arrives, you face a choice about what to surface and what to surrender — and on whose terms.
 
 When that moment arrives, controlled disclosure with you naming what happened may be your best play. You may trade your knowledge of the previous murder — and of the woman who did it — for distance from the current one. The choice is yours; the moment will arrive.
 

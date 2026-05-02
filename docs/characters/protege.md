@@ -101,28 +101,27 @@ Opens conversation as a fellow grieving party — *"I'm trying to understand wha
 
 **Three-clue positioning:** corroborates the institutional thread (Thread Three) and Thread Four (board conspiracy). The Protégé's fragments are independently insufficient; assembled with other characters' fuller knowledge they confirm the pattern. Selfless — advances multiple other threads.
 
-### Card 3 — Discovering the SBM relationship is compromised (threshold-gated)
+### Card 3 — What the victim was doing in his last weeks (threshold-gated)
 **Type:** Elicited (deep, threshold-gated)
 
-**Trigger condition:** THE PROTÉGÉ's threshold has fired — they have learned that the relationship with THE SECOND BOARD MEMBER, including the grants they received over the years, was sourced through embezzlement. Triggers: THE SECOND BOARD MEMBER's Card 2 surfaces (their threshold disclosure); OR Location 5 Card 5 (personal grants paper trail) is presented to them; OR a board-faction character explicitly tells them the funding was compromised; OR the cipher assembly surfaces them as an unwitting recipient.
+**Trigger condition:** THE PROTÉGÉ's threshold has fired — they have learned that the grants THE SECOND BOARD MEMBER routed to them were sourced through embezzlement. Triggers: THE SECOND BOARD MEMBER's Card 2 surfaces (their threshold disclosure); OR Location 5 Card 5 (personal grants paper trail) is presented to them; OR a board-faction character explicitly tells them the funding was compromised; OR the cipher assembly surfaces them as an unwitting recipient.
 
 **Threshold parity check:** SBM Card 2 is depth 2 (their deepest card; SBM has 2 cards total); Location 5 Card 5 is a location card (Observable, no parity rule). Compliant — this card depends on Card 2 or shallower from another character.
 
-**Investigator prompt** (physical card text): *"Ask THE PROTÉGÉ what they now believe about the people who supported their career — the victim, THE SECOND BOARD MEMBER, the institution. They must answer truthfully if their threshold has fired."*
+**Investigator prompt** (physical card text): *"Ask THE PROTÉGÉ what they now see in the victim's last weeks of behavior — meetings, requests, the texture of his work — that they didn't read at the time. They must answer truthfully if their threshold has fired."*
 
 **Protégé-side trigger (in packet):**
-*"Pre-threshold (no awareness yet that the funding was compromised): you defend the relationships — 'They believed in me. That was real.' AP is spent; card is held until threshold.*
+*"Pre-threshold (no awareness yet that the funding was compromised): you defend the relationships — 'He believed in me. That was real.' AP is spent; card is held until threshold.*
 
-*Once your threshold has fired and you're asked what you now believe — you must reveal:*
-- *You have realized that THE SECOND BOARD MEMBER was funding your career through compromised institutional money*
-- *The grants you received — you can name approximately how many, over how many years — were not what you understood them to be*
-- *THE SECOND BOARD MEMBER has been steering you tonight away from the people who would surface this. You can identify specific moments where the steering happened in retrospect*
-- *Your gratitude for the victim was given to a man who weaponized generosity. Your gratitude for THE SECOND BOARD MEMBER was given to someone who used real care as cover for using you*
-- *Both relationships were real. Both were also corrupted. You do not yet know what to do with that*
+*Once your threshold has fired — you must reveal:*
+- *Yes, THE SECOND BOARD MEMBER was funding your career through compromised institutional money. You can name approximately how many grants, over how many years. You did not know.*
+- *In the victim's last weeks he had become unusually active in a way you noticed but did not interpret. He had begun making references — to you directly, sometimes overheard — to records he was preparing, accounts he was getting in order, paperwork he was finally addressing. You took it as administrative housekeeping. You now believe he was building documentation against the people he had been leveraging.*
+- *You attended at least two small donor receptions with him in those last weeks where you watched him seek out specific guests for private conversations — a friends-of-the-museum donor wearing a distinctive antique brooch (you can identify her in the room tonight — THE ANCHOR), a member of the senior board, and at least one other guest. He did not explain afterward. You now suspect those meetings were part of the same effort — him quietly reaching the people who would eventually carry pieces of his case.*
+- *THE SECOND BOARD MEMBER has been steering you tonight away from the people who would surface any of this. You can identify three or four specific moments — when, who was approaching, what topic was about to surface. The pattern is visible once you look for it.*
 
-*Frame as the moment a person realizes the foundation of their professional life has been compromised. Not catharsis. Not anger yet. The slower recognition that you cannot trust the story you've been telling yourself."*
+*Frame as the analytical break, not the emotional one. The picture of the last weeks becomes legible all at once. You can name what the victim was doing — and what was being done to you — without yet knowing what to do with the knowledge."*
 
-**Three-clue positioning:** completes the Protégé's arc as one of the four unwitting recipients (Thread Four Sub-conclusion D). Pairs with THE SECOND BOARD MEMBER's Card 2 confession — together they make the relationship's corruption legible.
+**Three-clue positioning:** completes the Protégé's arc as one of the four unwitting recipients (Thread Four Sub-conclusion D). Also corroborates Helen Ashby's Card 4 (the victim's late-stage leverage-building) from a protégé's vantage, and surfaces Beatrice Ellis's role as a recruited folder-keeper from a third angle — three independent threads converge on this card.
 
 ## Notes
 

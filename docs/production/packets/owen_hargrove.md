@@ -86,7 +86,7 @@ You will deflect with the practiced quietness of someone who has been ready for 
 
 There may be a moment tonight when the investigation gets close enough that your presence at the scene is about to be discovered anyway. When that moment arrives, you may decide that trading the timeline anchor — and your account — for the understanding that your intention was not the act is the right play.
 
-There may also be a moment when you connect, however carefully, with someone Ashford-aligned tonight (perhaps **Daniel Ashford**, the family representative; perhaps another sympathizer). That recognition could shift your sense of what to surface. Your motive — what James was working on, why you decided to act for him — is the kind of thing that lands harder when the room knows the family-secret context.
+There may also be a moment when you connect, however carefully, with someone whose interests align with what James was working on. That recognition could shift your sense of what to surface. Your motive — what James was researching, why you decided to act for him — is the kind of thing that lands harder when the room has the larger context for what was at stake.
 
 You did not kill Edward. You came to. You will live with that question whatever happens tonight.
 

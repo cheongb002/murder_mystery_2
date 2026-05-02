@@ -69,14 +69,28 @@ Opens conversation as the working professional at a social event — *"What brin
 
 ## Deck (locked)
 
-### Card 1 — UV residue on the gloves (Observable, requires UV light)
+### Card 1 — Out-of-place at the ball (Observable)
+**Type:** Observable
+
+**Investigator prompt** (physical card text): *"Approach THE THIEF in conversation, or ask reception staff and other guests about them. The investigator notices what they notice."*
+
+**What surfaces (GM-side):**
+- THE THIEF is at the ball as THE INSTIGATOR's professional contact — invited as a freelance auction-house specialist on an appraisal-related consult earlier this year
+- They don't quite settle into the social register of the other guests; formal wear is correct but unfamiliar; they don't drink; they keep their gloves on later into the evening than is fashionable
+- They have stayed near THE INSTIGATOR at intervals tonight — not consistently the way a casual professional contact would, but enough that an attentive observer might notice the pattern
+
+THE THIEF handles this card with mild affront if pushed (paraphrased): *"I'm here as a working professional. [Instigator] was generous to invite me; I'm not part of the institution's regular ecosystem."* The cover holds; the texture of unease underneath is what the investigator notices.
+
+**Three-clue positioning:** Surface-level Observable that hints at the larger conspiracy (the proximity pattern with THE INSTIGATOR) without exposing it. A first-touch entry into THE THIEF's deck before any UV evidence has surfaced — non-gated so investigators get traction on the Thief without already needing the UV light.
+
+### Card 2 — UV residue on the gloves (Observable, requires UV light)
 **Type:** Observable (requires UV light)
 
 **Investigator prompt** (physical card text): *"Borrow a UV light (THE CHEMIST has one) and examine THE THIEF's gloves and hands. The light will show what it shows."*
 
 **What surfaces (GM-side):**
 - Faint UV residue is visible on the fingertips of THE THIEF's gloves and along the seams
-- The pattern is consistent with single-contact transfer from a coated surface — different from THE PROTECTOR's application pattern (Cards 3) but the same compound
+- The pattern is consistent with single-contact transfer from a coated surface — different from THE PROTECTOR's application pattern (Card 2 of her deck) but the same compound
 - THE THIEF will visibly tense when this is surfaced — they know they touched something they shouldn't have, even if they don't know what
 - Once surfaced, this is irrefutable physical evidence of contact with the centrepiece display case
 
@@ -84,12 +98,12 @@ Opens conversation as the working professional at a social event — *"What brin
 
 This card also fires THE THIEF's first threshold pressure — they realize they're implicated in something more than theft.
 
-### Card 2 — Theft confession and the original's location (threshold-gated)
+### Card 3 — Theft confession and the original's location (threshold-gated)
 **Type:** Elicited (mid-deep, threshold-gated)
 
-**Trigger condition:** UV residue has surfaced (Card 1 OR Location 3 Card 1) AND THE THIEF realizes they are being implicated in the murder rather than the theft. This typically arrives as a Hot Seat or direct accusation; they may also be triggered by the public surfacing of the centrepiece replica (Location 3 Card 2 + THE FRAUDSTER's Card 1).
+**Trigger condition:** UV residue has surfaced (Card 2 OR Location 3 Card 1) AND THE THIEF realizes they are being implicated in the murder rather than the theft. This typically arrives as a Hot Seat or direct accusation; they may also be triggered by the public surfacing of the centrepiece replica (Location 3 Card 2 + THE FRAUDSTER's Card 1).
 
-**Threshold parity check:** Card 1 (own deck), Location 3 cards (Observable, no parity rule), Fraudster Card 1 (Card 1 from another deck). All compliant.
+**Threshold parity check:** Card 2 (own deck), Location 3 cards (Observable, no parity rule), Fraudster Card 1 (Card 1 from another deck). All compliant.
 
 **Investigator prompt** (physical card text): *"Confront THE THIEF with the UV evidence on their hands. Ask whether they touched the centrepiece, what they did, and where the original is now. They must answer truthfully if their threshold has fired."*
 
@@ -101,23 +115,23 @@ This card also fires THE THIEF's first threshold pressure — they realize they'
 - *You did NOT poison anyone. You did not know there was poison on the artifact when you handled it. The residue on your gloves is from contact with the case, nothing more*
 - *You can describe where the original is currently held — a specific location off-site, retrievable by the right party*
 - *You will trade the original's location and your full account for distance from the murder charge — you are guilty of theft, not murder, and the distinction matters to you now*
-- *You do NOT yet name the person who commissioned the theft (Card 3 territory)*
+- *You do NOT yet name the person who commissioned the theft (Card 4 territory)*
 
 *Frame as fast pivot under pressure. You came tonight expecting one set of consequences; you are now negotiating against another."*
 
 **Three-clue positioning:** Path 1 of three for "centrepiece is a replica and the original is recoverable" (Thread Four Sub-conclusion B + Thread Two dependency on the inscription). Pairs with THE FRAUDSTER's Card 1 (replica identification) and Location 3 Card 2 (the replica object on display).
 
-### Card 3 — The Instigator's commission (deeper threshold)
+### Card 4 — The Instigator's commission (deeper threshold)
 **Type:** Elicited (deep, threshold-gated)
 
-**Trigger condition:** Card 2 has surfaced (theft confessed) AND additional pressure has been applied — the investigation is closing on the larger conspiracy (THE WITNESS surfacing the office break-in, OR THE INSTIGATOR's questioning pattern observed via Instigator Card 1, OR direct Hot Seat pressure). The Thief will name their client only when staying silent costs more than naming.
+**Trigger condition:** Card 3 has surfaced (theft confessed) AND additional pressure has been applied — the investigation is closing on the larger conspiracy (THE WITNESS surfacing the office break-in, OR THE INSTIGATOR's questioning pattern observed via Instigator Card 1, OR direct Hot Seat pressure). The Thief will name their client only when staying silent costs more than naming.
 
-**Threshold parity check:** Card 2 (own deck) is shallower; Witness threshold cards are at parity-equivalent depth (Card 2 or 3 from Witness, both shallower than this); Instigator Card 1 is shallower. Compliant.
+**Threshold parity check:** Card 3 (own deck) is shallower; Witness threshold cards are at parity-equivalent depth (Card 2 or 3 from Witness, both shallower than this); Instigator Card 1 is shallower. Compliant.
 
 **Investigator prompt** (physical card text): *"Press THE THIEF on who hired them — the commission source, the contact, anything they know about why this specific artifact. They must answer truthfully if their threshold has fired."*
 
 **Thief-side trigger (in packet):**
-*"Pre-threshold (Card 2 surfaced but not enough additional pressure): you protect your client out of professional habit. 'I keep my contracts private. That's the work.' AP is spent; the card is held until threshold.*
+*"Pre-threshold (Card 3 surfaced but not enough additional pressure): you protect your client out of professional habit. 'I keep my contracts private. That's the work.' AP is spent; the card is held until threshold.*
 
 *Once your threshold has fired and you're pressed for the client — you must reveal:*
 - *THE INSTIGATOR commissioned you. Direct contact, paid in advance through accounts that looked legitimate to you*

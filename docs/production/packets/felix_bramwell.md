@@ -88,7 +88,7 @@ You will deflect direct questions about the paper's specific findings until you 
 
 ## What might change tonight
 
-The paper's contents will land hard with the right partner. The compromised funding revelation, when it arrives, will land harder — your understanding of why your work was suppressed will shift, and you will have to decide what that means for how and when to surface the materials you brought.
+The paper's contents will land hard with the right partner. There may also be a moment when you understand that the suppression of your work was not the simple board-funding question you took it to be — that the forces that buried your paper had more layers than you knew. When that lands, your understanding of why the work was suppressed will shift, and you will have to decide what that means for how and when to surface the materials you brought.
 
 You may also find yourself, by the end of the evening, with allies you did not expect — and with at least one realization about the institution that changes the way you walk into work tomorrow.
 
