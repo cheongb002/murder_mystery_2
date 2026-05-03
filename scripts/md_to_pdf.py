@@ -410,6 +410,10 @@ def main() -> int:
     investigator_cards = project_root / "docs" / "production" / "investigator_cards.md"
     if investigator_cards.exists():
         jobs.append((investigator_cards, cards_out, HANDOUT_CARDS_CSS))
+    # Ad-hoc focused replacement decks (e.g. updated_location_cards.md) -> cards/
+    updated_locations = project_root / "docs" / "production" / "updated_location_cards.md"
+    if updated_locations.exists():
+        jobs.append((updated_locations, cards_out, HANDOUT_CARDS_CSS))
 
     # GM-side production docs (briefings, timeline, cue cards) -> gm/
     for fname in ("pre_game_briefings.md", "gm_timeline_cheatsheet.md", "gm_cue_cards.md"):
