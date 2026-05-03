@@ -112,7 +112,7 @@ Formal administrative document. Cordelia Vance's authorized access revoked recen
 ### 18. Personal grants paper trail to Olivia (Location 5 Card 5)
 Records of grants/awards routed to Olivia Tremaine through a small foundation administered by Jonathan Holst. Multiple entries over years.
 
-### 19. Aldridge & Co. registration paperwork (Location 5 Card 7)
+### 19. Aldridge & Co. registration paperwork (Location 2 Card 6)
 Formation paperwork showing Helen Ashby as registered owner. Vendor agreement with the museum, payment history showing round-tripping pattern.
 
 ### 20. Reception desk staff observations (Location 5 Card 6)

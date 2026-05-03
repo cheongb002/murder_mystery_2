@@ -788,6 +788,16 @@ A loose document Albie Finch took during the break-in without understanding its 
 
 <div class="card" markdown="1">
 
+#### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) · Card 6: Vendor registration records (Aldridge & Co.)
+
+*Observable · Access: Staff/board*
+
+A folder of vendor due-diligence paperwork in the victim's office files. Includes the formation paperwork and ongoing payment history for **Aldridge & Co.** — a vendor entity that received a substantial volume of museum disbursements over the past several years for "supplementary materials" and "consulting services." The registration paperwork is signed by **Helen Ashby** as the entity's registered owner. Cross-referencing Aldridge's payment history against the museum's general fund disbursements shows a pattern of round-tripping: money goes in as vendor payments and comes out as several smaller disbursements that don't align with any documented service.
+
+</div>
+
+<div class="card" markdown="1">
+
 #### LOCATION 3 (THE EXHIBITION FLOOR) · Card 1: UV residue patterns on the display case
 
 *Observable · Access: Any (UV light required)*
@@ -951,16 +961,6 @@ Three observations available to any investigator who specifically approaches and
 1. Diana Marlowe and Marcus Calder arriving together during setup hours — Diana Marlowe briefly separated while Marcus Calder spoke with a colleague
 2. Owen Hargrove's early arrival — purposeful, scanning the room, not the manner of a social guest
 3. Jonathan Holst moving toward the restricted corridor during the early ball when most guests were on the exhibition floor
-
-</div>
-
-<div class="card" markdown="1">
-
-#### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) · Card 7: Vendor registration records (Aldridge & Co.)
-
-*Observable · Access: Board / persuasion*
-
-Museum vendor due-diligence records show the formation paperwork and ongoing payment history for **Aldridge & Co.** — a vendor entity that received a substantial volume of museum disbursements over the past several years for "supplementary materials" and "consulting services." The registration paperwork is signed by **Helen Ashby** as the entity's registered owner. Cross-referencing Aldridge's payment history against the museum's general fund disbursements shows a pattern of round-tripping: money goes in as vendor payments and comes out as several smaller disbursements that don't align with any documented service.
 
 </div>
 

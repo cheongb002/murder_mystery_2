@@ -287,7 +287,7 @@ The cipher is the only paper-and-pencil-style puzzle in the design. See [`docs/i
 
 **Fragments:** distributed across THE ANCHOR (Card 1, transaction log), THE REPORTER (Card 2, whistleblower's names-of-interest list), THE RESEARCHER (Card 2, provenance paper footnote). Two fragments suffice to surface the answer; three confirm.
 
-**Independent corroboration:** [`docs/locations.md`](../docs/locations.md) Location 5 Card 7 (vendor registration records) provides the same reveal directly through Reception records investigation.
+**Independent corroboration:** [`docs/locations.md`](../docs/locations.md) Location 2 Card 6 (vendor registration records) provides the same reveal directly through office records investigation.
 
 **Resolution:** Aldridge & Co. (placeholder name) is the embezzlement laundering conduit. THE STEWARD is the registered owner. The four unwitting recipients (Anchor, Thief, Claimant, Researcher) all received funds *through* Aldridge.
 

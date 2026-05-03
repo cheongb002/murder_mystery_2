@@ -255,12 +255,12 @@ The cipher resolves Aldridge & Co. as the embezzlement conduit, with THE STEWARD
 - Anchor Card 1 (transaction log dominated by Aldridge as destination)
 - Reporter Card 2 (whistleblower's names-of-interest list pairing Aldridge with Steward)
 - Researcher Card 2 (provenance paper footnote citing Aldridge as a vendor)
-- Location 5 Card 7 (vendor registration records — direct ownership reveal)
+- Location 2 Card 6 (vendor registration records — direct ownership reveal)
 
 **Confirms:**
 - Steward Card 4 surfaces Aldridge ownership directly when her embezzlement-participation threshold fires
 
-**Independent ownership-only path:** Location 5 Card 7 alone (board access required) reveals the Steward as registered owner without needing the cipher fragments.
+**Independent ownership-only path:** Location 2 Card 6 alone (office access required) reveals the Steward as registered owner without needing the cipher fragments.
 
 ---
 

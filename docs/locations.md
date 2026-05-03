@@ -66,7 +66,11 @@ A draft letter on the desk, never sent, dated the morning of the ball. Clinical 
 **Access:** Staff/board, plus THE WITNESS surfacing the document
 A loose document the Witness took during the break-in without understanding its significance. The document is a handwritten lineage chart of the Ashford line in Edward Whitfield's hand — terse, oblique, filed among financial papers but genealogical in content. Names William Ashford (d. 1908), traces descendants including Daniel Ashford (THE CLAIMANT, annotated "active — anniversary outreach planned"), and includes James Pendle (the previous whistleblower, annotated "silenced, complete"). Not surfaceable from the office investigation directly; the document left with the Witness during the break-in. See [`witness.md`](characters/witness.md) Card 2 for the full content.
 
-**Cross-references:** the forced lock corroborates THE WITNESS's role in the break-in (their Card 2/3 surfacing). Card 2 (sequential gap) corroborates THE INSTIGATOR's confession (their Card 2). Location 5 access logs explain who lost office access recently.
+### Card 6 — Vendor registration records (Aldridge & Co.)
+**Access:** Staff/board
+A folder of vendor due-diligence paperwork in the victim's office files. Includes the formation paperwork and ongoing payment history for **Aldridge & Co.** — a vendor entity that received a substantial volume of museum disbursements over the past several years for "supplementary materials" and "consulting services." The registration paperwork is signed by **THE STEWARD** as the entity's registered owner. Cross-referencing Aldridge's payment history against the museum's general fund disbursements shows a pattern of round-tripping: money goes in as vendor payments and comes out as several smaller disbursements that don't align with any documented service.
+
+**Cross-references:** the forced lock corroborates THE WITNESS's role in the break-in (their Card 2/3 surfacing). Card 2 (sequential gap) corroborates THE INSTIGATOR's confession (their Card 2). Card 6 (Aldridge paperwork) sits in Edward's files as the approving officer's copy; Location 5 access logs explain who lost office access recently.
 
 ---
 
@@ -173,11 +177,7 @@ Three observations available to any investigator who specifically approaches and
 2. THE LATECOMER's early arrival — purposeful, scanning the room, not the manner of a social guest
 3. THE SECOND BOARD MEMBER moving toward the restricted corridor during the early ball when most guests were on the exhibition floor
 
-### Card 7 — Vendor registration records (Aldridge & Co.)
-**Access:** Board / persuasion
-Museum vendor due-diligence records show the formation paperwork and ongoing payment history for **Aldridge & Co.** — a vendor entity that received a substantial volume of museum disbursements over the past several years for "supplementary materials" and "consulting services." The registration paperwork is signed by **THE STEWARD** as the entity's registered owner. Cross-referencing Aldridge's payment history against the museum's general fund disbursements shows a pattern of round-tripping: money goes in as vendor payments and comes out as several smaller disbursements that don't align with any documented service.
-
-**Cross-references:** Cards 3-4 corroborate THE INSTIGATOR's Card 2 (break-in confession) and THE SECOND BOARD MEMBER's Card 2 (deep arrangement). Card 5 corroborates THE PROTÉGÉ's Card 3 (compromised relationship) — Aldridge is the foundation's ultimate source. Card 6 reception observations are corroborating evidence for multiple characters' decks. Card 7 is the cipher's location-side resolution — pairs with the Anchor + Reporter + Researcher cipher fragments.
+**Cross-references:** Cards 3-4 corroborate THE INSTIGATOR's Card 2 (break-in confession) and THE SECOND BOARD MEMBER's Card 2 (deep arrangement). Card 5 corroborates THE PROTÉGÉ's Card 3 (compromised relationship) — the foundation's ultimate source is Aldridge & Co., whose registration paperwork sits at Location 2 Card 6. Card 6 reception observations are corroborating evidence for multiple characters' decks. The cipher's location-side resolution — Aldridge ownership directly through paperwork — lives at Location 2 Card 6, reachable via the office investigation rather than the reception records.
 
 ---
 

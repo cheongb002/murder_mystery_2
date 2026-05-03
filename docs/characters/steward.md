@@ -147,7 +147,7 @@ Opens conversation as a natural meet-the-host moment — *"Thank you for hosting
 
 *Frame as a calculated disclosure — controlled, careful, looking for an alliance. The Aldridge & Co. reveal is the hardest part to surface; you have been carrying that fear all night. The point is to be useful to the investigation while protecting yourself. New information here advances the room's understanding of why the board faction was acting tonight: the victim was about to expose them, and the conduit's paperwork is in your name."*
 
-**Three-clue positioning:** Path 2 (Steward's threshold reluctant acknowledgment) of three for Thread Four Sub-conclusion A ("the embezzlement existed"). Also corroborates the cipher resolution (Sub-conclusion D — distributed funds): the Steward confirms Aldridge & Co. as the conduit and herself as the registered owner. Other paths to the cipher resolution: Anchor + Reporter fragments, Location 5 Card 7 (vendor records).
+**Three-clue positioning:** Path 2 (Steward's threshold reluctant acknowledgment) of three for Thread Four Sub-conclusion A ("the embezzlement existed"). Also corroborates the cipher resolution (Sub-conclusion D — distributed funds): the Steward confirms Aldridge & Co. as the conduit and herself as the registered owner. Other paths to the cipher resolution: Anchor + Reporter fragments, Location 2 Card 6 (vendor records).
 
 ## Notes
 
