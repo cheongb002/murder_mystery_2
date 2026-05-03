@@ -54,6 +54,18 @@ Card types:
 ### Fair Play Standard
 All information required to solve the mystery is accessible before the final vote. No solution-critical evidence withheld until the reveal.
 
+### Player-facing materials: observation, not interpretation
+Player-facing cards (packets, prop description cards, location cards, the investigator handout deck, prop documents, master prompts) describe what an investigator perceives — and only that. Do **not**:
+
+- **Spoil conclusions in titles or labels.** A card titled "Centrepiece (REPLICA)" gives away the deduction the Fraudster's expertise is supposed to reveal. The card title should match what the prop or label SAYS in the world (e.g., "Memorial commission, 1885").
+- **Provide interpretation alongside observation.** Lines like *"the 1880 date matters because William was officially declared dead in 1882"* tell the room what to think. Present the date as a fact; let the room synthesize across cards.
+- **Reference specific other characters' knowledge, possessions, or abilities by name.** *"An investigator who has also seen Daniel Ashford's family photograph can compare directly"* leaks the design and pre-routes the deduction. Use generic role-language for skills in-fiction (*"an appraiser's eye"*) only when it describes the skill, not the person; never name the character whose card is the cross-reference.
+- **Include game-mechanical metainfo.** *"Surfaces UV-light-required cards: Loc 1 Card 2, Loc 3 Card 1..."* is GM reference, not player-facing prop description. Mechanical notes belong in `gm_run_sheet.md`, character cards' GM-side files, or skill files.
+- **Inject character backstory the investigator wouldn't know.** *"The locket was Constance's, given on her deathbed"* is Theodore's content — surfaced through his deck, not through the locket-as-object.
+- **Use GM-side working titles** (`THE PROTECTOR`, `THE CLAIMANT`, `the Reporter`, `Researcher's`). All such labels must be substituted with character names. Run `python scripts/audit_placeholders.py` to verify.
+
+The test for a clean card: could a stranger investigating this object infer this content from sight, touch, UV-light, or the prop's own labels — without prior knowledge of the case? If not, trim it. Cards state facts; the room constructs meaning.
+
 ---
 
 ## TONE REMINDERS

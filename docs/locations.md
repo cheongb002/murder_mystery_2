@@ -102,10 +102,9 @@ The exhibition floor's staff incident log includes two relevant entries from the
 **Access:** Any
 The framed founding photograph hangs in the east corridor. A brass plaque beneath identifies it: *"Augustus Crestline at the founding of The Crestline Museum, 1880."*
 
-Close examination of the photograph itself reveals more than the plaque acknowledges:
+Close examination of the photograph itself:
 - A second man stands at the edge of the frame — partially visible, slightly out of focus, but unmistakably part of the moment. Formally dressed for the occasion. His position is nearer to Augustus than to the observing guests behind him, and his posture suggests participation in the ceremony rather than bystander presence. The plaque does not name him.
-- An investigator who has also seen THE CLAIMANT's family photograph can compare directly: the two photographs are of the same moment from slightly different angles. In THE CLAIMANT's version, the second man is clearly framed and identifiable; in the museum's version, he is partially obscured. The two images depict the same person.
-- The 1880 date matters. It places the photograph in Augustus Crestline's lifetime and *before* the death certificate filed for William Ashford in 1882. The museum's published history records Augustus as the founder; the photograph confirms a second man was present at the founding ceremony alongside him — alive and treated as a participant — two years before he was officially declared dead.
+- The framing and angle suggest a second photographer was present at the same ceremony, capturing the moment from a position slightly to the side. A companion image, were one to surface, would show the unnamed second man more clearly.
 
 ### Card 2 — The hurry observation
 **Access:** Any
