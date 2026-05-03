@@ -414,6 +414,10 @@ def main() -> int:
     updated_locations = project_root / "docs" / "production" / "updated_location_cards.md"
     if updated_locations.exists():
         jobs.append((updated_locations, cards_out, HANDOUT_CARDS_CSS))
+    # Prop description cards (proxies for unsourced physical props) -> cards/
+    prop_desc = project_root / "docs" / "production" / "prop_description_cards.md"
+    if prop_desc.exists():
+        jobs.append((prop_desc, cards_out, HANDOUT_CARDS_CSS))
 
     # GM-side production docs (briefings, timeline, cue cards) -> gm/
     for fname in ("pre_game_briefings.md", "gm_timeline_cheatsheet.md", "gm_cue_cards.md"):
