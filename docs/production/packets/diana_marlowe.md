@@ -45,7 +45,7 @@ You expect to be questioned. You expect to be observed. You expect everyone in t
 
 You have done this before. You know how to read a room.
 
-There is one thing you are watching for that worries you. **Theodore Crestline** — Reginald's child, the present-day Heir to the family — was a child when you worked for the family eleven years ago. You were in the orbit of Reginald during that time and Theodore was occasionally present at family gatherings. Theodore would not have known what you were. But Theodore may carry a fragment of recognition they cannot quite place. If Theodore recognizes you tonight, even imperfectly, that fragment connects you to the Crestline family — and through the family to a story you do not want surfacing. You will watch Theodore. You will not approach. You will give the recognition no surface to land on.
+There is one thing you are watching for that worries you. **Theodore Crestline** — Reginald's child, the present-day heir to the family — was a child when you worked for the family eleven years ago. You were in the orbit of Reginald during that time and Theodore was occasionally present at family gatherings. Theodore would not have known what you were. But Theodore may carry a fragment of recognition they cannot quite place. If Theodore recognizes you tonight, even imperfectly, that fragment connects you to the Crestline family — and through the family to a story you do not want surfacing. You will watch Theodore. You will not approach. You will give the recognition no surface to land on.
 
 ---
 

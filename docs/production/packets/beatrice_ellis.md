@@ -135,7 +135,7 @@ You did not know this. You wear the brooch tonight, pinned to your formal attire
 **Post-threshold reveal — Trigger topic:** the investigator asks what you intend to do with the folder Edward gave you, and whether you have decided who in this room you trust enough to hand it to.
 
 **You must reveal:**
-- You now understand the folder is one fragment of three. The Reporter and Felix Bramwell each hold related fragments. The cipher only resolves with all three (or two of three).
+- You now understand the folder is one fragment of three. Rachel Donovan and Felix Bramwell each hold related fragments. The cipher only resolves with all three (or two of three).
 - You face an exclusive choice: you can hand your fragment to ONE of them — Rachel Donovan or Felix Bramwell. The one you choose gets the cipher; the one you don't may become hostile when they learn they were not chosen.
 - Reasons to choose Rachel: she will publish, she has institutional reach, she has the whistleblower's evidence to integrate with. Risks: she may publish before the room is ready, she has a pre-existing fracture with Felix.
 - Reasons to choose Felix: his suppressed paper completes the institutional picture, his compromised funding makes him an ally rather than a threat, his academic standing gives the cipher legitimate weight. Risks: his compromised funding is itself the trail, he may not survive the embezzlement exposure professionally.
@@ -153,7 +153,7 @@ You did not know this. You wear the brooch tonight, pinned to your formal attire
 >
 > *"Edward gave me a folder a few days ago and told me to keep it safe and not open it. We spoke briefly tonight at 7:45pm — he thanked me for holding it. He said something I didn't understand at the time about 'Rachel Donovan or Felix Bramwell being the right hands if anything happens.' He's now dead. I have the folder still."*
 
-This surfaces the existence of the folder and the line about Rachel Donovan/Researcher as Edward's intended recipients. It does not yet open the folder or reveal its contents — you maintain the choice — but it puts your role into the room's awareness early. Useful when the room is starting to look for what Edward was managing in his last days.
+This surfaces the existence of the folder and the line about Rachel Donovan / Felix Bramwell as Edward's intended recipients. It does not yet open the folder or reveal its contents — you maintain the choice — but it puts your role into the room's awareness early. Useful when the room is starting to look for what Edward was managing in his last days.
 
 ---
 

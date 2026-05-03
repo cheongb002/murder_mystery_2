@@ -34,7 +34,7 @@
 
 **Rachel Donovan** *(Investigative journalist; here on press credential)* — Carries a small notebook and pen; observed taking discreet notes during specific conversations. Slightly out of place at a formal ball but consistent with her profession.
 
-**Theodore Crestline** *(Heir to the Crestline family)* — Has been observed spending unusual time at the founding photograph in the east corridor, troubled by something in it.
+**Theodore Crestline** *(heir to the Crestline family)* — Has been observed spending unusual time at the founding photograph in the east corridor, troubled by something in it.
 
 ---
 

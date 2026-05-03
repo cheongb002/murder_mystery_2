@@ -140,7 +140,7 @@ This card also fires your first threshold pressure — you realize you're implic
 
 ---
 
-### Card 4 — The Instigator's commission (deeper threshold)
+### Card 4 — Cordelia Vance's commission (deeper threshold)
 **Type:** Elicited
 
 **Threshold:** Card 3 has surfaced (theft confessed) AND additional pressure has been applied — the investigation is closing on the larger conspiracy (Albie Finch has surfaced the office break-in, OR Cordelia Vance's questioning pattern has been observed via her Card 1, OR direct Hot Seat pressure). You will name your client only when staying silent costs more than naming.

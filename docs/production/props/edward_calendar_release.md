@@ -13,7 +13,7 @@
 | Tuesday | 11:00 | Marcus C. — coffee. |
 | Wednesday | 14:00 | Felix B. — provenance review session. *(struck through; rescheduled, then quietly removed from calendar.)* |
 | Thursday | — | (notation only:) *D.A. — outreach. begin.* |
-| Friday | 17:30 | Donor reception (small). Anchor present. |
+| Friday | 17:30 | Donor reception (small). Beatrice E. attended. |
 
 ### Two weeks before the ball
 
