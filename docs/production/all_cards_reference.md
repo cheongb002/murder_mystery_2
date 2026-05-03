@@ -1164,7 +1164,13 @@ The exhibition floor's staff incident log includes two relevant entries from the
 #### LOCATION 4 (THE EAST CORRIDOR + SMALL ROOM) — Card 1 — The founding photograph (close examination)
 
 **Access:** Any
-The framed founding photograph in the corridor depicts the Crestline Grandfather at the museum's opening ceremony. Officially captioned with his name, the occasion, and the year. A secondary figure stands at the edge of the frame — partially visible, slightly out of focus, uncaptioned. The absence of identification reads as institutional erasure once context is known. The date on the photograph is the first timeline anchor for the family thread.
+The framed founding photograph hangs in the east corridor. A brass plaque beneath identifies it: *"Augustus Crestline at the opening of The Crestline Museum, 1887."*
+
+Close examination of the photograph itself reveals more than the plaque acknowledges:
+
+- A second man stands at the edge of the frame — partially visible, slightly out of focus, but unmistakably part of the moment. Formally dressed for the occasion. His position is nearer to Augustus than to the observing guests behind him, and his posture suggests participation in the ceremony rather than bystander presence. The plaque does not name him.
+- An investigator who has also seen Daniel Ashford's family photograph can compare directly: the two photographs are of the same moment from slightly different angles. In Daniel Ashford's version, the second man is clearly framed and identifiable; in the museum's version, he is partially obscured. The two images depict the same person.
+- The 1887 date appears in at least two other places among the museum's holdings: inscribed on the original centrepiece artifact (when surfaced), and on the inscription Theodore Crestline carries on the locket. The recurrence of 1887 across these artifacts is too consistent to be coincidence.
 
 
 </div>
@@ -1305,9 +1311,7 @@ Three observations available to any investigator who specifically approaches and
 #### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 7 — Vendor registration records (Aldridge & Co.)
 
 **Access:** Board / persuasion
-Museum vendor due-diligence records show the formation paperwork and ongoing payment history for **Aldridge & Co.** — a vendor entity that received a substantial volume of museum disbursements over the past several years for "supplementary materials" and "consulting services." The registration paperwork is signed by **Helen Ashby** as the entity's registered owner. Cross-referencing Aldridge's payment history with the museum's general fund disbursements shows a pattern of round-tripping consistent with a laundering vehicle — money goes in as a vendor payment, comes out to several disbursements that don't align with documented services.
-
-This is the independent corroboration path for the cipher: a board-access investigator can find Aldridge & Co. and Helen Ashby's ownership directly through Reception records, without needing to combine Beatrice Ellis / Reporter / Researcher fragments. Solves the embezzlement-conduit reveal whether or not the cipher fragments come together.
+Museum vendor due-diligence records show the formation paperwork and ongoing payment history for **Aldridge & Co.** — a vendor entity that received a substantial volume of museum disbursements over the past several years for "supplementary materials" and "consulting services." The registration paperwork is signed by **Helen Ashby** as the entity's registered owner. Cross-referencing Aldridge's payment history against the museum's general fund disbursements shows a pattern of round-tripping: money goes in as vendor payments and comes out as several smaller disbursements that don't align with any documented service.
 
 **Cross-references:** Cards 3-4 corroborate Cordelia Vance's Card 2 (break-in confession) and Jonathan Holst's Card 2 (deep arrangement). Card 5 corroborates Olivia Tremaine's Card 3 (compromised relationship) — Aldridge is the foundation's ultimate source. Card 6 reception observations are corroborating evidence for multiple characters' decks. Card 7 is the cipher's location-side resolution — pairs with Beatrice Ellis + Rachel Donovan + Felix Bramwell cipher fragments.
 
