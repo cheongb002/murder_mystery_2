@@ -177,7 +177,7 @@ You did not know this. You wear the brooch tonight, pinned to your formal attire
 
 **You must reveal:**
 
-- You now understand the folder is one fragment of three. The Reporter and Felix Bramwell each hold related fragments. The cipher only resolves with all three (or two of three).
+- You now understand the folder is one fragment of three. Rachel Donovan and Felix Bramwell each hold related fragments. The cipher only resolves with all three (or two of three).
 - You face an exclusive choice: you can hand your fragment to ONE of them — Rachel Donovan or Felix Bramwell. The one you choose gets the cipher; the one you don't may become hostile when they learn they were not chosen.
 - Reasons to choose Rachel: she will publish, she has institutional reach, she has the whistleblower's evidence to integrate with. Risks: she may publish before the room is ready, she has a pre-existing fracture with Felix.
 - Reasons to choose Felix: his suppressed paper completes the institutional picture, his compromised funding makes him an ally rather than a threat, his academic standing gives the cipher legitimate weight. Risks: his compromised funding is itself the trail, he may not survive the embezzlement exposure professionally.
@@ -282,7 +282,7 @@ If allowed to examine the photograph you carry closely, the investigator sees:
 #### Daniel Ashford — Card 4 — The full Ashford family history (threshold-gated, deepest)
 **Type:** Elicited
 
-**Threshold:** when you have proof of the family secret, not just leads. Triggers: examining the original artifact's inscription (which surfaces post-Margot's threshold); seeing Felix Bramwell's full provenance documentation; assembled evidence (photograph match + Reporter's whistleblower materials + Theodore Crestline's grandmother fragment) that closes the chain.
+**Threshold:** when you have proof of the family secret, not just leads. Triggers: examining the original artifact's inscription (which surfaces post-Margot's threshold); seeing Felix Bramwell's full provenance documentation; assembled evidence (photograph match + Rachel Donovan's whistleblower materials + Theodore Crestline's grandmother fragment) that closes the chain.
 
 **Pre-threshold:** if drawn before the trigger fires, share fragments. *"My family carried a story about an ancestor who was chosen, and then erased."* You don't go deeper without proof; you've been trained by your family's silences. The investigator's AP is spent; the deeper content is held until the threshold fires.
 
@@ -725,7 +725,7 @@ This card also fires your first threshold pressure — you realize you're implic
 
 <div class="card" markdown="1">
 
-#### Margot Ridley — Card 4 — The Instigator's commission (deeper threshold)
+#### Margot Ridley — Card 4 — Cordelia Vance's commission (deeper threshold)
 **Type:** Elicited
 
 **Threshold:** Card 3 has surfaced (theft confessed) AND additional pressure has been applied — the investigation is closing on the larger conspiracy (Albie Finch has surfaced the office break-in, OR Cordelia Vance's questioning pattern has been observed via her Card 1, OR direct Hot Seat pressure). You will name your client only when staying silent costs more than naming.
@@ -1095,7 +1095,7 @@ A draft letter on the desk, never sent, dated the morning of the ball. Clinical 
 
 <div class="card" markdown="1">
 
-#### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) — Card 5 — The Witness's pocketed document (if recovered)
+#### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) — Card 5 — Albie Finch's pocketed document (if recovered)
 
 **Access:** Staff/board, plus Albie Finch surfacing the document
 A loose document Albie Finch took during the break-in without understanding its significance. The document is a handwritten lineage chart of the Ashford line in Edward Whitfield's hand — terse, oblique, filed among financial papers but genealogical in content. Names William Ashford (d. 1908), traces descendants including Daniel Ashford (Daniel Ashford, annotated "active — anniversary outreach planned"), and includes James Pendle (the previous whistleblower, annotated "silenced, complete"). Not surfaceable from the office investigation directly; the document left with Albie Finch during the break-in. See [`witness.md`](characters/witness.md) Card 2 for the full content.
@@ -1212,11 +1212,11 @@ The victim's body is in the small room, positioned with care, no signs of strugg
 **Access:** Investigative (GM-controlled, requires examination of the body)
 The victim's small leather notebook is on his person, found when investigators examine the body carefully. Seven entries, terse and coded:
 1. First embezzlement distribution — figure, business abbreviation, checkmark
-2. Researcher's suppression — deliberate, completed
-3. Claimant contact — pending, deliberate outreach
-4. Fraudster — circle (unresolved)
-5. Fraudster — dash (decision made, release pending)
-6. Protector — atypical response, resistance elevated, source unclear, monitor, caution
+2. Felix Bramwell's suppression — deliberate, completed
+3. Daniel Ashford contact — pending, deliberate outreach
+4. Marcus Calder — circle (unresolved)
+5. Marcus Calder — dash (decision made, release pending)
+6. Diana Marlowe — atypical response, resistance elevated, source unclear, monitor, caution
 7. Day before ball: "Remaining: F. — release pending. C. — account to be settled. Planned: A. — file transfer, ball. Board — their problem now. Last night."
 The transfer to Beatrice Ellis is absent from completed entries — final action never recorded.
 
@@ -1275,7 +1275,7 @@ Cross-referencing this with other cards is required to interpret. The courtesy-a
 
 <div class="card" markdown="1">
 
-#### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 4 — Instigator's access revocation
+#### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) — Card 4 — Cordelia Vance's access revocation
 
 **Access:** Board / persuasion
 A formal administrative record. Cordelia Vance's authorized access to the victim's private office was revoked recently — within the last few weeks. Reference number, terse procedural note. Reason for revocation is not in the paper trail. Timing suspicious relative to the office break-in.

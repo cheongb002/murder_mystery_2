@@ -85,17 +85,27 @@ ROLE_TO_NAME = {
 
 
 def substitute_working_titles(text: str) -> str:
+    """Replace GM-side working titles with player-facing character names.
+
+    Handles every common form: 'THE X' (all-caps), '[Tt]he X' (sentence-case
+    with case-insensitive article), bare capitalised 'X' and 'X's' (possessive).
+    Special case for 'THE SECOND BOARD MEMBER' / 'Jonathan Holst' multi-word.
+    """
     text = text.replace("THE SECOND BOARD MEMBER", "Jonathan Holst")
     text = text.replace("the Second Board Member", "Jonathan Holst")
     for role, name in ROLE_TO_NAME.items():
-        text = re.sub(rf"THE {role}\b", name, text)
-        text = re.sub(rf"\bthe {role.title()}\b", name, text)
-    text = re.sub(r"\bthe Protégé\b", "Olivia Tremaine", text)
-    text = re.sub(r"THE PROTÉGÉ\b", "Olivia Tremaine", text)
-    bare_pattern = re.compile(
-        r"(?<=[\s+,])(" + "|".join(re.escape(r.title()) for r in ROLE_TO_NAME) + r")(?=\s*[+,])"
-    )
-    text = bare_pattern.sub(lambda m: ROLE_TO_NAME[m.group(1).upper()], text)
+        title = role.title()
+        # All-caps 'THE PROTECTOR' or 'THE PROTECTOR's' (rare)
+        text = re.sub(rf"\bTHE {role}('s)?\b", lambda m, n=name: f"{n}{m.group(1) or ''}", text)
+        # Sentence-case 'the Protector' or 'The Protector', with optional possessive
+        text = re.sub(rf"\b[Tt]he {title}('s)?\b", lambda m, n=name: f"{n}{m.group(1) or ''}", text)
+        # Bare capitalised role: 'Protector', 'Protector's' — useful for titles and
+        # notebook entries like 'Researcher's suppression' or 'Claimant contact'
+        text = re.sub(rf"\b{title}('s)?\b", lambda m, n=name: f"{n}{m.group(1) or ''}", text)
+    # Protégé special-case (.title() doesn't preserve the é correctly)
+    text = re.sub(r"\b[Tt]he Prot[ée]g[ée]('s)?\b", lambda m: f"Olivia Tremaine{m.group(1) or ''}", text)
+    text = re.sub(r"\bTHE PROT[ÉE]G[ÉE]('s)?\b", lambda m: f"Olivia Tremaine{m.group(1) or ''}", text)
+    text = re.sub(r"\bProt[ée]g[ée]('s)?\b", lambda m: f"Olivia Tremaine{m.group(1) or ''}", text)
     return text
 
 

@@ -516,7 +516,7 @@ If she's threshold has fired, she surfaces. Otherwise, she deflects.
 
 <div class="card" markdown="1">
 
-#### Margot Ridley · Card 4: The Instigator's commission
+#### Margot Ridley · Card 4: Cordelia Vance's commission
 
 *Elicited · gated*
 
@@ -778,7 +778,7 @@ A draft letter on the desk, never sent, dated the morning of the ball. Clinical 
 
 <div class="card" markdown="1">
 
-#### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) · Card 5: The Witness's pocketed document (if recovered)
+#### LOCATION 2 (THE VICTIM'S PRIVATE OFFICE) · Card 5: Albie Finch's pocketed document (if recovered)
 
 *Observable · Access: Staff/board, plus Albie Finch surfacing the document*
 
@@ -874,11 +874,11 @@ The victim's body is in the small room, positioned with care, no signs of strugg
 
 The victim's small leather notebook is on his person, found when investigators examine the body carefully. Seven entries, terse and coded:
 1. First embezzlement distribution — figure, business abbreviation, checkmark
-2. Researcher's suppression — deliberate, completed
-3. Claimant contact — pending, deliberate outreach
-4. Fraudster — circle (unresolved)
-5. Fraudster — dash (decision made, release pending)
-6. Protector — atypical response, resistance elevated, source unclear, monitor, caution
+2. Felix Bramwell's suppression — deliberate, completed
+3. Daniel Ashford contact — pending, deliberate outreach
+4. Marcus Calder — circle (unresolved)
+5. Marcus Calder — dash (decision made, release pending)
+6. Diana Marlowe — atypical response, resistance elevated, source unclear, monitor, caution
 7. Day before ball: "Remaining: F. — release pending. C. — account to be settled. Planned: A. — file transfer, ball. Board — their problem now. Last night."
 The transfer to Beatrice Ellis is absent from completed entries — final action never recorded.
 
@@ -924,7 +924,7 @@ Cross-referencing this with other cards is required to interpret. The courtesy-a
 
 <div class="card" markdown="1">
 
-#### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) · Card 4: Instigator's access revocation
+#### LOCATION 5 (THE ENTRANCE AND RECEPTION AREA) · Card 4: Cordelia Vance's access revocation
 
 *Observable · Access: Board / persuasion*
 

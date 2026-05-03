@@ -71,25 +71,24 @@ def substitute_working_titles(text: str) -> str:
     text = text.replace("THE SECOND BOARD MEMBER", "Jonathan Holst")
     text = text.replace("the Second Board Member", "Jonathan Holst")
 
-    # All-caps and sentence-case "the X" forms
+    # All four forms per role: THE X / [Tt]he X / bare X / X's possessive
     for role, name in ROLE_TO_NAME.items():
-        # "THE PROTECTOR"
-        text = re.sub(rf"THE {role}\b", name, text)
-        # "the Protector"
-        text = re.sub(
-            rf"\bthe {role.title()}\b",
-            name,
-            text,
-        )
-        # Special-case the role with é for Protégé
-        if role == "PROTEGE":
-            continue
+        title = role.title()
+        # All-caps "THE PROTECTOR" and "THE PROTECTOR's"
+        text = re.sub(rf"\bTHE {role}('s)?\b", lambda m, n=name: f"{n}{m.group(1) or ''}", text)
+        # Sentence-case '[Tt]he Protector' and '[Tt]he Protector's'
+        text = re.sub(rf"\b[Tt]he {title}('s)?\b", lambda m, n=name: f"{n}{m.group(1) or ''}", text)
+        # Bare capitalised 'Protector' and 'Protector's' — catches notebook
+        # entries ('Researcher's suppression', 'Claimant contact') and titles
+        # ('The Instigator's commission' once 'The' has been consumed above
+        # would still leave bare 'Instigator's' if the pattern misses; this
+        # is a safety net).
+        text = re.sub(rf"\b{title}('s)?\b", lambda m, n=name: f"{n}{m.group(1) or ''}", text)
 
-    # Protégé special-case (lowercase "Protege" needs "Protégé" + "Protege" forms)
-    text = re.sub(r"\bthe Protégé\b", "Olivia Tremaine", text)
-    text = re.sub(r"\bthe Protege\b", "Olivia Tremaine", text)
-    text = re.sub(r"THE PROTÉGÉ\b", "Olivia Tremaine", text)
-    text = re.sub(r"THE PROTEGE\b", "Olivia Tremaine", text)
+    # Protégé special-case (.title() doesn't preserve the é correctly)
+    text = re.sub(r"\b[Tt]he Prot[ée]g[ée]('s)?\b", lambda m: f"Olivia Tremaine{m.group(1) or ''}", text)
+    text = re.sub(r"\bTHE PROT[ÉE]G[ÉE]('s)?\b", lambda m: f"Olivia Tremaine{m.group(1) or ''}", text)
+    text = re.sub(r"\bProt[ée]g[ée]('s)?\b", lambda m: f"Olivia Tremaine{m.group(1) or ''}", text)
 
     # Bare-role list patterns: "X + Y + Z" or "X, Y, Z" sequences in cross-references.
     # Only substitute if surrounded by ' + ' or ', ' separators (cipher-fragment lists).
@@ -287,6 +286,10 @@ def main() -> int:
         if not section:
             print(f"[warn] no cards section found in: {packet_path}")
             continue
+        # Substitute residual working titles in the extracted packet content
+        # (the packets may still contain 'The Instigator's commission' and
+        # similar leftovers that survived the original substitution pass).
+        section = substitute_working_titles(section)
         pieces.append(f"### {name}")
         pieces.append("")
         pieces.append(reformat_card_section(section, name))
