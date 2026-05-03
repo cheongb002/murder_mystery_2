@@ -68,11 +68,14 @@ To casual inspection: period-appropriate. To an authenticator's close examinatio
 
 *Off-site at game start; produced for examination after Margot Ridley's threshold fires (her Card 3) and she discloses the location.*
 
-The original Victorian memorial commission. Visually similar to the replica but examination reveals authentic patina, correct dimensions, period-consistent craquelure. On the underside of the base, finely engraved:
+The original Victorian memorial commission — a small bronze plaque, hand-sized, the kind of thing a private commission would produce as a memorial keepsake. Visually similar to the replica but examination reveals authentic patina, correct dimensions, period-consistent craquelure. The inscription is engraved on the face of the plaque:
 
-***"To William, with gratitude. 1887. — A.C."***
+> *In memory of what was taken, not lost.*
+> *W. — chosen, rightful, erased.*
+> *That the truth may outlast the teller.*
+> *Westhaven, 1887*
 
-"A.C." is Augustus Crestline. The inscription proves William Ashford was alive in 1887 — five years after the falsified death certificate dated 1882 that allowed Edmund Crestline to seize the inheritance.
+The "W." is William Ashford. The plaque is his own commission — a private memorial for what Edmund Crestline took from him. Westhaven is the town where he rebuilt his life under the Ashford name; 1887 dates the commission five years after the death certificate filed in his name in 1882. The plaque proves William was alive after his "official" death — and that he knew exactly what had been done to him.
 
 </div>
 

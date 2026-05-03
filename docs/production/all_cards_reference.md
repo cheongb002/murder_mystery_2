@@ -1164,13 +1164,13 @@ The exhibition floor's staff incident log includes two relevant entries from the
 #### LOCATION 4 (THE EAST CORRIDOR + SMALL ROOM) — Card 1 — The founding photograph (close examination)
 
 **Access:** Any
-The framed founding photograph hangs in the east corridor. A brass plaque beneath identifies it: *"Augustus Crestline at the opening of The Crestline Museum, 1887."*
+The framed founding photograph hangs in the east corridor. A brass plaque beneath identifies it: *"Augustus Crestline at the founding of The Crestline Museum, 1880."*
 
 Close examination of the photograph itself reveals more than the plaque acknowledges:
 
 - A second man stands at the edge of the frame — partially visible, slightly out of focus, but unmistakably part of the moment. Formally dressed for the occasion. His position is nearer to Augustus than to the observing guests behind him, and his posture suggests participation in the ceremony rather than bystander presence. The plaque does not name him.
 - An investigator who has also seen Daniel Ashford's family photograph can compare directly: the two photographs are of the same moment from slightly different angles. In Daniel Ashford's version, the second man is clearly framed and identifiable; in the museum's version, he is partially obscured. The two images depict the same person.
-- The 1887 date appears in at least two other places among the museum's holdings: inscribed on the original centrepiece artifact (when surfaced), and on the inscription Theodore Crestline carries on the locket. The recurrence of 1887 across these artifacts is too consistent to be coincidence.
+- The 1880 date matters. It places the photograph in Augustus Crestline's lifetime and *before* the death certificate filed for William Ashford in 1882. The museum's published history records Augustus as the founder; the photograph confirms a second man was present at the founding ceremony alongside him — alive and treated as a participant — two years before he was officially declared dead.
 
 
 </div>
