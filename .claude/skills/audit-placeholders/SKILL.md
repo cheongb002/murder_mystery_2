@@ -5,110 +5,60 @@ description: Use when auditing player-facing documents for residual placeholder 
 
 # Auditing for Placeholder Names
 
-The game uses GM-side **working titles** (`THE PROTECTOR`, `THE CLAIMANT`, etc.) throughout the design layer. Player-facing documents must use **character names** (Diana Marlowe, Daniel Ashford, etc.). This skill is the audit pass that catches residuals.
-
-## Scope of player-facing files to audit
-
-```
-docs/production/packets/*.md           (16 character packets, skip _template.md)
-docs/production/player_intro.md
-docs/production/master_roleplay_prompts.md
-docs/production/cast_list.md
-docs/production/all_cards_reference.md
-docs/production/investigator_cards.md
-docs/production/props/*.md             (8 prop documents)
-```
-
-Skip these — they are GM-side and intentionally use working titles:
-
-```
-docs/story_bible.md
-docs/information_web.md
-docs/locations.md
-docs/gm_run_sheet.md
-docs/casting.md
-docs/characters/*.md
-docs/production/prop_list.md
-docs/production/pre_game_briefings.md
-docs/production/gm_timeline_cheatsheet.md
-docs/production/gm_cue_cards.md
-docs/production/packets/_template.md
-```
-
-## What counts as a placeholder
-
-Any of these forms appearing in a player-facing file:
-
-| Form | Example | Should be |
-|---|---|---|
-| All-caps | `THE PROTECTOR`, `THE PROTECTOR's` | character name |
-| All-caps multi-word | `THE SECOND BOARD MEMBER` | `Jonathan Holst` |
-| Sentence-case `the X` | `the Reporter`, `the Fraudster's situation` | character name |
-| Sentence-start `The X` | `The Instigator's commission`, `The Witness's pocketed document` | character name |
-| Bare capitalised | `Reporter's whistleblower`, `Researcher's suppression`, `Claimant contact` | character name |
-| Possessive bare | `Fraudster's domain`, `Heir's grandmother` | `<Name>'s` |
-
-## The 16 working titles and their character names
-
-```
-PROTECTOR  →  Diana Marlowe
-FRAUDSTER  →  Marcus Calder
-INSTIGATOR →  Cordelia Vance
-RESEARCHER →  Felix Bramwell
-STEWARD    →  Helen Ashby
-CHEMIST    →  Adrian Pemberton
-WITNESS    →  Albie Finch
-LATECOMER  →  Owen Hargrove
-PROTÉGÉ    →  Olivia Tremaine
-REPORTER   →  Rachel Donovan
-CLAIMANT   →  Daniel Ashford
-PARTNER    →  Margaret Holroyd
-THIEF      →  Margot Ridley
-HEIR       →  Theodore Crestline
-ANCHOR     →  Beatrice Ellis
-SECOND BOARD MEMBER →  Jonathan Holst
-```
+The game uses GM-side **working titles** (`THE PROTECTOR`, `THE CLAIMANT`, etc.) throughout the design layer. Player-facing documents must use **character names** (Diana Marlowe, Daniel Ashford, etc.). This skill catches residuals via a Python audit script — no per-file Claude reads required.
 
 ## How to run the audit
 
-The Grep tool is sufficient. One pattern catches every form:
-
 ```
-\b(THE |The |the )?(Protector|Fraudster|Steward|Witness|Instigator|Protégé|Protege|Latecomer|Anchor|Reporter|Claimant|Heir|Chemist|Partner|Thief|Researcher|Second Board Member)('s)?\b
+python scripts/audit_placeholders.py
 ```
 
-Plus the all-caps versions (in case `re` is case-sensitive on your platform):
+The script:
 
-```
-\bTHE (PROTECTOR|FRAUDSTER|STEWARD|WITNESS|INSTIGATOR|PROTÉGÉ|PROTEGE|LATECOMER|ANCHOR|REPORTER|CLAIMANT|HEIR|CHEMIST|PARTNER|THIEF|RESEARCHER|SECOND BOARD MEMBER)('S)?\b
-```
+- scans every player-facing markdown file (16 packets, the production reference docs, the 8 prop documents, the all-cards reference, the investigator cards)
+- skips GM-side files (story_bible, information_web, locations, gm_run_sheet, casting, characters/, prop_list, the GM-side production docs, and `_template.md`) — those intentionally use working titles
+- reports findings as `file:line: 'matched text' -> 'suggested name' (role: X)`
+- exits **0** if clean, **1** if any placeholders found
 
-Restrict the `path` to the player-facing directory list above.
+Add `-q` for errors-only output suitable for CI / pre-commit checks.
 
-**Each match is a finding** — file, line number, the placeholder, and the character name it should be.
+## What the script catches
+
+Three forms per role, plus the Protégé/Second-Board-Member special cases:
+
+| Form | Example | Becomes |
+|---|---|---|
+| All-caps | `THE PROTECTOR`, `THE PROTECTOR'S` | `Diana Marlowe` / `Diana Marlowe's` |
+| Sentence-case `[Tt]he X` | `the Reporter`, `The Instigator's commission` | `Rachel Donovan` / `Cordelia Vance's commission` |
+| Bare capitalised | `Researcher's suppression`, `Claimant contact` | `Felix Bramwell's suppression` / `Daniel Ashford contact` |
+
+Roles handled (16): PROTECTOR, FRAUDSTER, INSTIGATOR, RESEARCHER, STEWARD, CHEMIST, WITNESS, LATECOMER, REPORTER, CLAIMANT, PARTNER, THIEF, HEIR, ANCHOR, PROTÉGÉ, SECOND BOARD MEMBER.
 
 ## What to do with findings
 
-Two paths depending on where the placeholder is:
+Two paths depending on where the placeholder lives:
 
-**1. In the source markdown (a packet, prop, or one of the production reference docs).** Apply the substitution to the source file directly. The packets were drafted from the GM-side character files and may still contain leftovers. Use `scripts/substitute_working_titles.py` for a programmatic pass, or hand-edit if it's a one-off.
+**1. In a source markdown** (`docs/production/packets/*.md` or `docs/production/props/*.md`).
+The packets/props are the canonical source. Edit the source file directly to replace the placeholder. For batch fixes against the packets, `scripts/substitute_working_titles.py` runs the substitution programmatically across all 16 packet files.
 
-**2. In a generated/derived file (`all_cards_reference.md`, `investigator_cards.md`).** These regenerate from `scripts/build_all_cards.py` and `scripts/build_investigator_cards.py`. The placeholder almost certainly leaked because the build script's `substitute_working_titles()` function missed a form. Update the substitution function to handle the new pattern; the next regen cleans it up.
+**2. In a derived/generated file** (`docs/production/all_cards_reference.md`, `docs/production/investigator_cards.md`).
+These regenerate from the source via `scripts/build_all_cards.py` and `scripts/build_investigator_cards.py`. The placeholder is almost certainly leaking because the build script's `substitute_working_titles()` function missed a form. Update the substitution function to handle the new pattern; the next regeneration will be clean.
 
 The substitution functions in both build scripts should handle four forms per role:
-1. `\bTHE {ROLE}('s)?\b`
+1. `\bTHE {ROLE}('S)?\b`
 2. `\b[Tt]he {Title}('s)?\b`
 3. `\b{Title}('s)?\b` (bare capitalised — the safety-net catch)
-4. Special-case the multi-word `Second Board Member` and the accented `Protégé` separately.
+4. Special-case `Second Board Member` (multi-word) and `Protégé` (accent) separately.
+
+After applying fixes, re-run `python scripts/audit_placeholders.py` until it exits 0.
 
 ## Verification
 
-After applying fixes and regenerating dependent files, re-run the audit grep. **Zero matches** in the player-facing scope is the target. Any remaining matches are either:
-- Legitimate uses (extremely rare — flag and decide)
-- New patterns the substitution function still doesn't catch (extend the function)
+The audit is the verification: if `audit_placeholders.py` exits 0 and reports "No placeholders found", the player-facing scope is clean. Any non-zero exit means there's still a leak; the reported file:line points to it directly.
 
 ## Related context
 
+- `scripts/audit_placeholders.py` — the script (this skill's runtime)
 - `scripts/substitute_working_titles.py` — one-shot pass against the source packets
 - `scripts/build_all_cards.py` and `scripts/build_investigator_cards.py` — the build pipeline; they call `substitute_working_titles()` during extraction
-- `docs/production/packets/_template.md` — documents the substitution convention; intentionally references working titles in design instructions
+- `docs/production/packets/_template.md` — documents the substitution convention; intentionally references working titles in design instructions and is excluded from the audit
