@@ -236,7 +236,10 @@ pre {
   font-size: 9.5pt;
   line-height: 1.35;
   white-space: pre-wrap;
-  page-break-inside: avoid;
+  /* Intentionally NOT page-break-inside: avoid -- long code blocks (e.g.
+   * the lineage chart) need to wrap across pages naturally. Forcing them
+   * to stay on one page pushes the whole block to the next page and
+   * leaves the previous page empty. */
 }
 hr {
   border: none;
