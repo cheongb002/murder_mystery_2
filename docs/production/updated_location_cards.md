@@ -1,6 +1,6 @@
 # Updated Location Cards
 
-*Replacement cards for the investigator handout deck. Reprint these four pages and slot them in; no other cards have changed.*
+*Replacement cards for the investigator handout deck. Reprint these and slot them in.*
 
 <div class="card" markdown="1">
 

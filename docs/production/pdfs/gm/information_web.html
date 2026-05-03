@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>information_web</title>
+<style>
+@page { size: letter; margin: 0.75in; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  color: #1d1d1d;
+  max-width: 7in;
+  margin: 0 auto;
+}
+h1 {
+  font-size: 22pt;
+  border-bottom: 2px solid #333;
+  padding-bottom: 0.3em;
+  margin-top: 0;
+  letter-spacing: 0.02em;
+}
+h2 {
+  font-size: 15pt;
+  margin-top: 1.6em;
+  border-bottom: 1px solid #999;
+  padding-bottom: 0.15em;
+}
+h3 {
+  font-size: 12.5pt;
+  margin-top: 1.2em;
+  color: #2a2a2a;
+}
+h4 {
+  font-size: 11.5pt;
+  margin-top: 0.4em;
+  margin-bottom: 0.4em;
+  color: #1a1a1a;
+}
+em { color: #555; }
+strong { color: #111; }
+blockquote {
+  border-left: 3px solid #888;
+  margin: 0.8em 0 0.8em 0.2em;
+  padding: 0.2em 0 0.2em 1em;
+  color: #333;
+  font-style: italic;
+}
+blockquote em { font-style: normal; }
+code {
+  font-family: Consolas, "SF Mono", monospace;
+  background: #f3f3f3;
+  padding: 0 4px;
+  border-radius: 3px;
+  font-size: 0.92em;
+}
+pre {
+  font-family: Consolas, "SF Mono", monospace;
+  background: #f7f7f7;
+  border-left: 3px solid #888;
+  padding: 0.7em 1em;
+  font-size: 9.5pt;
+  line-height: 1.35;
+  white-space: pre-wrap;
+  /* Intentionally NOT page-break-inside: avoid -- long code blocks (e.g.
+   * the lineage chart) need to wrap across pages naturally. Forcing them
+   * to stay on one page pushes the whole block to the next page and
+   * leaves the previous page empty. */
+}
+hr {
+  border: none;
+  border-top: 1px solid #bbb;
+  margin: 1.5em 0;
+}
+ul, ol { margin-left: 1.2em; padding-left: 0.5em; }
+li { margin-bottom: 0.35em; }
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+  font-size: 10.5pt;
+}
+th, td {
+  border: 1px solid #bbb;
+  padding: 0.45em 0.7em;
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background: #ececec;
+  font-weight: bold;
+}
+p { margin: 0.5em 0; }
+.card {
+  border: 1.5px solid #333;
+  border-radius: 4px;
+  padding: 0.8em 1.1em 0.5em 1.1em;
+  margin: 0.9em 0;
+  background: #fcfcfa;
+  page-break-inside: avoid;
+}
+.card h4 {
+  margin-top: 0;
+  border-bottom: 1px dotted #aaa;
+  padding-bottom: 0.25em;
+}
+.card hr { display: none; }
+</style>
+</head><body>
+<h1>THE UNVEILING — INFORMATION WEB</h1>
+<p><em>GM reference document. Cross-character views: thread resolution paths, key interaction pairs, timelines, thin spots, and locked design decisions.</em>
+<em>Per-character knowledge matrices live in <a href="characters/"><code>characters/</code></a> — one file per character.</em>
+<em>Not for player distribution.</em></p>
+<hr />
+<h2>HOW TO READ THIS DOCUMENT</h2>
+<p><strong>Starting knowledge</strong> = what a character knows at the beginning of the game, from their packet alone. (See individual files in <a href="characters/"><code>characters/</code></a>.)
+<strong>Needs from others</strong> = what they must learn through interaction to complete their arc or threshold. (Same.)
+<strong>Unlocks</strong> = what revelations they can contribute to, and under what conditions. (Same.)
+<strong>Key interactions</strong> = specific character pairs whose conversation produces meaningful information exchange. (Part Two of this doc.)</p>
+<p>The three-clue rule applies throughout: every key conclusion must have at least three independent paths leading to it. Thin spots (fewer than three paths) are flagged for remediation.</p>
+<hr />
+<h2>PART ONE: THREAD RESOLUTION PATHS</h2>
+<h3>THREAD ONE — THE MURDER</h3>
+<p><em>Required conclusion: The Protector applied contact poison to the centrepiece artifact ~1 hour before the victim&rsquo;s death.</em></p>
+<p><strong>Sub-conclusion A: The poison method</strong></p>
+<p>Path 1 (Physical): UV light reveals residue on artifact surface + victim&rsquo;s fingers → establishes contact poison, points to anyone who touched artifact pre-event
+Path 2 (Expert): Chemist recognizes the method as identical to the previous murder compound → confirms Protector&rsquo;s capability and connection
+Path 3 (Circumstantial): Fraudster&rsquo;s articulated suspicions about the Protector&rsquo;s buried past → raises the question of prior history, pointing investigators toward the Chemist for confirmation
+<strong>Redundancy: ADEQUATE — Path 3 functions as a pointer to Path 2 rather than independent evidence. UV evidence surfacing (three independent paths in Part Six) triggers both Path 1 and Path 2, so the murder remains solvable; design choice is to accept Fraudster&rsquo;s contribution as suspicion-only rather than concrete knowledge of the Protector&rsquo;s past.</strong></p>
+<p><strong>Sub-conclusion B: The Protector&rsquo;s access to the artifact</strong></p>
+<p>Path 1 (Documentary): Museum access records show an anomaly in the pre-event hours → someone was near the artifact who shouldn&rsquo;t have been
+Path 2 (Eyewitness): A character saw the Protector near the artifact before the event → direct observation
+Path 3 (Relational): Protector&rsquo;s connection to the Fraudster → museum staff access through Fraudster&rsquo;s institutional position
+<strong>Redundancy: ADEQUATE — needs Path 2 eyewitness to be specifically assigned to a character. Recommend: THE STEWARD or THE RESEARCHER noticed something but didn&rsquo;t register its significance at the time.</strong></p>
+<p><strong>Sub-conclusion C: The Protector&rsquo;s motive</strong></p>
+<p>Path 1 (Direct): Fraudster reveals they were approaching a breaking point and were going to confess → establishes what the Protector was protecting
+Path 2 (Victim&rsquo;s behavior): Multiple characters note the victim recently seemed to be applying new pressure to someone → points toward the Fraudster as the target
+Path 3 (Historical): Chemist reveals the previous murder was motivated by the same protective logic → pattern of behavior
+<strong>Redundancy: ADEQUATE</strong></p>
+<p><strong>Sub-conclusion D: The timeline connection</strong></p>
+<p>Path 1 (Anchor): Latecomer&rsquo;s approximate time of death → establishes when victim was already dead
+Path 2 (Witness): Witness&rsquo;s partial memory places them in the office during the poisoning window → indirectly confirms the artifact was accessible
+Path 3 (Last conversations): Multiple characters spoke to the victim in his final hour → establish he was functioning normally post-poisoning, narrowing the poisoning window
+<strong>Redundancy: STRONG</strong></p>
+<p><strong>Overall murder solution redundancy: ADEQUATE. Flag: assign the artifact eyewitness specifically.</strong></p>
+<hr />
+<h3>THREAD TWO — THE FAMILY SECRET</h3>
+<p><em>Required conclusion: The Crestline ancestor faked the Ashford ancestor&rsquo;s death to steal the inheritance. The museum&rsquo;s founding legacy belongs to the Ashford line.</em></p>
+<p><strong>Sub-conclusion A: The two families share an origin</strong></p>
+<p>Path 1 (Visual): Claimant&rsquo;s photograph + east corridor photograph → same image, confirms connection
+Path 2 (Documentary): Researcher&rsquo;s provenance documentation names the Ashford ancestor in connection with the collection&rsquo;s origin
+Path 3 (Testimonial): Reporter&rsquo;s whistleblower materials describe the family connection
+<strong>Redundancy: STRONG</strong></p>
+<p><strong>Sub-conclusion B: The falsification</strong></p>
+<p>Path 1 (Documentary): Falsified death record in museum archive → directly contradicts the inscription date
+Path 2 (Researcher): Their suppressed paper approaches this from the provenance angle — draft contains relevant findings
+Path 3 (Reporter): Whistleblower was close to finding the death record — their materials point to its location
+Path 4 (Partner): Knows the family history — can confirm the falsification if their threshold is triggered
+<strong>Redundancy: STRONG — four paths</strong></p>
+<p><strong>Sub-conclusion C: The inscription + death record cross-reference (the proof)</strong></p>
+<p>Path 1: Inscription on the artifact + death record from archive → the definitive proof, requires both
+Path 2: Researcher&rsquo;s full provenance paper + inscription → academic confirmation
+Path 3: Claimant&rsquo;s family knowledge + inscription + Reporter&rsquo;s materials → assembled from personal + documentary + journalistic sources
+<strong>Redundancy: STRONG — but all paths require the inscription. The artifact being the centrepiece means it&rsquo;s accessible. The Thief&rsquo;s replica complicates this — the inscription must be on the original, which the Thief stole. The Thief&rsquo;s threshold eventually surfaces the original&rsquo;s location.</strong></p>
+<p>⚠️ <strong>FLAG: The Thief stealing the original artifact means the inscription is temporarily inaccessible. This is actually a good puzzle complication — investigators must find the original to complete the proof. But it means the Thief&rsquo;s threshold needs to surface before the family secret can be fully resolved. Build a mid-game pressure point that triggers the Thief.</strong></p>
+<p><strong>Sub-conclusion D: The present-day stakes</strong></p>
+<p>Path 1: Claimant assembles the full picture — what the Crestline family holds and what it means for the Ashford line
+Path 2: Heir&rsquo;s fragment investigation leads them to understand what the museum wing actually represents
+Path 3: Partner&rsquo;s disclosure to the Heir — the retainer telling the family member what the retainer has always known
+<strong>Redundancy: ADEQUATE</strong></p>
+<hr />
+<h3>THREAD THREE — THE INSTITUTIONAL CONSPIRACY</h3>
+<p><em>Required conclusion: The victim coerced the archaeologist into compounding fraud; the collection is largely fabricated; research was systematically suppressed.</em></p>
+<p><strong>Sub-conclusion A: The fraud itself</strong></p>
+<p>Path 1 (Direct): Fraudster&rsquo;s threshold — direct confession of the fraud and the coercion
+Path 2 (Expert): Chemist describes the leverage structure and the authentication arrangement
+Path 3 (Documentary): Researcher&rsquo;s suppressed paper describes provenance anomalies consistent with fabrication
+Path 4 (Circumstantial): Steward&rsquo;s acknowledged willful ignorance — she suspected and chose not to look
+<strong>Redundancy: STRONG</strong></p>
+<p><strong>Sub-conclusion B: The suppression mechanism</strong></p>
+<p>Path 1: Researcher describes their paper being killed and the stated reasons (all false)
+Path 2: Steward acknowledges board decisions that blocked legitimate scholarship
+Path 3: Chemist describes which authentication findings were buried as private leverage
+<strong>Redundancy: ADEQUATE</strong></p>
+<p><strong>Sub-conclusion C: The leverage structure</strong></p>
+<p>Path 1: Fraudster describes the victim&rsquo;s operating method — found one fraud, created many more
+Path 2: Chemist describes being leveraged for the previous murder
+Path 3: Multiple characters describe the funding dependency and its consequences
+<strong>Redundancy: STRONG</strong></p>
+<hr />
+<h3>THREAD FOUR — THE BOARD CONSPIRACY</h3>
+<p><em>Required conclusion: Board members embezzled museum funds; victim distributed to unwitting recipients; Instigator arranged the diversion and office break-in.</em></p>
+<p><strong>Sub-conclusion A: The embezzlement existed</strong></p>
+<p>Path 1: Instigator or Second Board Member&rsquo;s threshold — direct admission
+Path 2: Steward&rsquo;s threshold — reluctant acknowledgment
+Path 3: Financial records fragments assembled through the cipher
+<strong>Redundancy: ADEQUATE — cipher path needs to be robustly designed</strong></p>
+<p><strong>Sub-conclusion B: The Instigator commissioned the Thief as a diversion</strong></p>
+<p>Path 1 (Primary): Thief&rsquo;s threshold — reveals commission source when facing murder implication
+Path 2 (Secondary): Witness reveals the office break-in → confirms the diversion structure
+Path 3 (Tertiary): Instigator&rsquo;s threshold — direct admission under pressure
+<strong>Redundancy: ADEQUATE</strong></p>
+<p><strong>Sub-conclusion C: The office break-in</strong></p>
+<p>Path 1 (Primary): Witness&rsquo;s threshold — confesses their role as accomplice
+Path 2 (Secondary): Instigator&rsquo;s threshold — admits to the break-in
+Path 3 (Physical): Signs of entry in the office — documentary evidence available to any investigator who looks
+<strong>Redundancy: ADEQUATE — needs Path 3 physical evidence to be designed as a discoverable clue</strong></p>
+<p><strong>Sub-conclusion D: The distributed funds</strong></p>
+<p>Path 1: Financial records fragments assembled via cipher
+Path 2: Board members&rsquo; search behavior — attentive players notice them asking financial questions under murder investigation cover
+Path 3: Unwitting recipients&rsquo; implication surfacing — when the Claimant, Anchor, Thief, or Researcher discover their implication
+<strong>Redundancy: ADEQUATE</strong></p>
+<hr />
+<h2>PART TWO: KEY INTERACTION PAIRS</h2>
+<p>These are conversations the game should be designed to make likely or inevitable. Not forced — but structurally probable given starting knowledge and goals.</p>
+<p><strong>HIGH PRIORITY — game breaks or stalls without these interactions:</strong></p>
+<ol>
+<li>
+<p><strong>CLAIMANT + HEIR</strong> — The photograph moment. Both have a piece of the same image. The connection between the families surfaces here. Make this likely by giving both characters knowledge of the east corridor photograph in their packets.</p>
+</li>
+<li>
+<p><strong>CLAIMANT + RESEARCHER</strong> — The provenance documentation. The Claimant has family context; the Researcher has documentary evidence. Neither can complete their picture without the other. Natural alliance.</p>
+</li>
+<li>
+<p><strong>THIEF + any investigator</strong> — The UV evidence. Once this surfaces, the Thief&rsquo;s threshold triggers and the Instigator is exposed. Make UV evidence surfacing a structured mid-game event rather than leaving it to chance.</p>
+</li>
+<li>
+<p><strong>WITNESS + CLAIMANT or RESEARCHER</strong> — The pocketed document. The Witness has a family thread fragment they don&rsquo;t understand. The Claimant or Researcher can identify it. This interaction bridges board conspiracy and family secret.</p>
+</li>
+<li>
+<p><strong>CHEMIST + any investigator</strong> — The previous murder method. Once UV evidence surfaces and the method is identified, the Chemist&rsquo;s self-preservation threshold triggers. This is the path to the Protector.</p>
+</li>
+</ol>
+<p><strong>MEDIUM PRIORITY — important but have redundant alternatives:</strong></p>
+<ol start="6">
+<li>
+<p><strong>REPORTER + CLAIMANT</strong> — Whistleblower materials corroborate the family story. Natural alliance once both reveal their agendas.</p>
+</li>
+<li>
+<p><strong>REPORTER + CHEMIST</strong> — The whistleblower contacted the Chemist before disappearing. The Reporter knows this. The Chemist knows something about the whistleblower&rsquo;s fate. Uncomfortable conversation.</p>
+</li>
+<li>
+<p><strong>FRAUDSTER + PROTECTOR</strong> — The emotional core of Thread Three. The Fraudster&rsquo;s suspicions about the Protector. The Protector managing those suspicions. This runs all evening as subtext until it becomes text.</p>
+</li>
+<li>
+<p><strong>INSTIGATOR + SECOND BOARD MEMBER</strong> — The internal fracture. Recovery vs. burial. Their private disagreement needs to play out, ideally in front of other characters who can observe but not hear clearly.</p>
+</li>
+<li>
+<p><strong>PROTÉGÉ + SECOND BOARD MEMBER</strong> — The managed relationship. The Second Board Member steering the Protégé. Attentive players will notice the steering. This is how the Second Board Member&rsquo;s role surfaces.</p>
+</li>
+</ol>
+<p><strong>LOWER PRIORITY — enriching but not critical:</strong></p>
+<ol start="11">
+<li>
+<p><strong>HEIR + PARTNER</strong> — The disclosure moment. The retainer telling the family member what the retainer knows. Emotionally significant but happens late, after other threads have surfaced.</p>
+</li>
+<li>
+<p><strong>LATECOMER + CLAIMANT</strong> — Two Ashford-aligned characters finding each other. The Latecomer&rsquo;s moral situation resonates with the Claimant&rsquo;s purpose.</p>
+</li>
+<li>
+<p><strong>STEWARD + RESEARCHER</strong> — The institutional conscience. The board member who chose not to look and the researcher whose work was suppressed. Their conversation produces the institutional fraud&rsquo;s most complete picture.</p>
+</li>
+</ol>
+<hr />
+<h2>PART THREE: TIMELINE — THREE SIMULTANEOUS OPERATIONS</h2>
+<p>The critical window must be established clearly before character packets are written. All three operations happen in overlapping timeframes before or during the early ball.</p>
+<p><strong>OPERATION 1 — The Poisoning (THE PROTECTOR)</strong>
+- Time: Pre-event, during venue setup / early arrival
+- Location: Exhibition floor, near the centrepiece artifact
+- Who was present: Protector (applying poison), possibly one eyewitness who noticed without understanding
+- Evidence left: UV residue on artifact, Protector&rsquo;s presence in access records</p>
+<p><strong>OPERATION 2 — The Theft (THE THIEF)</strong>
+- Time: Overlapping with Operation 1 — the diversion was timed to draw attention during the transition period
+- Location: Exhibition floor, centrepiece artifact
+- Who was present: Thief (stealing and replacing artifact)
+- Evidence left: UV residue on Thief&rsquo;s fingers (from handling poisoned artifact), replica in display case</p>
+<p><strong>OPERATION 3 — The Office Break-in (THE INSTIGATOR + THE WITNESS)</strong>
+- Time: Simultaneous with Operation 2 — the Thief&rsquo;s theft was the cover
+- Location: Victim&rsquo;s private office (separate from exhibition floor)
+- Who was present: Instigator and Witness
+- Evidence left: Signs of entry in office, partial records removed, Witness&rsquo;s pocketed document</p>
+<p><strong>THE VICTIM&rsquo;S FINAL HOUR:</strong>
+- Ball begins. Victim is present, functioning normally (poison not yet fully effective)
+- Victim has final conversations with multiple characters — these interactions are clues
+- Victim collapses / is found dead approximately one hour after the ball begins
+- THE LATECOMER: arrived sometime before the ball, found the victim already dead in a private space — establishes the earliest possible time of death</p>
+<p><strong>Key timeline puzzle:</strong> Players must establish (a) when the artifact was poisoned, (b) when the victim touched it, (c) when the victim died, and (d) connect these three moments as a chain. The Latecomer&rsquo;s anchor, the Witness&rsquo;s partial memory, and the last-conversation accounts together triangulate the full picture.</p>
+<hr />
+<h2>PART FOUR: OPTIONAL CHARACTER IDENTIFICATION</h2>
+<p><strong>Primary optional: THE ANCHOR</strong>
+- Their cipher component can be moved into the clue deck as a physical handout
+- Their physical asset implication can be assigned to another character
+- Their puzzle-anchor function can be distributed across existing characters
+- <strong>Confirmed optional. Game works without them.</strong></p>
+<p><strong>Secondary optional candidate: THE LATECOMER</strong>
+- Their timeline anchor (approximate time of death) is important but not uniquely held — it can be partially reconstructed through the Witness&rsquo;s partial memory and last-conversation accounts
+- Their Ashford sympathizer role adds moral complexity but doesn&rsquo;t carry unique information other characters can&rsquo;t provide
+- Their emotional arc (intended to kill, arrived too late) is compelling but not load-bearing for any thread
+- <strong>Confirmed optional — IF the timeline anchor is redistributed to a clue card that can be found through investigation.</strong></p>
+<p><strong>If both optional characters are absent:</strong> Ensure the following information moves to clue cards or existing characters:
+- Anchor&rsquo;s cipher component → clue deck
+- Anchor&rsquo;s physical asset implication → assign to another unwitting recipient
+- Latecomer&rsquo;s time of death → clue card found near the body
+- Latecomer&rsquo;s Ashford knowledge → already covered by Claimant and Reporter</p>
+<hr />
+<h2>PART FIVE: THIN SPOTS AND REMEDIATION</h2>
+<p><strong>THIN SPOT 1: The artifact eyewitness (Thread One, Sub-conclusion B)</strong>
+Currently no character is specifically assigned to have seen the Protector near the artifact pre-event. This path exists in theory but has no carrier.
+<strong>Remediation:</strong> Assign to THE STEWARD or THE RESEARCHER. Add to their starting knowledge: &ldquo;During the pre-event setup, you noticed [a person matching the Protector&rsquo;s description] near the centrepiece artifact. It seemed slightly odd — guests aren&rsquo;t usually in that area during setup — but you didn&rsquo;t think more of it until now.&rdquo;</p>
+<p>(Status: tentatively placed as Steward Card 1 — see <a href="characters/steward.md"><code>characters/steward.md</code></a>. Locked at the principle level; full evidential text pending deck audit.)</p>
+<p><strong>THIN SPOT 2: The Thief&rsquo;s trigger (Thread Two dependency)</strong>
+The family secret&rsquo;s full resolution requires the inscription, which is on the stolen original artifact. The Thief holds the key to recovering the original but their threshold requires UV evidence to surface. If UV evidence is delayed, the family secret stalls.
+<strong>Remediation:</strong> UV evidence surfacing now uses the distributed-clue approach (see Part Six) — three independent paths, any one triggers the chain.</p>
+<p><strong>THIN SPOT 3: The office break-in physical evidence (Thread Four, Sub-conclusion C)</strong>
+Path 3 (physical signs of entry in the office) exists but isn&rsquo;t currently assigned to anyone. Players who investigate the victim&rsquo;s office should find something.
+<strong>Remediation:</strong> Designed — forced lock with scratch marks and bent latch (visible to any investigator examining the office door). See Part Seven, LOCATION 2.</p>
+<p><strong>THIN SPOT 4: The cipher assembly</strong>
+The cipher reveals embezzlement distribution endpoints. The business name is in the cipher; ownership is discovered through play (separate social deduction step).
+<strong>Remediation:</strong> Confirmed — see Part Six. Cipher fragments distributed across Anchor, Reporter, Researcher.</p>
+<p><strong>THIN SPOT 5: The Protector&rsquo;s previous murder connection to the Chemist</strong>
+The Chemist knows a woman was involved in the previous poisoning but may not have a name. The connection between the Chemist&rsquo;s knowledge and the Protector&rsquo;s identity needs at least one bridging piece.
+<strong>Remediation:</strong> Two corroborating bridges now exist.
+- The Reporter&rsquo;s whistleblower materials include evidence (photographic or documentary) placing the Protector at the previous murder scene — captured by the whistleblower before they disappeared. Not a name — a visual or contextual identifier. When investigators share this with the Chemist, the Chemist recognizes the Protector as the woman they worked with on the previous poisoning.
+- The Heir&rsquo;s Card 3 (elicited) surfaces a vague recognition of the Protector from prior Crestline family gatherings — independently confirming the Protector worked in the Crestline family&rsquo;s orbit. The Heir doesn&rsquo;t know about the previous murder; just contributes the recognition fragment.
+- Together: Reporter places her at the murder scene; Heir places her in the Crestline social circle; Chemist recognizes her as the woman from the poisoning. Three independent, mutually reinforcing fragments.</p>
+<hr />
+<h2>PART SIX: CONFIRMED DESIGN DECISIONS</h2>
+<p><strong>UV evidence — distributed clue approach</strong>
+No fixed UV scan event. Three independent investigation paths:
+- Path 1: Investigating the Thief reveals a strange white residue on their gloves
+- Path 2: Investigating the centrepiece artifact reveals a matching residue
+- Path 3: Investigating the back storage room reveals the poison was accessed recently and traces glow under UV light</p>
+<p>Any one of the three triggers the chain. Players who investigate any of these locations find the evidence through their own agency.</p>
+<p><strong>Eyewitness observation — clue card path</strong>
+The eyewitness observation does not need to be in a character&rsquo;s starting knowledge. A clue card works: &ldquo;During pre-event setup, the access log shows an entry at [time] near the centrepiece display that doesn&rsquo;t match any authorized personnel.&rdquo; Discoverable through investigation of the exhibition floor or museum records.</p>
+<p><strong>Cipher design — confirmed (locked)</strong></p>
+<p>The cipher reveals the embezzlement conduit business: a vendor entity called &ldquo;Aldridge &amp; Co.&rdquo; (placeholder name) through which the embezzled funds were laundered before reaching the four unwitting recipients (Anchor, Thief, Claimant, Researcher).</p>
+<p><strong>Mechanic — cross-reference puzzle.</strong> Players combine documents and the answer emerges through pattern-matching, not decoding. Three fragments distributed across THE ANCHOR, THE REPORTER, and THE RESEARCHER. Two fragments are sufficient to surface the business name and registered owner; three confirm.</p>
+<p><strong>The three fragments:</strong></p>
+<ol>
+<li>
+<p><strong>Anchor&rsquo;s fragment</strong> (<code>anchor.md</code> Card 1 — the file the victim transferred): a transaction log spanning several years. Each entry: date, amount, source (museum accounts), destination. Multiple destinations appear; one (Aldridge &amp; Co.) dominates — appearing in roughly 60% of suspicious transactions. The pattern is visible without decoding.</p>
+</li>
+<li>
+<p><strong>Reporter&rsquo;s fragment</strong> (<code>reporter.md</code> Card 2 — broad whistleblower contents): the whistleblower compiled a &ldquo;names of interest&rdquo; list pairing businesses with their registered owners. The list includes Aldridge &amp; Co., with the registered owner named: <strong>THE STEWARD</strong>.</p>
+</li>
+<li>
+<p><strong>Researcher&rsquo;s fragment</strong> (<code>researcher.md</code> Card 2 — suppressed paper): a footnote in the provenance paper cites Aldridge &amp; Co. as a &ldquo;minor source of supplementary materials&rdquo; for one of the questioned artifacts. The Researcher mentioned the vendor in passing without recognizing its significance.</p>
+</li>
+</ol>
+<p><strong>The registered owner — THE STEWARD.</strong> She signed the formation paperwork during routine board administrative duties without reading it carefully. She is the legal owner of the laundering vehicle. Her existing card 4 (embezzlement participation) surfaces this as part of her threshold-2 reveal.</p>
+<p><strong>Who owns the conduit ≠ who received funds from it.</strong> The four unwitting recipients (Anchor, Thief, Claimant, Researcher) all received funds <em>through</em> Aldridge &amp; Co.. THE STEWARD owns Aldridge &amp; Co. but did not personally receive disbursements through it (her benefits from the embezzlement scheme were institutional — board appointments, speaking opportunities — not laundered cash). The structural separation matters: ownership of the conduit is the most legally exposed position; receiving funds is the most exploited position; the Steward is the former, the unwitting four are the latter.</p>
+<p><strong>Independent corroboration path:</strong> Location 5 has a vendor records card (Card 7 — to be added) where a board-access investigator can directly find Aldridge &amp; Co.&rsquo; registration paperwork and confirm THE STEWARD as the owner without going through the cipher fragments.</p>
+<p><strong>Player count — confirmed at 16</strong>
+14 core solver characters + Anchor and Latecomer as optional/flexible. If both attend: 16 solvers. If one or both drop: their information moves to clue cards as documented in Part Four.</p>
+<p><strong>Vote structure — confirmed</strong>
+Two simultaneous questions:
+1. WHO IS THE MURDERER? → The Protector
+2. WHAT WAS THE VICTIM HIDING? → The embezzlement AND the Crestline family origins (both required for full resolution)</p>
+<p>Players who crack one thread get partial credit. Players who crack both get the complete picture. Debrief reveals how the two secrets intersected in the victim&rsquo;s operation.</p>
+<p><strong>Act structure — confirmed</strong></p>
+<p><strong>ACT ONE — Introduction and first impressions (30 min)</strong>
+What should surface: Basic character relationships, the victim&rsquo;s death announcement, initial suspicions. The Claimant begins working the room. The Protector establishes their cover. The board faction begins their search under cover.
+Key designed beat: UV light scan of the exhibition floor at the end of Act One — a museum official announces a security protocol scan. This surfaces UV evidence on the artifact and on the Thief reliably.</p>
+<p><strong>ACT TWO — Investigation phase (60-75 min)</strong>
+What should surface: The institutional fraud (Fraudster beginning to crack), the family connection (photograph moment), the Thief&rsquo;s threshold (UV evidence has surfaced), the office break-in becoming discoverable.
+Key designed beat: Mid-act release of a second piece of public information — the victim&rsquo;s final calendar or correspondence, showing who he met with in the days before the ball. This surfaces the Claimant&rsquo;s poisoned promise, the Fraudster&rsquo;s crisis conversations, and the board faction&rsquo;s exposure to his changed behavior.</p>
+<p><strong>ACT THREE — Pressure and revelation (30-45 min)</strong>
+What should surface: The Chemist&rsquo;s previous murder knowledge (self-preservation threshold triggered), the family secret&rsquo;s proof (inscription + death record combined), the Second Board Member&rsquo;s relationship with the Protégé surfacing.
+Key designed beat: The original artifact&rsquo;s location surfaces (Thief&rsquo;s threshold), allowing the inscription to be examined.</p>
+<p><strong>ACT FOUR — Final testimonies and vote (20 min)</strong>
+What should surface: Everything remaining. The Protector&rsquo;s confrontation. The Partner&rsquo;s disclosure to the Heir. The full embezzlement picture.
+Vote structure: Two simultaneous questions — WHO IS THE MURDERER? and WHAT WAS THE VICTIM HIDING? — rewarding players who cracked both threads.</p>
+<hr />
+<h2>PART SEVEN: TIMELINE — LOCATION BY LOCATION</h2>
+<p><em>Narrative description of events at each of the five game locations. The formal card-level structure (Observable clue cards, access tiers, three-clue positioning) lives in <a href="locations.md"><code>locations.md</code></a>. This section preserves the timeline narrative for design reference.</em></p>
+<hr />
+<h3>LOCATION 1 — THE STORAGE ROOM</h3>
+<p><em>Staff access only. Restricted. Two separate visits for unrelated reasons.</em></p>
+<p><strong>Visit 1 — The Protector (~6:30–6:50pm, pre-ball during venue setup)</strong>
+- Accessed research chemical storage; removed or disturbed a specific vial
+- Access via the Fraudster&rsquo;s institutional connection — plausible presence during setup as museum staff partner</p>
+<p><strong>Evidence left:</strong>
+- Missing or displaced vial in chemical storage
+- UV trace near chemical storage area
+- Anomalous access log entry — requires cross-referencing to identify the Protector</p>
+<p><strong>Visit 2 — The Second Board Member (~6:45–7:15pm)</strong>
+- Independent search for financial records — unaware the Instigator was searching the office simultaneously
+- Found nothing — financial records not kept here
+- Searched filing area (physically distinct from chemical storage)</p>
+<p><strong>Evidence left:</strong>
+- Disturbed filing area (separate from chemical disturbance)
+- Board member access log entry at unusual time
+- Possible staff witness who noticed them entering or exiting</p>
+<p><strong>Investigative texture:</strong>
+Two distinct disturbances in different areas with different timestamps. Initial assumption that one person caused both is natural misdirection. The Second Board Member&rsquo;s parallel search reveals the board conspiracy&rsquo;s internal fracture — two people with the same goal running separate operations without coordination.</p>
+<hr />
+<h3>LOCATION 2 — THE VICTIM&rsquo;S PRIVATE OFFICE</h3>
+<p><em>Administrative, separate from exhibition floor. Site of the break-in.</em></p>
+<p><strong>Pre-ball — The Victim (~5:00–6:30pm)</strong>
+Present composing correspondence. Half-finished letter left on desk — never sent.</p>
+<p><strong>The Break-in — The Instigator and Witness (~6:50–7:15pm)</strong>
+- Instigator&rsquo;s authorized access recently revoked — logs show legitimate entries up to a cutoff, then nothing
+- Witness forced the lock — scratch marks and bent latch physically visible on door
+- Witness was recruited specifically for this capability
+- Instigator searched methodically; removed a sequential section of financial records
+- Witness found a loose document among peripheral papers — pocketed it without understanding significance
+- Both exited before the ball began</p>
+<p><strong>Evidence left:</strong></p>
+<p><em>Clue 1 — Remaining files:</em>
+A financial document confirming the embezzlement existed, pointing toward encoded records as the complete picture. A pointer, not the answer.</p>
+<p><em>Clue 2 — Missing records gap:</em>
+Sequential gap in otherwise continuous files — a numbered series with a section absent. Observable without specialist knowledge. Confirms deliberate recent removal.</p>
+<p><em>The letter:</em>
+Half-finished draft, clinical and oblique in tone.
+- <strong>Major link:</strong> The Fraudster&rsquo;s situation becoming unstable — a decision approaching. Establishes the victim was actively managing this in the days before the ball. Critical context for the Protector&rsquo;s motive.
+- <strong>Minor link:</strong> Reference to the Protégé by name or identifiable descriptor — the victim knew they had partial knowledge of the Fraudster situation. Ambiguous enough to read as threat, confidence, or affection.</p>
+<p><em>The Witness&rsquo;s document:</em>
+Loose, slightly out of place. Filed among financial papers but genealogical in content — a handwritten Ashford lineage chart in Edward Whitfield&rsquo;s hand, naming William Ashford (d. 1908, Westhaven), tracing descendants including Daniel Ashford (THE CLAIMANT, annotated &ldquo;active — anniversary outreach planned&rdquo;), and James Pendle (the previous whistleblower, annotated &ldquo;silenced, complete&rdquo;). At a glance it reads as a financial-adjacent list of names and dates, which is why the Witness pocketed it. See <a href="characters/witness.md"><code>witness.md</code></a> Card 2 for full content.</p>
+<p><em>The forced lock:</em>
+Scratch marks and bent latch visible. The Witness&rsquo;s specific capability explains why they were recruited.</p>
+<p><em>Instigator&rsquo;s access history:</em>
+Logs show legitimate entries to a recent cutoff, then nothing, then forced entry. The gap plus the break-in points at someone whose access was recently revoked — reason for revocation is its own investigative thread.</p>
+<hr />
+<h3>LOCATION 3 — THE EXHIBITION FLOOR</h3>
+<p><em>Public, central, high visibility. Three operations overlap here across the critical window.</em></p>
+<p><strong>Event 1 — The Protector at the centrepiece (~6:30–6:50pm)</strong>
+Applied contact poison coating during venue setup. Present as the Fraudster&rsquo;s partner — plausible during staff setup. Brief, purposeful, three to five minutes at the display case.</p>
+<p><strong>Evidence:</strong>
+- The Steward noticed an unfamiliar woman near the centrepiece during setup — assumed early guest or donor. Didn&rsquo;t register significance. Lives in the Steward&rsquo;s clue deck as a mid-tier card.
+- Access log anomaly — unscheduled presence near centrepiece during setup. Discoverable by staff-access characters investigating the entrance/reception area.
+- UV residue on display case surface — two distinct patterns: one from original application (Protector), one from Thief&rsquo;s subsequent contact. Distinguishable by the Chemist with domain knowledge.</p>
+<p><strong>Event 2 — The Thief&rsquo;s artifact swap (~6:50–7:05pm)</strong>
+Replaced original centrepiece with pre-prepared replica. Fast work under pressure. Touched the display surface — UV residue transferred to gloves from freshly applied coating.</p>
+<p><strong>Evidence:</strong>
+- Staff incident log — unfamiliar person near centrepiece just before floor opened. Discoverable through careful investigation of exhibition records.
+- The replica itself — the Fraudster can identify it on close examination. Small inconsistency in patina, measurement discrepancy against their research notes. Offered proactively from their domain knowledge section if the centrepiece is discussed.
+- UV residue on the Thief&rsquo;s gloves — primary red herring evidence. Early card in the Thief&rsquo;s clue deck.
+- Two distinct UV residue patterns on display case — Chemist can distinguish Protector&rsquo;s original application from Thief&rsquo;s contact smear.</p>
+<p><strong>Event 3 — Ball opens (~7:00pm)</strong>
+Victim arrives. Visible, social, performing normalcy. Already poisoned, doesn&rsquo;t know it. Transition point — everything before 7:00pm reconstructed through evidence, everything after directly witnessed.</p>
+<p><strong>Event 4 — The victim&rsquo;s final hour (~7:00–8:00pm)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Event</th>
+<th>Evidence / Witnesses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>~7:15pm</td>
+<td>Victim seeks out Claimant — oblique warning about pursuing the family secret</td>
+<td>Claimant (direct). Nearby characters noticed them speaking — in their clue decks as observable interaction</td>
+</tr>
+<tr>
+<td>~7:30pm</td>
+<td>Victim speaks with Protégé — early symptoms noticed, dismissed as tiredness</td>
+<td>Protégé (direct). Fraudster noticed them together — in Fraudster&rsquo;s deck</td>
+</tr>
+<tr>
+<td>~7:45pm</td>
+<td>Victim moves missing file to Anchor — explicit instruction to keep it hidden</td>
+<td>Anchor only — deliberately private, no witnesses</td>
+</tr>
+<tr>
+<td>~7:45pm</td>
+<td>Tense exchange between victim and Instigator</td>
+<td>Multiple characters observed but couldn&rsquo;t hear — in their decks as timestamped observation</td>
+</tr>
+<tr>
+<td>~7:50pm</td>
+<td>Victim&rsquo;s physical decline becomes more visible</td>
+<td>Protégé (noticed earlier), Steward (notices now) — in both decks</td>
+</tr>
+<tr>
+<td>~7:55pm</td>
+<td>Victim withdraws from main floor</td>
+<td>Multiple characters noticed departure — general awareness in several decks</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Event 5 — Discovery (~8:10–8:20pm)</strong>
+The Latecomer followed the victim when he withdrew, intending to isolate him. The victim collapsed before the Latecomer could act. The Latecomer left without raising the alarm.</p>
+<p>The Researcher found the body minutes later and raised the alarm publicly at approximately 8:20pm, triggering the investigation phase.</p>
+<p><strong>Clue card in the Latecomer&rsquo;s deck:</strong>
+Someone overheard the Latecomer asking about the victim — whether he was around, where he&rsquo;d gone — earlier in the evening. Surfaces when any character investigates the Latecomer. The Latecomer cannot draw this card themselves.</p>
+<p><strong>Exhibition floor evidence summary:</strong>
+- UV residue on display case (two distinct patterns)
+- UV residue on Thief&rsquo;s gloves
+- Staff incident log note (unfamiliar person pre-opening)
+- Access log anomaly (unscheduled presence during setup)
+- The replica centrepiece (identifiable by the Fraudster)
+- Observable interaction records distributed across multiple character decks</p>
+<hr />
+<h3>LOCATION 4 — THE EAST CORRIDOR</h3>
+<p><em>Semi-public. Connects exhibition floor to administrative wing. The founding photograph lives here. The victim died in the small room at the far end.</em></p>
+<p><strong>The founding photograph:</strong>
+The Crestline grandfather at the museum&rsquo;s founding ceremony. Formally framed, well-lit, prominently positioned at a natural pause point. Captioned with grandfather&rsquo;s name, occasion, and year. A secondary figure appears at the edge of the frame — partially visible, slightly out of focus, uncaptioned in the official museum record. The absence of identification is institutional erasure made permanent.</p>
+<p>The date on the photograph is the first timeline anchor for the family thread.</p>
+<p><strong>What different characters notice:</strong>
+- The Heir — slows down for the first time with their fragment investigation active. The secondary figure bothers them in a way they can&rsquo;t name.
+- The Claimant — seeks it out deliberately. Examines the secondary figure against what they carry. Moment of recognition is private first.
+- The Reporter — knows the photograph professionally. Can confirm or expand what the Claimant and Heir find.
+- The Latecomer — passed through twice. Did not stop at the photograph. Observed moving in a hurry on second pass.
+- The Researcher — passed through on their own agenda. Found the body instead.</p>
+<p><strong>The small room:</strong>
+Reading room or private viewing space at the corridor&rsquo;s far end. Door found ajar — left open by the Latecomer leaving quickly.</p>
+<p><strong>Evidence in the small room:</strong>
+- The body — positioned with care, no signs of struggle. UV residue on victim&rsquo;s fingers. Expression not fearful — a man who declined rather than fell.
+- The ajar door — implies someone inside who left. If victim closed himself in, someone opened the door from inside when they departed.
+- The victim&rsquo;s notebook — on his person. Findable by any investigator who examines the body carefully.
+- The small room&rsquo;s contents — undisturbed. No struggle, no search.</p>
+<p><strong>Location clue card — east corridor:</strong>
+A character was observed moving through the east corridor in a hurry at approximately 8:10pm, heading toward the main floor from the direction of the small room. Discoverable by any character investigating the corridor. Points toward the Latecomer without naming them.</p>
+<hr />
+<h3>LOCATION 5 — THE ENTRANCE AND RECEPTION AREA</h3>
+<p><em>Public-facing but documentarily rich. The paper trail lives here.</em></p>
+<p><strong>Access tiers:</strong>
+- Guest register: any character
+- Staff incident log and access logs: staff or board access
+- Access revocation record: board access or persuasion</p>
+<p><strong>Location clue cards:</strong></p>
+<p><em>Card 1 — Guest register (any access):</em>
+Arrival times for all guests. Notable: the Latecomer arrived significantly earlier than most guests. The Instigator and Witness arrived together. The Protector arrived with the Fraudster during setup hours, before the official guest arrival window.</p>
+<p><em>Card 2 — Staff incident log (staff/board access):</em>
+Handwritten staff note. Unfamiliar person observed near centrepiece approximately fifteen minutes before the floor opened. Description vague — formal dress, unhurried. No action taken.</p>
+<p><em>Card 3 — Access logs summary (staff/board access):</em>
+Printed report of restricted area entries during the critical window. Anomalous entries visible as raw data — cross-referencing with other evidence required to interpret them.</p>
+<p><em>Card 4 — Instigator&rsquo;s access revocation (board access or persuasion):</em>
+Formal administrative record. Date, reference number, terse procedural note. Timing suspicious relative to the office break-in.</p>
+<p><strong>Reception desk staff — GM-held observations (elicited through conversation):</strong>
+Three observations available to any investigator who specifically approaches and asks:
+1. The Protector and Fraudster arriving during setup hours — the Protector briefly separated while the Fraudster spoke with a colleague
+2. The Latecomer&rsquo;s early arrival — purposeful, scanning the room, not the manner of a social guest
+3. The Second Board Member moving toward the restricted corridor during the early ball when most guests were on the exhibition floor</p>
+</body></html>

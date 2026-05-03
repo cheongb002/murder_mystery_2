@@ -656,6 +656,7 @@ The pattern is observable to investigators who compare notes. You are not aware 
 **You must reveal:**
 
 - Augustus Crestline's original intent: the legacy was to pass to William Ashford — not the Crestline ancestor, Edmund — because William was the builder.
+- Edmund could not accept being passed over for someone outside the bloodline. The bequest was experienced, in family terms, as a public humiliation: the patriarch chose merit over blood, and Edmund was the blood that did not measure. The falsification was, in part, his answer to that humiliation. Entitlement and jealousy in equal measure — the family record, on the rare occasions it has been spoken of, has been clear on this.
 - William was reported dead before the bequest was executed. The death was falsified. You have known this — or strongly suspected it — for decades.
 - The previous Crestline generation (Theodore's parent, Reginald) acted to protect the legacy when a journalist (James Pendle) came close to surfacing the falsification eleven years ago. Reginald commissioned a killing through an intermediary — a woman whose name you know but will not yet say.
 - You knew about the commission at the time. You did not stop it. You have lived with that since.
