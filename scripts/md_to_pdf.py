@@ -282,11 +282,35 @@ p { margin: 0.5em 0; }
 </style>
 """
 
+import re
 import time
 
 
 class PdfWriteError(RuntimeError):
     """Raised when a PDF cannot be written reliably (file locked, Edge failed silently, etc.)."""
+
+
+def ensure_blank_lines_before_lists(text: str) -> str:
+    """Insert a blank line before any bullet/numbered list item that immediately
+    follows a non-empty, non-list line.
+
+    python-markdown does not parse a list cleanly when the first item is on the
+    line right after a paragraph (no blank-line separator); the bullets get
+    absorbed into the paragraph and the dashes survive as literal text. The
+    packets and props commonly have ``**You must reveal:**`` followed
+    immediately by ``- bullet``; this preprocessor inserts the missing blank
+    line so the list renders correctly.
+    """
+    lines = text.split("\n")
+    out: list[str] = []
+    list_pattern = re.compile(r"^\s*(?:[-*]\s|\d+\.\s)")
+    for line in lines:
+        if list_pattern.match(line) and out:
+            prev = out[-1]
+            if prev.strip() != "" and not list_pattern.match(prev):
+                out.append("")
+        out.append(line)
+    return "\n".join(out)
 
 
 def convert(md_path: Path, output_dir: Path, css: str = CSS) -> Path:
@@ -299,8 +323,13 @@ def convert(md_path: Path, output_dir: Path, css: str = CSS) -> Path:
     2. After Edge returns, the script verifies the PDF actually exists, is non-
        empty, and was written within the last few minutes (mtime check).
     3. Any of those checks failing raises PdfWriteError with a specific message.
+
+    Markdown preprocessing: inserts a blank line before any list that follows
+    a non-empty line, so bullet/numbered lists render as <ul>/<ol> instead of
+    being absorbed into the previous paragraph.
     """
     md_text = md_path.read_text(encoding="utf-8")
+    md_text = ensure_blank_lines_before_lists(md_text)
     html_body = markdown.markdown(
         md_text,
         extensions=["extra", "sane_lists", "smarty"],
